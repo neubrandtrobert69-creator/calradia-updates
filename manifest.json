@@ -5,7 +5,7 @@
   "version": "0.7.0",
   "released": "2026-12-21T16:05:58Z",
   "notes": "Launcher 1.1: shows the ping to the world server",
-  "server": "http://127.0.0.1:5080",
+  "server": "https://cook-farmers-arrow-application.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
     "max": "v1.5.7"
