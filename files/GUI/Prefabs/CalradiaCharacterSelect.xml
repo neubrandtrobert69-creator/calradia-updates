@@ -1,0 +1,216 @@
+<Prefab>
+  <Constants>
+    <Constant Name="Side.Width" Value="440"/>
+    <Constant Name="Side.Margin" Value="40"/>
+  </Constants>
+  <VisualDefinitions>
+  </VisualDefinitions>
+  <Window>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF">
+      <Children>
+
+        <!-- the smoky background of the game's own character creation -->
+        <Standard.Background Parameter.SmokeColorFactor="2" Parameter.ParticleOpacity="1.6" />
+        <!-- a soft dark edge at the bottom -->
+        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="382" VerticalAlignment="Bottom" Sprite="General\CharacterCreation\character_creation_background_gradient" />
+
+        <!-- ============================ the character, in 3D, in the middle ============================ -->
+        <Widget IsVisible="@HasHero" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+          <Children>
+            <CharacterTableauWidget DataSource="{Hero}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="560" SuggestedHeight="820" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="150" BannerCodeText="@BannerCodeText" BodyProperties="@BodyProperties" CharStringId="@CharStringId" ClipContents="false" EquipmentCode="@EquipmentCode" IsFemale="@IsFemale" MountCreationKey="@MountCreationKey" StanceIndex="@StanceIndex" ArmorColor1="@ArmorColor1" ArmorColor2="@ArmorColor2" Race="@Race" IsEnabled="false" />
+          </Children>
+        </Widget>
+
+        <!-- ============================ title, in the middle ============================ -->
+        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="60" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="40" Brush="Stage.Title.Text" Text="CALRADIA ONLINE" />
+        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="105" Brush="Stage.Selection.Description.Text" Text="@HeaderText" />
+
+        <!-- ============================ LEFT: the five slots, small and see-through ============================ -->
+        <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Side.Width" SuggestedHeight="36" HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="!Side.Margin" MarginTop="200" Brush="Review.Title.Text" Text="@CountText" />
+        <ListPanel DataSource="{Slots}" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="!Side.Width" HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="!Side.Margin" MarginTop="240" StackLayout.LayoutMethod="VerticalTopToBottom">
+          <ItemTemplate>
+            <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="72" MarginTop="4" MarginBottom="4" Command.Click="ExecuteSelect" IsSelected="@IsSelected" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#00000070" />
+                <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="56" HorizontalAlignment="Left" VerticalAlignment="Center" Brush="Stage.Title.Text" Text="@NumberText" />
+
+                <!-- a character -->
+                <ListPanel IsVisible="@IsFilled" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" VerticalAlignment="Center" MarginLeft="62" MarginRight="14" StackLayout.LayoutMethod="VerticalTopToBottom">
+                  <Children>
+                    <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" Brush="Culture.Text" Text="@NameText" />
+                    <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" MarginTop="2" Brush="Popup.Description.Text" Text="@InfoText" />
+                  </Children>
+                </ListPanel>
+
+                <!-- an empty slot -->
+                <TextWidget IsVisible="@IsEmpty" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" VerticalAlignment="Center" MarginLeft="62" Brush="Popup.Description.Text" Text="Empty slot - click to create" />
+
+                <!-- the game's thin gold frame; it lights up on the selected slot -->
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="CharacterCreation.Culture.Button.Frame" />
+              </Children>
+            </ButtonWidget>
+          </ItemTemplate>
+        </ListPanel>
+
+        <!-- ============================ RIGHT: the selected character's details, or the character maker ============================ -->
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Side.Width" SuggestedHeight="720" HorizontalAlignment="Right" VerticalAlignment="Top" MarginRight="!Side.Margin" MarginTop="200" Sprite="BlankWhiteSquare_9" Color="#00000070">
+          <Children>
+            <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="CharacterCreation.Culture.Button.Frame" />
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="20" MarginRight="20" MarginTop="14" MarginBottom="14">
+              <Children>
+
+                <!-- ===== a character is selected ===== -->
+                <ListPanel IsVisible="@HasSelection" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom">
+                  <Children>
+                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="50" Brush="Stage.Title.Text" Text="@PanelTitleText" />
+                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="36" Brush="Stage.Selection.Description.Text" Text="@SelectedDetails" />
+                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="36" Brush="Stage.Selection.Description.Text" Text="@SelectedLevelText" />
+                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="50" MarginTop="16" Brush="Popup.Title.Text" Text="Skills" />
+
+                    <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="6" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                      <Children>
+                        <ListPanel DataSource="{SkillsLeft}" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="185" MarginRight="15" StackLayout.LayoutMethod="VerticalTopToBottom">
+                          <ItemTemplate>
+                            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40">
+                              <Children>
+                                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" VerticalAlignment="Center" Brush="Popup.Tuple.Text" Text="@NameText" />
+                                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Right" VerticalAlignment="Center" Brush="Review.Title.Text" Text="@ValueText" />
+                              </Children>
+                            </Widget>
+                          </ItemTemplate>
+                        </ListPanel>
+                        <ListPanel DataSource="{SkillsRight}" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="185" MarginLeft="15" StackLayout.LayoutMethod="VerticalTopToBottom">
+                          <ItemTemplate>
+                            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40">
+                              <Children>
+                                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" VerticalAlignment="Center" Brush="Popup.Tuple.Text" Text="@NameText" />
+                                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Right" VerticalAlignment="Center" Brush="Review.Title.Text" Text="@ValueText" />
+                              </Children>
+                            </Widget>
+                          </ItemTemplate>
+                        </ListPanel>
+                      </Children>
+                    </ListPanel>
+                  </Children>
+                </ListPanel>
+
+                <!-- ===== no character yet ===== -->
+                <TextWidget IsVisible="@NoSelection" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" Brush="Stage.Selection.Description.Text" Text="Click an empty slot, or the New character button, to make your first character." />
+
+                <!-- ===== the character maker ===== -->
+                <ListPanel IsVisible="@IsCreating" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom">
+                  <Children>
+                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="44" Brush="Stage.Title.Text" Text="@PanelTitleText" />
+                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" Brush="Popup.Tuple.Text" Text="Name" />
+                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="50" MarginTop="2" Sprite="General\CharacterCreation\name_input_area">
+                      <Children>
+                        <EditableTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ClanNaming.NameInput.Text" Text="@NameInput" MaxLength="20" />
+                      </Children>
+                    </Widget>
+                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="52" MarginTop="4" Brush="ClanNaming.DisabledReason.Text" Text="@HintText" />
+
+                    <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="4" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                      <Children>
+                        <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="190" SuggestedHeight="48" MarginRight="10" Command.Click="ExecuteSetMale" IsSelected="@IsMale" UpdateChildrenStates="true" Brush="CharacterCreation.Culture.Button">
+                          <Children>
+                            <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Culture.Text" Text="Male" />
+                            <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="CharacterCreation.Culture.Button.Frame" />
+                          </Children>
+                        </ButtonWidget>
+                        <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="190" SuggestedHeight="48" MarginLeft="10" Command.Click="ExecuteSetFemale" IsSelected="@IsFemale" UpdateChildrenStates="true" Brush="CharacterCreation.Culture.Button">
+                          <Children>
+                            <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Culture.Text" Text="Female" />
+                            <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="CharacterCreation.Culture.Button.Frame" />
+                          </Children>
+                        </ButtonWidget>
+                      </Children>
+                    </ListPanel>
+
+                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" MarginTop="10" Brush="Popup.Tuple.Text" Text="Culture" />
+                    <ListPanel DataSource="{Cultures}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
+                      <ItemTemplate>
+                        <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="38" MarginTop="2" MarginBottom="2" Command.Click="ExecuteSelect" IsSelected="@IsSelected" UpdateChildrenStates="true" Brush="CharacterCreation.Culture.Button">
+                          <Children>
+                            <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" VerticalAlignment="Center" MarginLeft="16" Brush="Culture.Text" Text="@NameText" />
+                            <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="CharacterCreation.Culture.Button.Frame" />
+                          </Children>
+                        </ButtonWidget>
+                      </ItemTemplate>
+                    </ListPanel>
+
+                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="8" Brush="Review.Description.Text" Text="@CreateLooksText" />
+                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="2" Brush="Review.Description.Text" Text="Starts at level 1, every skill at 1, no clan." />
+                  </Children>
+                </ListPanel>
+
+              </Children>
+            </Widget>
+
+            <!-- Back and Create buttons (only in the character maker) -->
+            <ListPanel IsVisible="@IsCreating" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="16">
+              <Children>
+                <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="56" VerticalAlignment="Center" MarginRight="10" Brush="Standard.BackButton" Command.Click="ExecuteCancelCreate" UpdateChildrenStates="true" />
+                <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="260" SuggestedHeight="56" VerticalAlignment="Center" MarginLeft="10" Brush="Popup.Done.Button.NineGrid" Command.Click="ExecuteSubmitCreate" IsEnabled="@CanSubmitCreate" UpdateChildrenStates="true">
+                  <Children>
+                    <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Popup.Button.Text" Text="Create character" />
+                  </Children>
+                </ButtonWidget>
+              </Children>
+            </ListPanel>
+          </Children>
+        </Widget>
+
+        <!-- ============================ BOTTOM MIDDLE: messages and buttons ============================ -->
+        <TextWidget IsVisible="@HasInfo" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="900" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="190" Brush="Stage.PositiveEffect.Text" Text="@InfoText" />
+        <TextWidget IsVisible="@HasError" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="900" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="190" Brush="Stage.NegativeEffect.Text" Text="@ErrorText" />
+
+        <ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="105" StackLayout.LayoutMethod="HorizontalLeftToRight">
+          <Children>
+            <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="240" SuggestedHeight="60" VerticalAlignment="Center" MarginLeft="6" MarginRight="6" Brush="Popup.Done.Button.NineGrid" Command.Click="ExecuteEnterWorld" IsEnabled="@CanEnterWorld" UpdateChildrenStates="true">
+              <Children>
+                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Popup.Button.Text" Text="Enter world" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="210" SuggestedHeight="60" VerticalAlignment="Center" MarginLeft="6" MarginRight="6" Brush="Popup.Cancel.Button.NineGrid" Command.Click="ExecuteBeginCreate" IsEnabled="@CanBeginCreate" UpdateChildrenStates="true">
+              <Children>
+                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Popup.Button.Text" Text="New character" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget IsVisible="@HasSelection" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="210" SuggestedHeight="60" VerticalAlignment="Center" MarginLeft="6" MarginRight="6" Brush="Popup.Cancel.Button.NineGrid" Command.Click="ExecuteChangeLooks" IsEnabled="@CanChangeLooks" UpdateChildrenStates="true">
+              <Children>
+                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Popup.Button.Text" Text="Change looks" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget IsVisible="@IsCreating" DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="240" SuggestedHeight="60" VerticalAlignment="Center" MarginLeft="6" MarginRight="6" Brush="Popup.Done.Button.NineGrid" Command.Click="ExecuteEditNewLooks" UpdateChildrenStates="true">
+              <Children>
+                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Popup.Button.Text" Text="Customise looks" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="140" SuggestedHeight="60" VerticalAlignment="Center" MarginLeft="6" MarginRight="6" Brush="Popup.Cancel.Button.NineGrid" Command.Click="ExecuteDelete" IsEnabled="@CanDelete" UpdateChildrenStates="true">
+              <Children>
+                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Popup.Button.Text" Text="Delete" />
+              </Children>
+            </ButtonWidget>
+          </Children>
+        </ListPanel>
+
+        <!-- Small buttons at the bottom, in the style of the game's main menu -->
+        <ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="35" StackLayout.LayoutMethod="HorizontalLeftToRight">
+          <Children>
+            <ButtonWidget DoNotPassEventsToChildren="true" UpdateChildrenStates="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="30" MarginRight="30" Command.Click="ExecuteOptions">
+              <Children>
+                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" Brush="InitialMenuButtonBrush" Text="Options" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget DoNotPassEventsToChildren="true" UpdateChildrenStates="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="30" MarginRight="30" Command.Click="ExecuteQuit">
+              <Children>
+                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" Brush="InitialMenuButtonBrush" Text="Quit" />
+              </Children>
+            </ButtonWidget>
+          </Children>
+        </ListPanel>
+
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

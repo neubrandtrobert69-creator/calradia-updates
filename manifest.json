@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "product": "Calradia Online",
+  "channel": "stable",
+  "version": "0.7.0",
+  "released": "2026-12-21T16:05:58Z",
+  "notes": "Launcher 1.1: shows the ping to the world server",
+  "server": "http://127.0.0.1:5080",
+  "game": {
+    "min": "v1.5.7",
+    "max": "v1.5.7"
+  },
+  "moduleId": "CalradiaOnline",
+  "modules": [],
+  "files": [
+    {
+      "path": "GUI/Backgrounds/character_screen_v2.png",
+      "size": 3445218,
+      "sha256": "7cca6fe0262db6ab0112a8ac0c4da0ce51a6fb17f6e2bdb851a1b114a4125aaa"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaCharacterSelect.xml",
+      "size": 20662,
+      "sha256": "9f287b9a2df3237e91a8ba0ddee62856ba67524d47ec329f28441460fbb96102"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaChat.xml",
+      "size": 7611,
+      "sha256": "b917fb12f4d925717ed3db044bb9684a567a9de2d54ace7c4c2442d418821765"
+    },
+    {
+      "path": "SubModule.xml",
+      "size": 815,
+      "sha256": "eb0628a6774095b60b2b19ae35a7ee7362c4234941e07ff8bc6b9cf51ff10a4a"
+    },
+    {
+      "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
+      "size": 241152,
+      "sha256": "7c49dc2c2337538db481e9afaa6ca719aecfb1c9841b99b4b5e0bb67697f273c"
+    }
+  ],
+  "launcher": {
+    "version": "1.1.0",
+    "path": "launcher/CalradiaOnlineLauncher.exe",
+    "size": 263168,
+    "sha256": "265df05a763b276c7d548635e031a96724a56aa72a32d58d04276e190d4ce18c"
+  }
+}
