@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.8.0",
-  "released": "2026-12-22T14:15:18Z",
-  "notes": "Battles between players on different PCs, 20 seconds of waiting with helpers, battle statistics",
+  "version": "0.8.1",
+  "released": "2026-12-22T15:05:02Z",
+  "notes": "Blocks can now be seen by the other player; fixed a crash when clicking an enemy player right beside you",
   "server": "https://develop-beans-bloom-increasingly.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -36,12 +36,12 @@
     {
       "path": "SubModule.xml",
       "size": 815,
-      "sha256": "346ddc4b7d963677a41aff3af84548171c15da4aba5cc1639432219941d4d74b"
+      "sha256": "f3bb3e5d27c564e6f570c6b4692fbb3eac1a70ed5cbd858d4add142b2e44b5c8"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 347136,
-      "sha256": "b4b6c7bee609bcf394ae02571d4596c6a09aa4bd088d89dbc0383d8b6e418164"
+      "size": 348160,
+      "sha256": "ca1d7de4405e4ede9cf1233e1e1c81a00863912b2187bc020a1529a9c1197d06"
     }
   ],
   "launcher": {
