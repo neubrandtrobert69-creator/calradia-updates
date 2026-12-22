@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.8.1",
-  "released": "2026-12-22T15:05:02Z",
-  "notes": "Blocks can now be seen by the other player; fixed a crash when clicking an enemy player right beside you",
+  "version": "0.8.2",
+  "released": "2026-12-22T15:19:22Z",
+  "notes": "Arrows and thrown weapons now hit for both players",
   "server": "https://develop-beans-bloom-increasingly.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -36,12 +36,12 @@
     {
       "path": "SubModule.xml",
       "size": 815,
-      "sha256": "f3bb3e5d27c564e6f570c6b4692fbb3eac1a70ed5cbd858d4add142b2e44b5c8"
+      "sha256": "192b78b4d81f62362a928e6231e345f6cf85fbab459b6f19d8ce6bddf80f74ff"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 348160,
-      "sha256": "ca1d7de4405e4ede9cf1233e1e1c81a00863912b2187bc020a1529a9c1197d06"
+      "size": 350720,
+      "sha256": "5efb7066062ea241985cd9114f3bf50abd0dadae5721836b23ea333a50f60424"
     }
   ],
   "launcher": {
