@@ -1,99 +1,142 @@
 <Prefab>
-  <Constants>
-    <Constant Name="Chat.Width" Value="520" />
-    <Constant Name="Chat.Height" Value="300" />
-    <Constant Name="Chat.Tab.Width" Value="84" />
-  </Constants>
-  <Window>
-    <!-- The chat window of Calradia Online: bottom left, above the game's menus. -->
-    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
-      <Children>
-        <Widget Id="ChatBox" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Chat.Width" SuggestedHeight="!Chat.Height" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="20" MarginBottom="@Bottom">
-          <Children>
-
-            <!-- dark box, only while typing -->
-            <Widget IsVisible="@IsTyping">
-              <Children>
-                <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Chat.Width" SuggestedHeight="!Chat.Height" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.6" />
-              </Children>
+ <!-- Made by Design/style/chat.py: the chat window of Calradia Online. -->
+ <Window>
+  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+   <Children>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsPressed"/>
+    <Widget DoNotAcceptEvents="true" Id="ChatBox" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@Width" SuggestedHeight="@Height" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="@Left" MarginBottom="@Bottom">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsTyping">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.55"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Top" PositionYOffset="-6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Bottom" PositionYOffset="6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@CanMove">
+       <Children>
+        <Widget Id="ChatGrip_1" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"/>
+        <Widget Id="ChatGrip_1" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="36" HoveredCursorState="Move"/>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="36" IsVisible="@IsTyping">
+       <Children>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="10" MarginTop="5" MarginBottom="1" StackLayout.LayoutMethod="HorizontalLeftToRight">
+         <Children>
+          <ButtonWidget DoNotPassEventsToChildren="true" UpdateChildrenStates="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="56" Command.Click="ExecuteLocal">
+           <Children>
+            <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#D8C49AFF" Strength="0.12"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsLocal">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#D8C49AFF" AlphaFactor="0.16"/>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF" AlphaFactor="1"/>
+             </Children>
             </Widget>
-
-            <!-- channel tabs, only while typing -->
-            <Widget IsVisible="@IsTyping" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" VerticalAlignment="Top">
-              <Children>
-                <ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Left" MarginLeft="8" MarginTop="4" StackLayout.LayoutMethod="HorizontalLeftToRight">
-                  <Children>
-                    <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="!Chat.Tab.Width" Command.Click="ExecuteLocal">
-                      <Children>
-                        <Widget IsVisible="@IsLocal" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#FFFFFF30" />
-                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ChatLog.Text" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="Local" />
-                      </Children>
-                    </ButtonWidget>
-                    <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="!Chat.Tab.Width" Command.Click="ExecuteGlobal">
-                      <Children>
-                        <Widget IsVisible="@IsGlobal" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#FFFFFF30" />
-                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ChatLog.Text" Brush.FontColor="#8FD8FFFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="Global" />
-                      </Children>
-                    </ButtonWidget>
-                    <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="!Chat.Tab.Width" Command.Click="ExecuteTrade">
-                      <Children>
-                        <Widget IsVisible="@IsTrade" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#FFFFFF30" />
-                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ChatLog.Text" Brush.FontColor="#D2A266FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="Trade" />
-                      </Children>
-                    </ButtonWidget>
-                    <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="!Chat.Tab.Width" Command.Click="ExecuteClan">
-                      <Children>
-                        <Widget IsVisible="@IsClan" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#FFFFFF30" />
-                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ChatLog.Text" Brush.FontColor="#6EDB6EFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="Clan" />
-                      </Children>
-                    </ButtonWidget>
-                    <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="!Chat.Tab.Width" Command.Click="ExecuteKingdom">
-                      <Children>
-                        <Widget IsVisible="@IsKingdom" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#FFFFFF30" />
-                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ChatLog.Text" Brush.FontColor="#4A78F0FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="Kingdom" />
-                      </Children>
-                    </ButtonWidget>
-                    <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="!Chat.Tab.Width" Command.Click="ExecuteGroup">
-                      <Children>
-                        <Widget IsVisible="@IsGroup" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#FFFFFF30" />
-                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ChatLog.Text" Brush.FontColor="#4FE0C4FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="Group" />
-                      </Children>
-                    </ButtonWidget>
-                  </Children>
-                </ListPanel>
-              </Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="19" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Center" Text="Local"/>
+           </Children>
+          </ButtonWidget>
+          <ButtonWidget DoNotPassEventsToChildren="true" UpdateChildrenStates="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="64" Command.Click="ExecuteGlobal">
+           <Children>
+            <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#D8C49AFF" Strength="0.12"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsGlobal">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#D8C49AFF" AlphaFactor="0.16"/>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF" AlphaFactor="1"/>
+             </Children>
             </Widget>
-
-            <!-- the lines, newest at the bottom; older ones are cut off at the top -->
-            <Widget DoNotAcceptEvents="true" ClipContents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="12" MarginRight="12" MarginTop="40" MarginBottom="44">
-              <Children>
-                <ListPanel Id="ChatLines" DataSource="{Lines}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Bottom" StackLayout.LayoutMethod="VerticalTopToBottom">
-                  <ItemTemplate>
-                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="2" Brush="ChatLog.Text" Brush.FontColor="@Color" Brush.GlobalAlphaFactor="@Alpha" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@Text" />
-                  </ItemTemplate>
-                </ListPanel>
-              </Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="19" Brush.FontColor="#8FD8FFFF" Brush.TextHorizontalAlignment="Center" Text="Global"/>
+           </Children>
+          </ButtonWidget>
+          <ButtonWidget DoNotPassEventsToChildren="true" UpdateChildrenStates="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="60" Command.Click="ExecuteTrade">
+           <Children>
+            <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#D8C49AFF" Strength="0.12"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsTrade">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#D8C49AFF" AlphaFactor="0.16"/>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF" AlphaFactor="1"/>
+             </Children>
             </Widget>
-
-            <!-- the text box, only while typing -->
-            <Widget IsVisible="@IsTyping" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="36" VerticalAlignment="Bottom" MarginLeft="8" MarginRight="8" MarginBottom="6">
-              <Children>
-                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#FFFFFF1C" />
-                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
-                  <Children>
-                    <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="8" MarginRight="6" Brush="ChatLog.Text" Brush.FontColor="@ChannelColor" Brush.TextVerticalAlignment="Center" Text="@ChannelLabel" />
-                    <EditableTextWidget Id="ChatInput" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="ClanNaming.NameInput.Text" Brush.FontSize="22" Brush.TextHorizontalAlignment="Left" Text="@InputText" MaxLength="200" />
-                  </Children>
-                </ListPanel>
-              </Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="19" Brush.FontColor="#D2A266FF" Brush.TextHorizontalAlignment="Center" Text="Trade"/>
+           </Children>
+          </ButtonWidget>
+          <ButtonWidget DoNotPassEventsToChildren="true" UpdateChildrenStates="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="54" Command.Click="ExecuteClan">
+           <Children>
+            <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#D8C49AFF" Strength="0.12"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsClan">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#D8C49AFF" AlphaFactor="0.16"/>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF" AlphaFactor="1"/>
+             </Children>
             </Widget>
-
-
-
-          </Children>
-        </Widget>
-        <CalradiaPlayerMenu DataSource="{Menu}" />
-      </Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="19" Brush.FontColor="#6EDB6EFF" Brush.TextHorizontalAlignment="Center" Text="Clan"/>
+           </Children>
+          </ButtonWidget>
+          <ButtonWidget DoNotPassEventsToChildren="true" UpdateChildrenStates="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="80" Command.Click="ExecuteKingdom">
+           <Children>
+            <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#D8C49AFF" Strength="0.12"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsKingdom">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#D8C49AFF" AlphaFactor="0.16"/>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF" AlphaFactor="1"/>
+             </Children>
+            </Widget>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="19" Brush.FontColor="#4A78F0FF" Brush.TextHorizontalAlignment="Center" Text="Kingdom"/>
+           </Children>
+          </ButtonWidget>
+          <ButtonWidget DoNotPassEventsToChildren="true" UpdateChildrenStates="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="62" Command.Click="ExecuteGroup">
+           <Children>
+            <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#D8C49AFF" Strength="0.12"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsGroup">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#D8C49AFF" AlphaFactor="0.16"/>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF" AlphaFactor="1"/>
+             </Children>
+            </Widget>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="19" Brush.FontColor="#4FE0C4FF" Brush.TextHorizontalAlignment="Center" Text="Group"/>
+           </Children>
+          </ButtonWidget>
+         </Children>
+        </ListPanel>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" MarginLeft="8" MarginRight="8" Sprite="CalradiaSoft\line" Color="#A98D5CFF" AlphaFactor="0.9"/>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true" MarginLeft="14" MarginRight="14" MarginTop="42" MarginBottom="46">
+       <Children>
+        <ListPanel Id="ChatLines" DataSource="{Lines}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Bottom" StackLayout.LayoutMethod="VerticalTopToBottom">
+         <ItemTemplate>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="2" Brush.GlobalAlphaFactor="@Alpha" Brush="Calradia.Chat.Line" Brush.FontSize="21" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Left" Text="@Text"/>
+         </ItemTemplate>
+        </ListPanel>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="38" IsVisible="@IsTyping" VerticalAlignment="Bottom" MarginBottom="4">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Top" MarginLeft="8" MarginRight="8" Sprite="CalradiaSoft\line" Color="#A98D5CFF" AlphaFactor="0.9"/>
+        <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="2" StackLayout.LayoutMethod="HorizontalLeftToRight">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="14" MarginRight="7" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="@ChannelColor" Brush.TextHorizontalAlignment="Left" Text="@ChannelLabel"/>
+          <EditableTextWidget Id="ChatInput" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginRight="14" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@InputText" MaxLength="200"/>
+         </Children>
+        </ListPanel>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@CanMove">
+       <Children>
+        <Widget Id="ChatGrip_2" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="8" HorizontalAlignment="Left" HoveredCursorState="HorizontalResize"/>
+        <Widget Id="ChatGrip_4" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="8" HorizontalAlignment="Right" HoveredCursorState="HorizontalResize"/>
+        <Widget Id="ChatGrip_8" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="8" VerticalAlignment="Top" HoveredCursorState="VerticalResize"/>
+        <Widget Id="ChatGrip_16" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="8" VerticalAlignment="Bottom" HoveredCursorState="VerticalResize"/>
+        <Widget Id="ChatGrip_10" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="16" SuggestedHeight="16" VerticalAlignment="Top" HorizontalAlignment="Left" HoveredCursorState="DiagonalLeftResize"/>
+        <Widget Id="ChatGrip_20" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="16" SuggestedHeight="16" VerticalAlignment="Bottom" HorizontalAlignment="Right" HoveredCursorState="DiagonalLeftResize"/>
+        <Widget Id="ChatGrip_18" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="16" SuggestedHeight="16" VerticalAlignment="Bottom" HorizontalAlignment="Left" HoveredCursorState="DiagonalRightResize"/>
+        <ImageWidget Id="ChatGrip_12" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="21" SuggestedHeight="22" VerticalAlignment="Top" HorizontalAlignment="Right" MarginTop="6" MarginRight="3" Brush="SPChatlog.Resizer" HoveredCursorState="DiagonalRightResize"/>
+       </Children>
+      </Widget>
+     </Children>
     </Widget>
-  </Window>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsHeld" HoveredCursorState="@HeldCursor"/>
+    <CalradiaPlayerMenu DataSource="{Menu}"/>
+   </Children>
+  </Widget>
+ </Window>
 </Prefab>

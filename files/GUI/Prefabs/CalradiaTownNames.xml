@@ -11,10 +11,10 @@
                   <Children>
                     <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="24" Brush="Calradia.Town.Name" Brush.FontColor="@NameColor" Text="@NameText" />
                     <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="18" Brush="Calradia.Town.Clan" Text="@ClanText" IsVisible="@HasClan" />
-                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="38" SuggestedHeight="38" HorizontalAlignment="Center" MarginBottom="4" IsVisible="@HasLogo"><Children>
-                      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteCircle" Color="#0F1A24D8" />
-                      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-4" MarginRight="-4" MarginTop="-4" MarginBottom="-4" Sprite="CalradiaSoft\ring" Color="#4FE0C4FF" />
-                      <ImageIdentifierWidget DataSource="{Logo}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="6" MarginRight="6" MarginTop="6" MarginBottom="6" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" />
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="28" SuggestedHeight="28" HorizontalAlignment="Center" MarginBottom="4" IsVisible="@IsMate"><Children>
+                      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\dot" Color="#06080BEB" />
+                      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\mark_ring" Color="#A98D5CFF" />
+                      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="@Mark" Color="#FFFFFFFF" />
                     </Children></Widget>
                   </Children>
                 </ListPanel>

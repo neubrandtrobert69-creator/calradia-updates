@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.0",
-  "released": "2026-12-23T16:38:48Z",
-  "notes": "See each other in towns and taverns, hold F at a player, groups, whispers and mute, server messages in the chat",
+  "version": "0.9.1",
+  "released": "2026-12-23T18:13:20Z",
+  "notes": "Chat window you can move and resize, new round menu (hold F), simpler group and invitation windows",
   "server": "https://thickness-pat-partnerships-membership.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -20,8 +20,8 @@
     },
     {
       "path": "GUI/Brushes/CalradiaOnline.xml",
-      "size": 6542,
-      "sha256": "5a90cd09d9e4bfd7cb00611e5dcd361d7ed28b65f6c08f82c73eb57086ab26a4"
+      "size": 6958,
+      "sha256": "6727c626ca432e46ac7c94e6695b4d096976ff00e02f753255da23fa8b6ed36b"
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleBoard.xml",
@@ -50,18 +50,13 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaChat.xml",
-      "size": 8252,
-      "sha256": "48b04dcdb644cf76f235d704c72a051082278461ae9ca77db5e2afcb194dc9c9"
+      "size": 14917,
+      "sha256": "5dd636d8868be44fee6cb8cb1d7bba81adbd83c2fefa1b4befb10902ece35ffc"
     },
     {
       "path": "GUI/Prefabs/CalradiaGroup.xml",
-      "size": 4585,
-      "sha256": "6358c32229f8816c42c83ecfddb59b304ed112a98d0231c653dad988c02eb3e1"
-    },
-    {
-      "path": "GUI/Prefabs/CalradiaGroupMap.xml",
-      "size": 1727,
-      "sha256": "45c962a08f90ffc89fab638f5b0607401bb6a2cbd75a6b435bdfd0c8f0d89250"
+      "size": 4964,
+      "sha256": "6d698c32b0b3f9ae1bf2104719b2af564a64f6960d30cb2378ea38bfa6b37d50"
     },
     {
       "path": "GUI/Prefabs/CalradiaMapTalk.xml",
@@ -70,8 +65,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaPlayerMenu.xml",
-      "size": 3364,
-      "sha256": "5791258c62fc10919a2fc23c4e1084d6952213d8dabbce17828f1cf6c1eb3c3d"
+      "size": 3522,
+      "sha256": "15dcc914970b7e35e47b12ff7daabcac6c342dbba2b96b6a69fd1cac1807fe49"
     },
     {
       "path": "GUI/Prefabs/CalradiaPlayerPage.xml",
@@ -80,8 +75,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaPlayerRound.xml",
-      "size": 20493,
-      "sha256": "0e7db6a5b6bd0d7b164392685e6992a4fa5038db83e8b10ee35edc5ca8154a8a"
+      "size": 19352,
+      "sha256": "461a2f6869f63d649270b9afbcaf52ed76c85ac84af319894460ecb418868212"
     },
     {
       "path": "GUI/Prefabs/CalradiaSidesBar.xml",
@@ -110,34 +105,34 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaTownNames.xml",
-      "size": 2468,
-      "sha256": "5f1cbeb5406657dd1132472b478f6a9fa4eeb9a7df20b84abbb73a9572c5350c"
+      "size": 2252,
+      "sha256": "838b8a9037a649cb66786bce84201d3b32c2e269304c5e1a7feba569433b0957"
     },
     {
       "path": "GUI/Soft/soft.png",
-      "size": 105021,
-      "sha256": "2ad66386a851ef38b3bf25b09721779203b25c07632ae9b1cee27d1026cffc1b"
+      "size": 232842,
+      "sha256": "ddc1b2a3db55318f6c45c6f861ba8540f7f8bc84ec35708cd2923add6ab18ace"
     },
     {
       "path": "GUI/Soft/soft.txt",
-      "size": 1113,
-      "sha256": "1b2b76e774aaa4e708591020a309942165fb9b90059fc32e24160bf746f5c2fd"
+      "size": 1458,
+      "sha256": "d09ee380c8d639bdb754b0574e2643524f0162f31557f6e98aba67d72db820d5"
     },
     {
       "path": "SubModule.xml",
       "size": 815,
-      "sha256": "a21b21f73b78f8f5f9b595e60a0b295d905299ff8ea5fcdb777685dd499ef091"
+      "sha256": "8d5978f2fbabaecda6dedef8a2ff42893330626e06a67beab2ce3a8a542d2ab9"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 599040,
-      "sha256": "318c2a88054dd806d56fcbefcdf9f26ab8a21e1a7c82df82a15ed6f571cd6237"
+      "size": 605184,
+      "sha256": "b32eecf62d0231f7af68b6279dafa8fa5249c1d544b5db5d279964fff0e432f4"
     }
   ],
   "launcher": {
     "version": "1.2.1",
     "path": "launcher/CalradiaOnlineLauncher.exe",
-    "size": 386048,
-    "sha256": "34e46402568913f5414d15dfbbe0f83c25c680dfa067032400c8d5b1e6786e30"
+    "size": 514048,
+    "sha256": "f62a76c2f802bfba1a58aa0ba37b9d42c827b09465d48e34242cc2efca20a5ab"
   }
 }
