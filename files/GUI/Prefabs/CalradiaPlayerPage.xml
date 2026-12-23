@@ -1,0 +1,53 @@
+<Prefab>
+  <Constants>
+    <Constant Name="Encyclopedia.Canvas.Width" BrushName="Encyclopedia.Canvas" BrushLayer="Default" BrushValueType="Width"/>
+    <Constant Name="Encyclopedia.Canvas.Height" BrushName="Encyclopedia.Canvas" BrushLayer="Default" BrushValueType="Height"/>
+    <Constant Name="Encyclopedia.Width" Value="!Encyclopedia.Canvas.Width" Additive="-35"/>
+    <Constant Name="Encyclopedia.Height" Value="!Encyclopedia.Canvas.Height" Additive="-202"/>
+  </Constants>
+  <Window>
+    <!-- A player's page in the encyclopedia: name, logo and clan on the left, the facts and the hero on the right. -->
+    <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true" Brush="Encyclopedia.Page.SoundBrush">
+      <Children>
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Encyclopedia.Width" SuggestedHeight="!Encyclopedia.Height" HorizontalAlignment="Center" VerticalAlignment="Center" MarginTop="156" DoNotAcceptEvents="true">
+          <Children>
+
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="370" HorizontalAlignment="Left" DoNotAcceptEvents="true">
+              <Children>
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="70" MarginLeft="15" MarginRight="15" MarginTop="15" Brush="Encyclopedia.SubPage.Title.Text" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@NameText" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="32" MarginTop="88" Brush="Encyclopedia.SubPage.Info.Text" Brush.TextHorizontalAlignment="Center" Brush.FontColor="#7FD98BFF" Text="@StatusText" IsVisible="@IsOnline" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="32" MarginTop="88" Brush="Encyclopedia.SubPage.Info.Text" Brush.TextHorizontalAlignment="Center" Brush.FontColor="#9A9284FF" Text="@StatusText" IsVisible="@IsOffline" />
+                <MaskedTextureWidget DataSource="{Logo}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="243" SuggestedHeight="398" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="135" Brush="Encyclopedia.Clan.Banner" IsBig="true" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="60" MarginLeft="15" MarginRight="15" MarginTop="545" Brush="Encyclopedia.SubPage.Info.Text" Brush.TextHorizontalAlignment="Center" Brush.FontColor="#E1BE8FFF" Brush.FontSize="28" Text="@ClanText" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Right" Sprite="Encyclopedia\divider_vertical" />
+              </Children>
+            </Widget>
+
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="372" DoNotAcceptEvents="true" ClipContents="true">
+              <Children>
+                <CharacterTableauWidget DataSource="{Hero}" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="430" HorizontalAlignment="Right" VerticalAlignment="Bottom" BannerCodeText="@BannerCodeText" BodyProperties="@BodyProperties" CharStringId="@CharStringId" EquipmentCode="@EquipmentCode" IsFemale="@IsFemale" MountCreationKey="@MountCreationKey" StanceIndex="@StanceIndex" ArmorColor1="@ArmorColor1" ArmorColor2="@ArmorColor2" Race="@Race" IsEnabled="false" />
+                <ListPanel WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="420" HorizontalAlignment="Left" MarginLeft="30" MarginTop="25" StackLayout.LayoutMethod="VerticalTopToBottom" DoNotAcceptEvents="true">
+                  <Children>
+                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Brush="Encyclopedia.SubPage.Header.Text" Brush.TextHorizontalAlignment="Left" Text="@AboutText" />
+                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" MarginTop="8" MarginBottom="12" Sprite="BlankWhiteSquare_9" Color="#EED4A9FF" AlphaFactor="0.25" />
+                    <ListPanel DataSource="{Facts}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
+                      <ItemTemplate>
+                        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="38">
+                          <Children>
+                            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="110" Brush="Encyclopedia.Stat.DefinitionText" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Brush.FontSize="24" Text="@Definition" />
+                            <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="115" Brush="Encyclopedia.Stat.ValueText" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Brush.FontSize="24" Text="@Value" />
+                          </Children>
+                        </Widget>
+                      </ItemTemplate>
+                    </ListPanel>
+                  </Children>
+                </ListPanel>
+              </Children>
+            </Widget>
+
+          </Children>
+        </Widget>
+      </Children>
+    </BrushWidget>
+  </Window>
+</Prefab>

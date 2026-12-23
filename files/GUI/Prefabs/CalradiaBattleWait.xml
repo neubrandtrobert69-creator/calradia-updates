@@ -1,85 +1,135 @@
 <Prefab>
   <Window>
-    <!-- Before a battle between players: who fights whom (top), the seconds until it starts (left). -->
+    <!-- Before a battle between players: one plate at the top of the map. Own side left, the enemy right, each in the colour of its clan, the seconds in the middle. -->
     <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
       <Children>
-        <!-- while the player is in it the map takes no clicks -->
-        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsIn" />
 
-        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="190" VerticalAlignment="Top" StackLayout.LayoutMethod="HorizontalLeftToRight">
+        <!-- in the inventory, the party screen, ...: only the seconds -->
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="330" SuggestedHeight="50" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="110" IsVisible="@IsElsewhere">
           <Children>
-            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#0B0E13F0" />
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#B98F4FFF" />
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="28" SuggestedHeight="36" VerticalAlignment="Center" MarginLeft="22" Sprite="SPGeneral\MapOverlay\Encounter\WarIcon" />
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="40" Brush="GameMenu.Text" Brush.FontSize="26" Text="@TimeText" />
+          </Children>
+        </Widget>
+
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="14" StackLayout.LayoutMethod="VerticalTopToBottom" IsVisible="@IsOnMap">
+          <Children>
+
+            <!-- the plate -->
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@PlateWidth" SuggestedHeight="158" HorizontalAlignment="Center">
               <Children>
-                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginRight="-25" Sprite="SPGeneral\MapOverlay\army_bar" HorizontalFlip="true" />
-                <ListPanel DoNotAcceptEvents="true" DataSource="{Attackers}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Right" MarginRight="180" MarginTop="12" StackLayout.LayoutMethod="HorizontalRightToLeft">
-        <ItemTemplate>
-          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="125" SuggestedHeight="150" MarginRight="15">
-            <Children>
-              <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="125" SuggestedHeight="92" Sprite="SPGeneral\MapOverlay\army_bar_portrait_slot" HorizontalFlip="true" />
-              <ImageIdentifierWidget DataSource="{Visual}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="117" SuggestedHeight="85" MarginLeft="4" MarginTop="4" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" />
-              <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="25" HorizontalAlignment="Right" MarginRight="8" MarginTop="7" Brush="EncounterTextBrush" Brush.FontSize="20" Text="@SizeText" />
-              <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="45" VerticalAlignment="Bottom" MarginBottom="7" Brush="EncounterTextBrush" Brush.FontSize="17" Text="@NameText" Brush.FontColor="#8CDBB5FF" IsVisible="@IsMe" />
-              <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="45" VerticalAlignment="Bottom" MarginBottom="7" Brush="EncounterTextBrush" Brush.FontSize="17" Text="@NameText" Brush.FontColor="#4EE04CFF" IsVisible="@IsFriend" />
-              <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="45" VerticalAlignment="Bottom" MarginBottom="7" Brush="EncounterTextBrush" Brush.FontSize="17" Text="@NameText" Brush.FontColor="#DD5454FF" IsVisible="@IsEnemy" />
-            </Children>
-          </Widget>
-        </ItemTemplate>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#0B0E13F2" />
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="#B98F4FFF" />
+
+                <!-- a breath of the sides' colours -->
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="2" MarginBottom="6">
+                  <Children>
+                    <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                      <Children>
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="horizontal_gradient_divider" Color="@OurColour" AlphaFactor="0.6" />
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="horizontal_gradient_divider" HorizontalFlip="true" Color="@TheirColour" AlphaFactor="0.6" />
+                      </Children>
+                    </ListPanel>
+                  </Children>
+                </Widget>
+
+                <!-- who is stronger: our colour meets theirs -->
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="6" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="@TheirColour" />
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@OurBar" SuggestedHeight="6" HorizontalAlignment="Left" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="@OurColour" />
+
+                <!-- own side -->
+                <ListPanel DoNotAcceptEvents="true" DataSource="{Ours}" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="146" HorizontalAlignment="Left" MarginLeft="14" MarginTop="12" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                  <ItemTemplate>
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@CardWidth" SuggestedHeight="134">
+                      <Children>
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="112" SuggestedHeight="82" HorizontalAlignment="Center">
+                          <Children>
+                            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="@Colour" />
+                            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" Sprite="BlankWhiteSquare_9" Color="#191D24FF" />
+                            <ImageIdentifierWidget DataSource="{Visual}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" />
+                            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="22" HorizontalAlignment="Right" VerticalAlignment="Top" MarginLeft="2" MarginRight="2" MarginTop="2" Sprite="BlankWhiteSquare_9" Color="#0B0E13D0" IsVisible="@ShowsMen">
+                              <Children><TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="EncounterTextBrush" Brush.FontSize="19" Brush.TextHorizontalAlignment="Center" Text="@SizeText" /></Children>
+                            </Widget>
+                          </Children>
+                        </Widget>
+                        <MaskedTextureWidget DataSource="{Logo}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="38" SuggestedHeight="48" HorizontalAlignment="Center" PositionXOffset="-52" MarginTop="44" Brush="Flat.Tuple.Banner.Small.Hero" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" />
+                        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="24" MarginTop="88" Brush="EncounterTextBrush" Brush.FontSize="21" Brush.TextHorizontalAlignment="Center" Text="@NameText" />
+                        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="20" MarginTop="111" Brush="EncounterTextBrush" Brush.FontSize="16" Brush.FontColor="#C9A66BFF" Brush.TextHorizontalAlignment="Center" Text="@TagText" />
+                      </Children>
+                    </Widget>
+                  </ItemTemplate>
                 </ListPanel>
+                <!-- the enemy -->
+                <ListPanel DoNotAcceptEvents="true" DataSource="{Theirs}" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="146" HorizontalAlignment="Right" MarginRight="14" MarginTop="12" StackLayout.LayoutMethod="HorizontalRightToLeft">
+                  <ItemTemplate>
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@CardWidth" SuggestedHeight="134">
+                      <Children>
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="112" SuggestedHeight="82" HorizontalAlignment="Center">
+                          <Children>
+                            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="@Colour" />
+                            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" Sprite="BlankWhiteSquare_9" Color="#191D24FF" />
+                            <ImageIdentifierWidget DataSource="{Visual}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" />
+                            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="22" HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="2" MarginRight="2" MarginTop="2" Sprite="BlankWhiteSquare_9" Color="#0B0E13D0" IsVisible="@ShowsMen">
+                              <Children><TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="EncounterTextBrush" Brush.FontSize="19" Brush.TextHorizontalAlignment="Center" Text="@SizeText" /></Children>
+                            </Widget>
+                          </Children>
+                        </Widget>
+                        <MaskedTextureWidget DataSource="{Logo}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="38" SuggestedHeight="48" HorizontalAlignment="Center" PositionXOffset="52" MarginTop="44" Brush="Flat.Tuple.Banner.Small.Hero" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" />
+                        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="24" MarginTop="88" Brush="EncounterTextBrush" Brush.FontSize="21" Brush.TextHorizontalAlignment="Center" Text="@NameText" />
+                        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="20" MarginTop="111" Brush="EncounterTextBrush" Brush.FontSize="16" Brush.FontColor="#C9A66BFF" Brush.TextHorizontalAlignment="Center" Text="@TagText" />
+                      </Children>
+                    </Widget>
+                  </ItemTemplate>
+                </ListPanel>
+
+                <!-- the middle: men, seconds, men -->
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="340" SuggestedHeight="146" HorizontalAlignment="Center" MarginTop="6">
+                  <Children>
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="56" HorizontalAlignment="Left" MarginTop="32" Brush="GameMenu.Text" Brush.FontSize="46" Brush.FontColor="@OurNumber" Text="@OurMen" />
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="24" HorizontalAlignment="Left" MarginTop="86" Brush="EncounterTextBrush" Brush.FontSize="18" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Center" Text="@MenText" />
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="56" HorizontalAlignment="Right" MarginTop="32" Brush="GameMenu.Text" Brush.FontSize="46" Brush.FontColor="@TheirNumber" Text="@TheirMen" />
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="24" HorizontalAlignment="Right" MarginTop="86" Brush="EncounterTextBrush" Brush.FontSize="18" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Center" Text="@MenText" />
+
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="136" SuggestedHeight="136" HorizontalAlignment="Center" MarginTop="2">
+                      <Children>
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="14" MarginRight="14" MarginTop="14" MarginBottom="14" Sprite="BlankWhiteCircle" Color="#12151BFF" />
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="64" SuggestedHeight="84" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="SPGeneral\MapOverlay\Encounter\WarIcon" AlphaFactor="0.22" />
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="SPGeneral\Nameplates\DayFrame@2x" />
+                        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="58" Text="@SecondText" IsHidden="@IsLast" />
+                        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="66" Brush.FontColor="#FF6B55FF" Text="@SecondText" IsVisible="@IsLast" />
+                      </Children>
+                    </Widget>
+                  </Children>
+                </Widget>
               </Children>
             </Widget>
-            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+
+            <!-- one line under it: what can be done now -->
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="640" SuggestedHeight="38" HorizontalAlignment="Center" MarginTop="0" IsHidden="@MayHelp">
               <Children>
-                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-25" Sprite="SPGeneral\MapOverlay\army_bar" />
-                <ListPanel DoNotAcceptEvents="true" DataSource="{Defenders}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" MarginLeft="180" MarginTop="12" StackLayout.LayoutMethod="HorizontalLeftToRight">
-        <ItemTemplate>
-          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="125" SuggestedHeight="150" MarginLeft="15">
-            <Children>
-              <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="125" SuggestedHeight="92" Sprite="SPGeneral\MapOverlay\army_bar_portrait_slot" />
-              <ImageIdentifierWidget DataSource="{Visual}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="117" SuggestedHeight="85" MarginLeft="4" MarginTop="4" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" />
-              <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="25" HorizontalAlignment="Right" MarginRight="8" MarginTop="7" Brush="EncounterTextBrush" Brush.FontSize="20" Text="@SizeText" />
-              <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="45" VerticalAlignment="Bottom" MarginBottom="7" Brush="EncounterTextBrush" Brush.FontSize="17" Text="@NameText" Brush.FontColor="#8CDBB5FF" IsVisible="@IsMe" />
-              <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="45" VerticalAlignment="Bottom" MarginBottom="7" Brush="EncounterTextBrush" Brush.FontSize="17" Text="@NameText" Brush.FontColor="#4EE04CFF" IsVisible="@IsFriend" />
-              <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="45" VerticalAlignment="Bottom" MarginBottom="7" Brush="EncounterTextBrush" Brush.FontSize="17" Text="@NameText" Brush.FontColor="#DD5454FF" IsVisible="@IsEnemy" />
-            </Children>
-          </Widget>
-        </ItemTemplate>
+                <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                  <Children>
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="General\InitialMenu\main_menu_gradient_left" HorizontalFlip="true" />
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="General\InitialMenu\main_menu_gradient_left" />
+                  </Children>
                 </ListPanel>
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="21" Text="@MessageText" />
               </Children>
             </Widget>
+            <!-- the same button as in the battle statistics -->
+            <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="300" SuggestedHeight="48" HorizontalAlignment="Center" MarginTop="10" Brush="Calradia.Soft.Button" Command.Click="ExecuteHelp" IsVisible="@MayHelp" UpdateChildrenStates="true">
+              <Children>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn" Color="#0B0E13FF" AlphaFactor="0.88" />
+                <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn" Color="#B98F4FFF" Strength="0.5" />
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn_line" Color="#B98F4FFF" AlphaFactor="0.85" />
+                <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn_line" Color="#FFE9C4FF" Strength="1" />
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="22" Brush.FontColor="#F0E6D2FF" Text="@HelpText" />
+              </Children>
+            </ButtonWidget>
           </Children>
         </ListPanel>
-
-        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="329" SuggestedHeight="201" HorizontalAlignment="Center" VerticalAlignment="Top" Sprite="SPGeneral\MapOverlay\Encounter\battle_header">
-          <Children>
-            <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="50" MarginTop="15" Brush="GameMenu.Text" Brush.FontSize="45" Text="@TitleText" />
-            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="60" HorizontalAlignment="Center" MarginTop="83" Sprite="SPGeneral\MapOverlay\Encounter\WarIcon" />
-            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="100" SuggestedHeight="34" HorizontalAlignment="Center" PositionXOffset="-70" MarginTop="95" Brush="GameMenu.Text" Brush.FontSize="34" Text="@AttackerMen" />
-            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="100" SuggestedHeight="34" HorizontalAlignment="Center" PositionXOffset="70" MarginTop="95" Brush="GameMenu.Text" Brush.FontSize="34" Text="@DefenderMen" />
-            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="130" SuggestedHeight="10" HorizontalAlignment="Left" MarginLeft="30" MarginTop="151">
-              <Children><Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@AttackerBar" HorizontalAlignment="Right" Sprite="BlankWhiteSquare_9" Color="#7B1FA2FF" /></Children>
-            </Widget>
-            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="130" SuggestedHeight="10" HorizontalAlignment="Right" MarginRight="30" MarginTop="151">
-              <Children><Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@DefenderBar" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#B71C1CFF" /></Children>
-            </Widget>
-          </Children>
-        </Widget>
-
-        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="520" SuggestedHeight="640" HorizontalAlignment="Left" VerticalAlignment="Center" PositionYOffset="-30">
-          <Children>
-            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="445" SuggestedHeight="610" HorizontalAlignment="Left" MarginLeft="37" MarginTop="14" ClipContents="true">
-              <Children>
-                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="445" SuggestedHeight="805" Sprite="wait_ambush" />
-                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="250" Sprite="BlankWhiteSquare_9" Color="#00131FFF" AlphaFactor="0.75" />
-                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="110" MarginLeft="25" MarginRight="25" MarginTop="25" Brush="GameMenu.Text" Brush.FontSize="28" Text="@MessageText" />
-                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="50" MarginLeft="25" MarginRight="25" MarginTop="165" Brush="GameMenu.Text" Brush.FontSize="28" Text="@TimeText" />
-                <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="360" SuggestedHeight="64" HorizontalAlignment="Center" MarginTop="290" Brush="ButtonBrush2" Command.Click="ExecuteHelp" IsVisible="@MayHelp">
-                  <Children><TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="26" Text="@HelpText" /></Children>
-                </ButtonWidget>
-              </Children>
-            </Widget>
-            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="484" SuggestedHeight="640" MarginLeft="17" Sprite="SPGeneral\GameMenu\panel_frame" />
-          </Children>
-        </Widget>
       </Children>
     </Widget>
   </Window>

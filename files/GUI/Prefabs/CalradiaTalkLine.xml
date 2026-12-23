@@ -1,0 +1,94 @@
+<Prefab>
+ <!-- Made by Design/style/talk.py: one answer of the talk screen; the one under the mouse gets a rounded outline. -->
+ <Window>
+  <ConversationOptionListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" OptionButtonWidget="OptionButtonParent\OptionButton">
+   <Children>
+    <NavigationTargetSwitcher FromTarget="..\." ToTarget="..\OptionButtonParent"/>
+    <Widget Id="OptionButtonParent" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" UpdateChildrenStates="true">
+     <Children>
+      <ButtonWidget Id="OptionButton" DoNotPassEventsToChildren="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Command.Click="ExecuteAction" Command.HoverBegin="SetCurrentAnswer" Command.HoverEnd="ResetCurrentAnswer" Brush="Calradia.Talk.Button" IsEnabled="@IsEnabled" UpdateChildrenStates="true">
+       <Children>
+        <DimensionSyncWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" WidgetToCopyHeightFrom="..\Text" DimensionToSync="Vertical" PaddingAmount="0">
+         <Children>
+          <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-14" MarginRight="-14" MarginTop="-13" MarginBottom="-14" Sprite="CalradiaSoft\pill_fill" Color="#C49A62FF" Strength="0.6"/>
+          <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-14" MarginRight="-14" MarginTop="-13" MarginBottom="-14" Sprite="CalradiaSoft\pill_line" Color="#F0D9A8FF"/>
+          <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="1" VerticalAlignment="Bottom" MarginLeft="14" MarginRight="14" Sprite="CalradiaSoft\line" Color="#E8D2AEFF" Strength="0.38" Opposite="true"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="3" HorizontalAlignment="Left" MarginLeft="14" MarginTop="13" MarginBottom="13" IsVisible="@IsSpecial" Sprite="BlankWhiteSquare_9" Color="#F0A93AFF"/>
+         </Children>
+        </DimensionSyncWidget>
+        <RichTextWidget DoNotAcceptEvents="true" Id="Text" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MinHeight="38" MarginLeft="24" MarginRight="24" Brush="Calradia.Talk.Line" IsEnabled="@IsEnabled" Text="@ItemText"/>
+       </Children>
+      </ButtonWidget>
+      <HintWidget DataSource="{OptionHint}" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="38" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" DoNotAcceptEvents="true"/>
+     </Children>
+    </Widget>
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" IsVisible="@HasPersuasion">
+     <Children>
+      <PersuasionResultChanceContainerListPanel DoNotAcceptEvents="true" DataSource="{PersuasionItem}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" CritFailWidget="CritFailParent" FailWidget="FailParent" SuccessWidget="SuccessParent" CritSuccessWidget="CritSuccessParent" Command.OnReadyToContinue="ExecuteReadyToContinue" IsResultReady="@IsPersuasionResultReady" ResultIndex="@PersuasionResultIndex" StayTime="2.5" MarginLeft="8" Brush="ConversationItem.Persuasion.SoundBrush">
+       <Children>
+        <Widget Id="CritFailParent" DataSource="{CritFailHint}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" DoNotPassEventsToChildren="true" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint">
+         <Children>
+          <PersuasionChanceVisualListPanel DoNotAcceptEvents="true" DataSource="{..}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" ChanceValue="@CritFailChance" StackLayout.LayoutMethod="VerticalTopToBottom" MinWidth="58">
+           <Children>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="29" HorizontalAlignment="Center" Sprite="Conversation\persuasion_critical_fail" VerticalFlip="true" Color="#C9433AFF"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" Brush="Conversation.PersuasionItem.ChanceValue.Text" Text="@CritFailChanceText"/>
+           </Children>
+          </PersuasionChanceVisualListPanel>
+         </Children>
+        </Widget>
+        <Widget Id="FailParent" DataSource="{FailHint}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" DoNotPassEventsToChildren="true" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint">
+         <Children>
+          <PersuasionChanceVisualListPanel DoNotAcceptEvents="true" DataSource="{..}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" ChanceValue="@FailChance" IsFailChance="true" StackLayout.LayoutMethod="VerticalTopToBottom" MinWidth="58">
+           <Children>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="29" HorizontalAlignment="Center" Sprite="Conversation\persuasion_fail" VerticalFlip="true" Color="#C9433AFF"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" Brush="Conversation.PersuasionItem.ChanceValue.Text" Text="@FailChanceText"/>
+           </Children>
+          </PersuasionChanceVisualListPanel>
+         </Children>
+        </Widget>
+        <Widget Id="SuccessParent" DataSource="{SuccessHint}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" DoNotPassEventsToChildren="true" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint">
+         <Children>
+          <PersuasionChanceVisualListPanel DoNotAcceptEvents="true" DataSource="{..}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" ChanceValue="@SuccessChance" StackLayout.LayoutMethod="VerticalTopToBottom" MinWidth="58">
+           <Children>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="29" HorizontalAlignment="Center" Sprite="Conversation\persuasion_success" Color="#ADAD49FF"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" Brush="Conversation.PersuasionItem.ChanceValue.Text" Text="@SuccessChanceText"/>
+           </Children>
+          </PersuasionChanceVisualListPanel>
+         </Children>
+        </Widget>
+        <Widget Id="CritSuccessParent" DataSource="{CritSuccessHint}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" DoNotPassEventsToChildren="true" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint">
+         <Children>
+          <PersuasionChanceVisualListPanel DoNotAcceptEvents="true" DataSource="{..}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" ChanceValue="@CritSuccessChance" StackLayout.LayoutMethod="VerticalTopToBottom" MinWidth="58">
+           <Children>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="29" HorizontalAlignment="Center" Sprite="Conversation\persuasion_critical_success" Color="#ADAD49FF"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" Brush="Conversation.PersuasionItem.ChanceValue.Text" Text="@CritSuccessChanceText"/>
+           </Children>
+          </PersuasionChanceVisualListPanel>
+         </Children>
+        </Widget>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="40" VerticalAlignment="Center" IsVisible="@IsABlockingOption">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="29" HorizontalAlignment="Center" Sprite="Conversation\persuasion_option_blocked" Color="#C9433AFF">
+           <Children>
+            <HintWidget DataSource="{BlockingOptionHint}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint"/>
+           </Children>
+          </Widget>
+         </Children>
+        </Widget>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="40" VerticalAlignment="Center" IsVisible="@IsAProgressingOption">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="29" HorizontalAlignment="Center" Sprite="Conversation\persuasion_pass" Color="#FEC157FF">
+           <Children>
+            <HintWidget DataSource="{ProgressingOptionHint}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint"/>
+           </Children>
+          </Widget>
+         </Children>
+        </Widget>
+       </Children>
+      </PersuasionResultChanceContainerListPanel>
+     </Children>
+    </Widget>
+   </Children>
+  </ConversationOptionListPanel>
+ </Window>
+</Prefab>

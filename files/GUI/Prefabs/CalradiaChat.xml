@@ -3,14 +3,12 @@
     <Constant Name="Chat.Width" Value="520" />
     <Constant Name="Chat.Height" Value="300" />
     <Constant Name="Chat.Tab.Width" Value="92" />
-    <!-- above the game's menu bar at the bottom of the map (about 100 high) -->
-    <Constant Name="Chat.Bottom" Value="125" />
   </Constants>
   <Window>
     <!-- The chat window of Calradia Online: bottom left, above the game's menus. -->
     <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
       <Children>
-        <Widget Id="ChatBox" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Chat.Width" SuggestedHeight="!Chat.Height" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="20" MarginBottom="!Chat.Bottom">
+        <Widget Id="ChatBox" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Chat.Width" SuggestedHeight="!Chat.Height" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="20" MarginBottom="@Bottom">
           <Children>
 
             <!-- dark box, only while typing -->

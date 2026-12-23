@@ -1,0 +1,37 @@
+sheet 1400 900
+icon_keep 4 4 112 84
+icon_arena 120 4 112 84
+icon_mug 236 4 112 84
+icon_scales 352 4 112 84
+icon_walk 468 4 112 84
+icon_gear 584 4 112 84
+icon_users 700 4 112 84
+icon_plus 816 4 112 84
+icon_server 932 4 112 84
+icon_update 1048 4 112 84
+icon_steam 1164 4 112 84
+pill_line 4 96 1290 172
+pill_fill 4 276 1290 172
+line 4 456 1200 4
+fade_down 4 468 64 256
+shadow 80 468 160 160 70 70 70 70
+tab 252 468 96 144
+ring 360 468 256 256
+spark 624 468 128 128
+round 760 468 64 64 16 16 16 16
+round_line 832 468 64 64 16 16 16 16
+icon_level 4 732 112 84
+icon_coin 120 732 112 84
+icon_food 236 732 112 84
+icon_sword 352 732 112 84
+icon_cup 468 732 112 84
+icon_skull 584 732 112 84
+icon_banner 700 732 112 84
+icon_clock 816 732 112 84
+btn 760 544 104 52 26 26 0 0
+btn_line 872 544 104 52 26 26 0 0
+big 760 604 144 72 36 36 0 0
+big_line 912 604 144 72 36 36 0 0
+big_shine 1064 604 144 72 36 36 0 0
+big_glow 1064 468 184 112 56 56 0 0
+round_out 904 468 64 64 16 16 16 16

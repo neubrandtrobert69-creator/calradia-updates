@@ -1,0 +1,119 @@
+<Prefab>
+ <!-- Made by Design/style/talk.py: the talk screen, brown and see-through: who speaks and what is said in a box on the left, the answers in a box of their own on the right. -->
+ <Window>
+  <ConversationScreenButtonWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Conversation.Screen" AnswerList="Bottom\Panel\Answers\Content\AnswerListContainer\AnswerList" ContinueButton="ContinueButton" Command.OnFinalSelection="ExecuteFinalizeSelection" IsPersuasionActive="@IsPersuading" FrictionEnabled="false">
+   <Children>
+    <NavigationScopeTargeter ScopeID="SPConversationClickToContinueButtonScope" ScopeParent="..\ContinueButton" IsDefaultNavigationScope="true"/>
+    <ButtonWidget Id="ContinueButton" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsDisabled="true" IsVisible="false" Command.Click="ExecuteContinue"/>
+    <ListPanel DoNotAcceptEvents="true" Id="Bottom" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Bottom" MarginBottom="34" StackLayout.LayoutMethod="VerticalTopToBottom">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="520" SuggestedHeight="96" HorizontalAlignment="Center" MarginBottom="14" IsVisible="@IsPersuading">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#2A1B10FF" AlphaFactor="0.8"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Top" Sprite="CalradiaSoft\line" Color="#B98F4FFF" AlphaFactor="0.9"/>
+        <ConversationPersuasionProgressRichTextWidget DataSource="{Persuasion}" DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" MarginTop="8" Text="@ProgressText" StayTime="2.5" Brush="Conversation.Persuasion.Progress.Text" ClipContents="false"/>
+        <Widget DoNotAcceptEvents="true" DataSource="{Persuasion}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="12">
+         <Children>
+          <ListPanel DoNotAcceptEvents="true" DataSource="{PersuasionProgress}" Id="ProgressClipWidget" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren">
+           <ItemTemplate>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="32" SuggestedHeight="32" MarginLeft="7" MarginRight="7">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="20" SuggestedHeight="20" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="BlankWhiteCircle" Color="#B98F4FFF" IsVisible="@IsActive"/>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="Conversation\empty_circle" Color="#B98F4FFF"/>
+             </Children>
+            </Widget>
+           </ItemTemplate>
+          </ListPanel>
+         </Children>
+        </Widget>
+        <Widget DoNotAcceptEvents="true" DataSource="{Persuasion}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+         <Children>
+          <HintWidget DataSource="{PersuasionHint}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint"/>
+         </Children>
+        </Widget>
+       </Children>
+      </Widget>
+      <ListPanel DoNotAcceptEvents="true" Id="Panel" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <Widget DoNotAcceptEvents="true" Id="Said" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="520" VerticalAlignment="Bottom">
+         <Children>
+          <DimensionSyncWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" WidgetToCopyHeightFrom="..\Content" DimensionToSync="Vertical" PaddingAmount="0">
+           <Children>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-28" MarginRight="-28" MarginTop="-28" MarginBottom="-28" Sprite="CalradiaSoft\shadow" Color="#120A05FF" AlphaFactor="0.65"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#2A1B10FF" AlphaFactor="0.74"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="110" VerticalAlignment="Top" Sprite="CalradiaSoft\fade_down" Color="#6B4726FF" AlphaFactor="0.3"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Top" Sprite="CalradiaSoft\line" Color="#B98F4FFF"/>
+           </Children>
+          </DimensionSyncWidget>
+          <Widget DoNotAcceptEvents="true" Id="Content" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MinHeight="132">
+           <Children>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="520">
+             <Children>
+              <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginLeft="28" MarginRight="24" MarginTop="10" MarginBottom="16" StackLayout.LayoutMethod="VerticalTopToBottom">
+               <Children>
+                <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="34" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                 <Children>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="29" SuggestedHeight="29" VerticalAlignment="Center" MarginRight="9" IsVisible="@IsBannerEnabled">
+                   <Children>
+                    <ImageIdentifierWidget Id="ConversedHeroBanner" DoNotAcceptEvents="true" DataSource="{ConversedHeroBanner}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AdditionalArgs="@AdditionalArgs" HideWhenNull="true" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+                    <HintWidget DataSource="{FactionHint}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint"/>
+                   </Children>
+                  </Widget>
+                  <NavigationScopeTargeter ScopeID="SPConversationCharacterNameScope" ScopeParent="..\CharacterName" DoNotAutoGainNavigationOnInit="true"/>
+                  <ButtonWidget Id="CharacterName" DoNotPassEventsToChildren="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Command.AlternateClick="ExecuteConversedHeroLink" Command.Click="ExecuteConversedHeroLink" Command.HoverBegin="ExecuteHeroTooltip" Command.HoverEnd="ExecuteCloseTooltip" UpdateChildrenStates="true" IsEnabled="@IsCurrentCharacterValidInEncyclopedia">
+                   <Children>
+                    <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true" Brush="Calradia.Talk.Name" Text="@CurrentCharacterNameLbl" HoveredCursorState="RightClickLink" GamepadNavigationIndex="0"/>
+                   </Children>
+                  </ButtonWidget>
+                 </Children>
+                </ListPanel>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" MarginLeft="-26" MarginRight="40" MarginTop="1" Sprite="CalradiaSoft\line" Color="#B98F4FFF" AlphaFactor="0.9"/>
+                <RichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="9" Brush="Calradia.Talk.Text" Command.LinkAlternateClick="ExecuteLink" Command.LinkClick="ExecuteLink" Text="@DialogText"/>
+               </Children>
+              </ListPanel>
+             </Children>
+            </Widget>
+           </Children>
+          </Widget>
+         </Children>
+        </Widget>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="1"/>
+        <Widget DoNotAcceptEvents="true" Id="Answers" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="540" VerticalAlignment="Bottom">
+         <Children>
+          <DimensionSyncWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" WidgetToCopyHeightFrom="..\Content" DimensionToSync="Vertical" PaddingAmount="0">
+           <Children>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-28" MarginRight="-28" MarginTop="-28" MarginBottom="-28" Sprite="CalradiaSoft\shadow" Color="#120A05FF" AlphaFactor="0.65"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#2A1B10FF" AlphaFactor="0.74"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="110" VerticalAlignment="Top" Sprite="CalradiaSoft\fade_down" Color="#6B4726FF" AlphaFactor="0.3"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Top" Sprite="CalradiaSoft\line" Color="#B98F4FFF"/>
+           </Children>
+          </DimensionSyncWidget>
+          <Widget DoNotAcceptEvents="true" Id="Content" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MinHeight="132">
+           <Children>
+            <NavigationScopeTargeter ScopeID="SPConversationItemsScope" ScopeParent="..\AnswerListContainer" ScopeMovements="Vertical" HasCircularMovement="true" IsDefaultNavigationScope="true"/>
+            <Widget DoNotAcceptEvents="true" Id="AnswerListContainer" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="540" VerticalAlignment="Center">
+             <Children>
+              <NavigatableListPanel DoNotAcceptEvents="true" DataSource="{AnswerList}" Id="AnswerList" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginLeft="14" MarginRight="20" MarginTop="10" MarginBottom="10" StackLayout.LayoutMethod="VerticalTopToBottom">
+               <ItemTemplate>
+                <CalradiaTalkLine/>
+               </ItemTemplate>
+              </NavigatableListPanel>
+             </Children>
+            </Widget>
+           </Children>
+          </Widget>
+         </Children>
+        </Widget>
+       </Children>
+      </ListPanel>
+     </Children>
+    </ListPanel>
+    <SoftContinueWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="500" SuggestedHeight="50" HorizontalAlignment="Center" VerticalAlignment="Bottom" PositionXOffset="283" MarginBottom="75" Button="..\ContinueButton">
+     <Children>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="20" Brush.FontColor="#F0D9A8FF" Brush.TextHorizontalAlignment="Center" Text="@ContinueText"/>
+     </Children>
+    </SoftContinueWidget>
+   </Children>
+  </ConversationScreenButtonWidget>
+ </Window>
+</Prefab>

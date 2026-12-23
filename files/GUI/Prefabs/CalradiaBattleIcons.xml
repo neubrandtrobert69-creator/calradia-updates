@@ -1,0 +1,18 @@
+<Prefab>
+  <Window>
+    <!-- The crossed swords above battles between players on the map. -->
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+      <Children>
+        <Widget DataSource="{Icons}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+          <ItemTemplate>
+            <MapEventVisualItemWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" Position="@Position" IsVisibleOnMap="@IsVisibleOnMap">
+              <Children>
+                <MapEventVisualBrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="80" SuggestedHeight="59" HorizontalAlignment="Center" VerticalAlignment="Top" Brush="MapEvent.Visual.Brush" MapEventType="@EventType" />
+              </Children>
+            </MapEventVisualItemWidget>
+          </ItemTemplate>
+        </Widget>
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

@@ -1,0 +1,79 @@
+<Brushes>
+  <!-- the picture of "Players" on the first page of the encyclopedia -->
+  <Brush Name="CalradiaEncyclopediaPlayers" BaseBrush="Encyclopedia.Home.Button.Base">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="Encyclopedia\hero" Color="#FFFFFFFF" />
+    </Layers>
+  </Brush>
+
+  <!-- the soft look (menus) -->
+  <Brush Name="Calradia.Soft.Button">
+    <SoundProperties>
+      <EventSounds><EventSound EventName="Click" Audio="default" /></EventSounds>
+    </SoundProperties>
+  </Brush>
+  <Brush Name="Calradia.Soft.Line" Font="Galahad" FontSize="23" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles><Style Name="Default" FontColor="#ECE4D4FF" TextGlowColor="#0A1420FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" /></Styles>
+  </Brush>
+  <Brush Name="Calradia.Soft.Line.Hovered" Font="Galahad" FontSize="23" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles><Style Name="Default" FontColor="#FFF8E8FF" TextGlowColor="#0A1420FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" /></Styles>
+  </Brush>
+  <Brush Name="Calradia.Soft.Line.Disabled" Font="Galahad" FontSize="23" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles><Style Name="Default" FontColor="#ECE4D466" TextGlowColor="#0A1420FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" /></Styles>
+  </Brush>
+  <Brush Name="Calradia.Soft.Input" BaseBrush="ClanNaming.NameInput.Text" Font="Galahad" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles><Style Name="Default" FontColor="#FFF8E8FF" FontSize="24" TextGlowColor="#0A1420FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" /></Styles>
+  </Brush>
+  <Brush Name="Calradia.Soft.Title" Font="Galahad" FontSize="34" TextHorizontalAlignment="Center">
+    <Styles><Style Name="Default" FontColor="#F3EAD6FF" TextGlowColor="#0A1420FF" /></Styles>
+  </Brush>
+  <Brush Name="Calradia.Soft.Text" BaseBrush="Info.Text" Font="Galahad" FontSize="23" TextHorizontalAlignment="Left">
+    <Styles>
+      <Style Name="Default" FontColor="#ECE4D4FF" TextGlowColor="#0A1420FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" />
+      <Style Name="Link.Settlement" FontColor="#DBA35AFF" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Settlement.MouseOver" FontColor="#DBA35AFF" TextColorFactor="1.35" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Settlement.MouseDown" FontColor="#DBA35AFF" TextColorFactor="0.75" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Hero" FontColor="#8FA6DEFF" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Hero.MouseOver" FontColor="#8FA6DEFF" TextColorFactor="1.35" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Hero.MouseDown" FontColor="#8FA6DEFF" TextColorFactor="0.75" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Kingdom" FontColor="#8FA6DEFF" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Kingdom.MouseOver" FontColor="#8FA6DEFF" TextColorFactor="1.35" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Kingdom.MouseDown" FontColor="#8FA6DEFF" TextColorFactor="0.75" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Clan" FontColor="#8FA6DEFF" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Clan.MouseOver" FontColor="#8FA6DEFF" TextColorFactor="1.35" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Clan.MouseDown" FontColor="#8FA6DEFF" TextColorFactor="0.75" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Unit" FontColor="#EC8B74FF" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Unit.MouseOver" FontColor="#EC8B74FF" TextColorFactor="1.35" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Unit.MouseDown" FontColor="#EC8B74FF" TextColorFactor="0.75" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Concept" FontColor="#92C6E6FF" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Concept.MouseOver" FontColor="#92C6E6FF" TextColorFactor="1.35" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.Concept.MouseDown" FontColor="#92C6E6FF" TextColorFactor="0.75" TextGlowColor="#0A1420FF" />
+      <Style Name="Link" FontColor="#92C6E6FF" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.MouseOver" FontColor="#92C6E6FF" TextColorFactor="1.35" TextGlowColor="#0A1420FF" />
+      <Style Name="Link.MouseDown" FontColor="#92C6E6FF" TextColorFactor="0.75" TextGlowColor="#0A1420FF" />
+    </Styles>
+  </Brush>
+
+  <!-- the talk screen: brown -->
+  <Brush Name="Calradia.Talk.Button">
+    <SoundProperties>
+      <EventSounds><EventSound EventName="Click" Audio="conversation" /></EventSounds>
+    </SoundProperties>
+  </Brush>
+  <Brush Name="Calradia.Talk.Line" BaseBrush="ConversationItem.Text" Font="Galahad" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#F0E6D2FF" FontSize="19" TextGlowColor="#160C05FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" />
+      <Style Name="Hovered" FontColor="#FFF6E2FF" />
+      <Style Name="Pressed" FontColor="#FFF6E2FF" TextAlphaFactor="0.8" />
+    </Styles>
+  </Brush>
+  <Brush Name="Calradia.Talk.Name" Font="Galahad" FontSize="24" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#F0D9A8FF" TextGlowColor="#160C05FF" />
+      <Style Name="Hovered" FontColor="#FFEBC2FF" TextGlowColor="#160C05FF" />
+    </Styles>
+  </Brush>
+  <Brush Name="Calradia.Talk.Text" BaseBrush="Calradia.Soft.Text" Font="Galahad" TextHorizontalAlignment="Left">
+    <Styles><Style Name="Default" FontColor="#F3EADAFF" FontSize="20" TextGlowColor="#160C05FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" /></Styles>
+  </Brush>
+</Brushes>

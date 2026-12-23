@@ -1,0 +1,44 @@
+<Prefab>
+  <!-- One line of CalradiaTownMenu: icon, text, a thin line below; the line under the mouse gets a rounded outline that lights up softly. -->
+  <Window>
+    <GameMenuItemWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="52" MarginLeft="10" MarginRight="10" IsWaitActive="@IsWaitActive" ItemType="@ItemType" LeaveType="@OptionLeaveType" ParentButton="ParentButton" LeaveTypeIcon="ParentButton\GamesIcon\LeaveTypeIcon" ItemRichTextWidget="ParentButton\ItemRichTextWidget" DefaultTextBrush="Calradia.Soft.Line" HoveredTextBrush="Calradia.Soft.Line.Hovered" PressedTextBrush="Calradia.Soft.Line.Hovered" DisabledTextBrush="Calradia.Soft.Line.Disabled" GameMenuStringId="@GameMenuStringId" BattleSize="@BattleSize" IsNavalBattle="@IsNavalBattle">
+      <Children>
+        <ButtonWidget Id="ParentButton" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Calradia.Soft.Button" Command.Click="ExecuteAction" IsEnabled="@IsEnabled" UpdateChildrenStates="true">
+          <Children>
+            <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-14" MarginRight="-14" MarginTop="-13" MarginBottom="-14" Sprite="CalradiaSoft\pill_fill" Color="#B09A7BFF" Strength="0.6" />
+            <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-14" MarginRight="-14" MarginTop="-13" MarginBottom="-14" Sprite="CalradiaSoft\pill_line" Color="#E4D2B2FF" />
+            <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="1" VerticalAlignment="Bottom" MarginLeft="14" MarginRight="14" Sprite="CalradiaSoft\line" Color="#C9D6E0FF" Strength="0.42" Opposite="true" />
+
+            <!-- the game puts its icon here (and needs the place); ours shows the right one -->
+            <Widget Id="GamesIcon" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1" SuggestedHeight="1" IsVisible="false">
+              <Children><ImageWidget Id="LeaveTypeIcon" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1" SuggestedHeight="1" Brush="GameMenu.LeaveType" OverrideDefaultStateSwitchingEnabled="true" /></Children>
+            </Widget>
+            <SoftMenuIconWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="50" SuggestedHeight="38" VerticalAlignment="Center" MarginLeft="18" OptionId="@OptionID" LeaveType="@OptionLeaveType" Icons="GameMenu.LeaveType" Color="#E6DCC8FF" />
+
+            <RichTextWidget Id="ItemRichTextWidget" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="84" MarginRight="40" Brush="Calradia.Soft.Line" IsEnabled="@IsEnabled" Text="@Item">
+              <Children>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Right" VerticalAlignment="Center" PositionXOffset="42" IsVisible="@IsEnabled">
+                  <Children>
+                    <InputKeyVisualWidget DataSource="{ShortcutKey}" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="48" SuggestedHeight="48" HorizontalAlignment="Center" VerticalAlignment="Center" KeyID="@KeyID" IsVisible="@IsVisible" />
+                  </Children>
+                </Widget>
+              </Children>
+            </RichTextWidget>
+
+            <ListPanel DataSource="{Quests}" DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" MarginRight="22" StackLayout.LayoutMethod="HorizontalLeftToRight" HorizontalAlignment="Right" VerticalAlignment="Center">
+              <ItemTemplate>
+                <QuestMarkerBrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedHeight="42" QuestMarkerType="@QuestMarkerType" HorizontalAlignment="Right" VerticalAlignment="Center" Brush="GameMenu.QuestMarker">
+                  <Children>
+                    <HintWidget DataSource="{QuestHint}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" IsDisabled="true" />
+                  </Children>
+                </QuestMarkerBrushWidget>
+              </ItemTemplate>
+            </ListPanel>
+            <HintWidget DataSource="{ItemHint}" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="56" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" IsEnabled="false" />
+          </Children>
+        </ButtonWidget>
+        <HintWidget DataSource="{ItemHint}" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="56" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" IsEnabled="false" />
+      </Children>
+    </GameMenuItemWidget>
+  </Window>
+</Prefab>

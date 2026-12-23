@@ -1,0 +1,16 @@
+<Prefab>
+ <!-- Made by Design/style/talk.py: talking on the map: the 3D view of the one we talk to, and CalradiaTalk on it. -->
+ <Window>
+  <MapConversationScreenButtonWidget Id="MapConversationParent" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ConversationParent="ConversationParent" IsBarterActive="@IsBarterActive" Command.Click="ExecuteContinue" FrictionEnabled="false">
+   <Children>
+    <Widget DoNotAcceptEvents="true" DoNotPassEventsToChildren="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF"/>
+    <Widget DoNotAcceptEvents="true" DoNotPassEventsToChildren="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+     <Children>
+      <MapConversationTableauWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Data="@TableauData" IsEnabled="false"/>
+     </Children>
+    </Widget>
+    <CalradiaTalk Id="ConversationParent" DataSource="{DialogController}"/>
+   </Children>
+  </MapConversationScreenButtonWidget>
+ </Window>
+</Prefab>

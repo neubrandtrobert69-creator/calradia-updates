@@ -1,0 +1,327 @@
+<Prefab>
+ <!-- Made by Design/style/board.py: the battle statistics (Tab) and the score bar at the top of a fight. Own side left, the enemy right, each in the colour of its clan. -->
+ <Window>
+  <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+   <Children>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="340" SuggestedHeight="42" HorizontalAlignment="Center" VerticalAlignment="Top" IsOpen="@IsBar" Rise="-60" Seconds="0.5">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#0B0E13C8"/>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="horizontal_gradient_divider" Color="@OurColour" AlphaFactor="0.6"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="horizontal_gradient_divider" HorizontalFlip="true" Color="@TheirColour" AlphaFactor="0.6"/>
+       </Children>
+      </ListPanel>
+      <SoftFlashWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="170" HorizontalAlignment="Left" Sprite="horizontal_gradient_divider" Color="#FFEFD0FF" Strength="0.4" Value="@OurMen"/>
+      <SoftFlashWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="170" HorizontalAlignment="Right" Sprite="horizontal_gradient_divider" HorizontalFlip="true" Color="#FFEFD0FF" Strength="0.4" Value="@TheirMen"/>
+      <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="148" SuggestedHeight="41" HorizontalAlignment="Left" MarginTop="-1" Brush="GameMenu.Text" Brush.FontSize="25" TextColor="@OurNumber" Brush.TextHorizontalAlignment="Center" FlashColor="#FF7A6CFF" Grow="0.3" Value="@OurMen"/>
+      <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="148" SuggestedHeight="41" HorizontalAlignment="Right" MarginTop="-1" Brush="GameMenu.Text" Brush.FontSize="25" TextColor="@TheirNumber" Brush.TextHorizontalAlignment="Center" FlashColor="#FFFFFFFF" Grow="0.3" Value="@TheirMen"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="60" SuggestedHeight="38" HorizontalAlignment="Center">
+       <Children>
+        <SoftBeatWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="34" SuggestedHeight="34" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="CalradiaSoft\ring" Color="#FFEFD0FF" IsWave="true" Grow="2.1" Value="@Fallen"/>
+        <SoftBeatWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="21" SuggestedHeight="27" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="SPGeneral\MapOverlay\Encounter\WarIcon" Grow="1.4" Value="@Fallen"/>
+       </Children>
+      </Widget>
+      <SoftBarWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="4" VerticalAlignment="Bottom" Share="@Share" Fill="Fill" Trail="Trail" Spark="Spark">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="@TheirColour"/>
+        <Widget DoNotAcceptEvents="true" Id="Fill" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="1" Sprite="BlankWhiteSquare_9" Color="@OurColour"/>
+        <Widget DoNotAcceptEvents="true" Id="Trail" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="0" Sprite="BlankWhiteSquare_9" Color="#FFEFD0FF" AlphaFactor="0.85"/>
+        <Widget DoNotAcceptEvents="true" Id="Spark" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="36" SuggestedHeight="36" VerticalAlignment="Center" Sprite="CalradiaSoft\spark" Color="#FFEFD0FF"/>
+       </Children>
+      </SoftBarWidget>
+     </Children>
+    </SoftShowWidget>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="44" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="36" IsOpen="@ShowsKeys" Rise="20">
+     <Children>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <InputKeyVisualWidget DoNotAcceptEvents="true" DataSource="{BoardKey}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="36" SuggestedHeight="36" VerticalAlignment="Center" KeyID="@KeyID"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="8" MarginRight="24" Brush="EncounterTextBrush" Brush.FontSize="19" Brush.FontColor="#B9B4AAFF" Brush.TextHorizontalAlignment="Left" Text="@BoardKeyText"/>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" IsVisible="@CanHurry">
+         <Children>
+          <InputKeyVisualWidget DoNotAcceptEvents="true" DataSource="{HurryKey}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="36" SuggestedHeight="36" VerticalAlignment="Center" KeyID="@KeyID"/>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="8" MarginRight="24" Brush="EncounterTextBrush" Brush.FontSize="19" Brush.FontColor="#B9B4AAFF" Brush.TextHorizontalAlignment="Left" Text="@HurryText"/>
+         </Children>
+        </ListPanel>
+       </Children>
+      </ListPanel>
+     </Children>
+    </SoftShowWidget>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsOpen="@IsOpen" Seconds="0.25">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#05070AFF" AlphaFactor="0.4"/>
+      <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@PlateWidth" SuggestedHeight="@PlateHeight" HorizontalAlignment="Center" VerticalAlignment="Center" IsOpen="@IsOpen" Rise="30">
+       <Children>
+        <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="70" MarginTop="-76" IsOpen="@IsWon" Rise="30" Delay="0.2" Seconds="0.6">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="54" Brush.FontColor="#BFF0C4FF" Brush.TextHorizontalAlignment="Center" Text="@ResultText"/>
+         </Children>
+        </SoftShowWidget>
+        <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="70" MarginTop="-76" IsOpen="@IsNotWon" Rise="30" Delay="0.2" Seconds="0.6">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="54" Brush.FontColor="#FF9C8EFF" Brush.TextHorizontalAlignment="Center" Text="@ResultText"/>
+         </Children>
+        </SoftShowWidget>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-28" MarginRight="-28" MarginTop="-28" MarginBottom="-28" Sprite="CalradiaSoft\shadow" Color="#000000FF" AlphaFactor="0.7"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#0B0E13F2"/>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="horizontal_gradient_divider" Color="@OurColour" AlphaFactor="0.6"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="horizontal_gradient_divider" HorizontalFlip="true" Color="@TheirColour" AlphaFactor="0.6"/>
+         </Children>
+        </ListPanel>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Top" ClipContents="true">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#B98F4FFF"/>
+          <SoftSweepWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="420" Sprite="CalradiaSoft\line" Color="#FFF3D8FF" IsOpen="@IsOpen" Every="6"/>
+         </Children>
+        </Widget>
+        <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="130" HorizontalAlignment="Left" MarginLeft="16" MarginTop="14" IsOpen="@IsOpen" Slide="-40" Delay="0.08">
+         <Children>
+          <ListPanel DoNotAcceptEvents="true" DataSource="{Ours}" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="130" HorizontalAlignment="Left" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <ItemTemplate>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@CardWidth" SuggestedHeight="126">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="100" SuggestedHeight="73" HorizontalAlignment="Center">
+               <Children>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="@Colour"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" Sprite="BlankWhiteSquare_9" Color="#191D24FF"/>
+                <ImageIdentifierWidget DoNotAcceptEvents="true" DataSource="{Visual}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+                <SoftFlashWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#B0322BFF" Strength="0.55" Value="@Men"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="36" SuggestedHeight="20" HorizontalAlignment="Right" MarginLeft="2" MarginRight="2" MarginTop="2" Sprite="BlankWhiteSquare_9" Color="#0B0E13D0" IsVisible="@ShowsMen">
+                 <Children>
+                  <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Center" FlashColor="#EE8D83FF" Grow="0" Value="@Men"/>
+                 </Children>
+                </Widget>
+               </Children>
+              </Widget>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="34" SuggestedHeight="43" HorizontalAlignment="Center" PositionXOffset="-48" MarginTop="36" IsVisible="@HasLogo">
+               <Children>
+                <MaskedTextureWidget DoNotAcceptEvents="true" DataSource="{Logo}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Flat.Tuple.Banner.Small.Hero" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+               </Children>
+              </Widget>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="25" MarginTop="78" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Center" Text="@NameText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="20" MarginTop="101" Brush="EncounterTextBrush" Brush.FontSize="16" Brush.FontColor="#C9A66BFF" Brush.TextHorizontalAlignment="Center" Text="@TagText"/>
+             </Children>
+            </Widget>
+           </ItemTemplate>
+          </ListPanel>
+         </Children>
+        </SoftShowWidget>
+        <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="130" HorizontalAlignment="Right" MarginRight="16" MarginTop="14" IsOpen="@IsOpen" Slide="40" Delay="0.08">
+         <Children>
+          <ListPanel DoNotAcceptEvents="true" DataSource="{Theirs}" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="130" HorizontalAlignment="Right" StackLayout.LayoutMethod="HorizontalRightToLeft">
+           <ItemTemplate>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@CardWidth" SuggestedHeight="126">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="100" SuggestedHeight="73" HorizontalAlignment="Center">
+               <Children>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="@Colour"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" Sprite="BlankWhiteSquare_9" Color="#191D24FF"/>
+                <ImageIdentifierWidget DoNotAcceptEvents="true" DataSource="{Visual}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+                <SoftFlashWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#B0322BFF" Strength="0.55" Value="@Men"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="36" SuggestedHeight="20" HorizontalAlignment="Left" MarginLeft="2" MarginRight="2" MarginTop="2" Sprite="BlankWhiteSquare_9" Color="#0B0E13D0" IsVisible="@ShowsMen">
+                 <Children>
+                  <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Center" FlashColor="#EE8D83FF" Grow="0" Value="@Men"/>
+                 </Children>
+                </Widget>
+               </Children>
+              </Widget>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="34" SuggestedHeight="43" HorizontalAlignment="Center" PositionXOffset="48" MarginTop="36" IsVisible="@HasLogo">
+               <Children>
+                <MaskedTextureWidget DoNotAcceptEvents="true" DataSource="{Logo}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Flat.Tuple.Banner.Small.Hero" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+               </Children>
+              </Widget>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="25" MarginTop="78" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Center" Text="@NameText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="20" MarginTop="101" Brush="EncounterTextBrush" Brush.FontSize="16" Brush.FontColor="#C9A66BFF" Brush.TextHorizontalAlignment="Center" Text="@TagText"/>
+             </Children>
+            </Widget>
+           </ItemTemplate>
+          </ListPanel>
+         </Children>
+        </SoftShowWidget>
+        <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="60" HorizontalAlignment="Center" PositionXOffset="-118" MarginTop="30" Brush="GameMenu.Text" Brush.FontSize="44" TextColor="@OurNumber" Brush.TextHorizontalAlignment="Center" FlashColor="#FF7A6CFF" Grow="0.3" Value="@OurMen"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="22" HorizontalAlignment="Center" PositionXOffset="-118" MarginTop="90" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Center" Text="@MenText"/>
+        <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="60" HorizontalAlignment="Center" PositionXOffset="118" MarginTop="30" Brush="GameMenu.Text" Brush.FontSize="44" TextColor="@TheirNumber" Brush.TextHorizontalAlignment="Center" FlashColor="#FFFFFFFF" Grow="0.3" Value="@TheirMen"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="22" HorizontalAlignment="Center" PositionXOffset="118" MarginTop="90" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Center" Text="@MenText"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="124" SuggestedHeight="124" HorizontalAlignment="Center" MarginTop="11">
+         <Children>
+          <SoftBeatWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="112" SuggestedHeight="112" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="CalradiaSoft\ring" Color="#FFEFD0FF" IsWave="true" Grow="1.7" Value="@Fallen"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="100" SuggestedHeight="100" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="BlankWhiteCircle" Color="#12151BFF"/>
+          <SoftBeatWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="48" SuggestedHeight="63" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="SPGeneral\MapOverlay\Encounter\WarIcon" Grow="1.25" Value="@Fallen"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="SPGeneral\Nameplates\DayFrame@2x"/>
+         </Children>
+        </Widget>
+        <SoftBarWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="6" MarginTop="146" Share="@Share" Fill="Fill" Trail="Trail" Spark="Spark">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="@TheirColour"/>
+          <Widget DoNotAcceptEvents="true" Id="Fill" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="1" Sprite="BlankWhiteSquare_9" Color="@OurColour"/>
+          <Widget DoNotAcceptEvents="true" Id="Trail" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="0" Sprite="BlankWhiteSquare_9" Color="#FFEFD0FF" AlphaFactor="0.85"/>
+          <Widget DoNotAcceptEvents="true" Id="Spark" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="54" SuggestedHeight="54" VerticalAlignment="Center" Sprite="CalradiaSoft\spark" Color="#FFEFD0FF"/>
+         </Children>
+        </SoftBarWidget>
+        <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ScrollWidth" HorizontalAlignment="Left" MarginLeft="22" MarginTop="158" IsOpen="@IsOpen" Rise="16" Delay="0.14">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@TableWidth" SuggestedHeight="26" HorizontalAlignment="Left">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="46" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Left" Text="@NameText"/>
+            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" HorizontalAlignment="Right" MarginRight="10">
+             <Children>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@LeftText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@KillsText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@LostText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@HurtText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" IsVisible="@ShowsFled" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@FledText"/>
+             </Children>
+            </ListPanel>
+           </Children>
+          </Widget>
+          <ScrollablePanel WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@ScrollWidth" SuggestedHeight="@ListHeight" HorizontalAlignment="Left" MarginTop="30" AutoHideScrollBars="true" ClipRect="ClipRect" InnerPanel="ClipRect\Lines" VerticalScrollbar="Scrollbar">
+           <Children>
+            <Widget DoNotAcceptEvents="true" Id="ClipRect" WidthSizePolicy="Fixed" SuggestedWidth="@TableWidth" HeightSizePolicy="StretchToParent" ClipContents="true">
+             <Children>
+              <ListPanel Id="Lines" DoNotAcceptEvents="true" DataSource="{OurLines}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
+               <ItemTemplate>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="@RowHeight">
+                 <Children>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginBottom="1" IsVisible="@IsParty" Sprite="horizontal_gradient_divider" Color="@Colour"/>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginBottom="1" IsVisible="@IsParty" Sprite="BlankWhiteSquare_9" Color="@Colour" AlphaFactor="0.22"/>
+                  <SoftFlashWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="horizontal_gradient_divider" Color="#FF7A6CFF" Strength="0.5" Value="@Fallen"/>
+                  <SoftFlashWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="horizontal_gradient_divider" HorizontalFlip="true" Color="#F0C878FF" Strength="0.4" Value="@Kills"/>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="1" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#FFFFFFFF" AlphaFactor="0.08"/>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="34" SuggestedHeight="25" VerticalAlignment="Center" MarginLeft="6" Sprite="@Icon" Color="#E6DCC8FF" IsVisible="@IsParty"/>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="23" SuggestedHeight="23" VerticalAlignment="Center" MarginLeft="11" Sprite="@Icon" IsVisible="@IsMen"/>
+                  <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" MarginLeft="46">
+                   <Children>
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" IsVisible="@IsParty" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Left" Text="@NameText"/>
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" IsVisible="@IsMen" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#E9E2D4FF" Brush.TextHorizontalAlignment="Left" Text="@NameText"/>
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="12" Brush="EncounterTextBrush" Brush.FontSize="16" Brush.FontColor="#C9A66BFF" Brush.TextHorizontalAlignment="Left" Text="@TagText"/>
+                   </Children>
+                  </ListPanel>
+                  <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" HorizontalAlignment="Right" MarginRight="10">
+                   <Children>
+                    <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#FF7A6CFF" Grow="0" Value="@Left"/>
+                    <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#F0C878FF" Grow="0" Value="@Kills"/>
+                    <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#FF7A6CFF" Grow="0" Value="@Lost"/>
+                    <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#FF7A6CFF" Grow="0" Value="@Hurt"/>
+                    <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" IsVisible="@ShowsFled" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#FF7A6CFF" Grow="0" Value="@Fled"/>
+                   </Children>
+                  </ListPanel>
+                 </Children>
+                </Widget>
+               </ItemTemplate>
+              </ListPanel>
+             </Children>
+            </Widget>
+            <ScrollbarWidget Id="Scrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="6" HorizontalAlignment="Right" AlignmentAxis="Vertical" Handle="ScrollbarHandle" MaxValue="100" MinValue="0" ValueInt="0">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#FFFFFF30"/>
+              <Widget DoNotAcceptEvents="true" Id="ScrollbarHandle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="6" SuggestedHeight="40" HorizontalAlignment="Center" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="@OurColour"/>
+             </Children>
+            </ScrollbarWidget>
+           </Children>
+          </ScrollablePanel>
+         </Children>
+        </SoftShowWidget>
+        <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ScrollWidth" HorizontalAlignment="Right" MarginRight="10" MarginTop="158" IsOpen="@IsOpen" Rise="16" Delay="0.14">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@TableWidth" SuggestedHeight="26" HorizontalAlignment="Left">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="46" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Left" Text="@NameText"/>
+            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" HorizontalAlignment="Right" MarginRight="10">
+             <Children>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@LeftText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@KillsText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@LostText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@HurtText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" IsVisible="@ShowsFled" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@FledText"/>
+             </Children>
+            </ListPanel>
+           </Children>
+          </Widget>
+          <ScrollablePanel WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@ScrollWidth" SuggestedHeight="@ListHeight" HorizontalAlignment="Left" MarginTop="30" AutoHideScrollBars="true" ClipRect="ClipRect" InnerPanel="ClipRect\Lines" VerticalScrollbar="Scrollbar">
+           <Children>
+            <Widget DoNotAcceptEvents="true" Id="ClipRect" WidthSizePolicy="Fixed" SuggestedWidth="@TableWidth" HeightSizePolicy="StretchToParent" ClipContents="true">
+             <Children>
+              <ListPanel Id="Lines" DoNotAcceptEvents="true" DataSource="{TheirLines}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
+               <ItemTemplate>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="@RowHeight">
+                 <Children>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginBottom="1" IsVisible="@IsParty" Sprite="horizontal_gradient_divider" Color="@Colour"/>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginBottom="1" IsVisible="@IsParty" Sprite="BlankWhiteSquare_9" Color="@Colour" AlphaFactor="0.22"/>
+                  <SoftFlashWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="horizontal_gradient_divider" Color="#FF7A6CFF" Strength="0.5" Value="@Fallen"/>
+                  <SoftFlashWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="horizontal_gradient_divider" HorizontalFlip="true" Color="#F0C878FF" Strength="0.4" Value="@Kills"/>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="1" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#FFFFFFFF" AlphaFactor="0.08"/>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="34" SuggestedHeight="25" VerticalAlignment="Center" MarginLeft="6" Sprite="@Icon" Color="#E6DCC8FF" IsVisible="@IsParty"/>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="23" SuggestedHeight="23" VerticalAlignment="Center" MarginLeft="11" Sprite="@Icon" IsVisible="@IsMen"/>
+                  <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" MarginLeft="46">
+                   <Children>
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" IsVisible="@IsParty" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Left" Text="@NameText"/>
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" IsVisible="@IsMen" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#E9E2D4FF" Brush.TextHorizontalAlignment="Left" Text="@NameText"/>
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="12" Brush="EncounterTextBrush" Brush.FontSize="16" Brush.FontColor="#C9A66BFF" Brush.TextHorizontalAlignment="Left" Text="@TagText"/>
+                   </Children>
+                  </ListPanel>
+                  <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" HorizontalAlignment="Right" MarginRight="10">
+                   <Children>
+                    <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#FF7A6CFF" Grow="0" Value="@Left"/>
+                    <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#F0C878FF" Grow="0" Value="@Kills"/>
+                    <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#FF7A6CFF" Grow="0" Value="@Lost"/>
+                    <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#FF7A6CFF" Grow="0" Value="@Hurt"/>
+                    <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" IsVisible="@ShowsFled" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#FF7A6CFF" Grow="0" Value="@Fled"/>
+                   </Children>
+                  </ListPanel>
+                 </Children>
+                </Widget>
+               </ItemTemplate>
+              </ListPanel>
+             </Children>
+            </Widget>
+            <ScrollbarWidget Id="Scrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="6" HorizontalAlignment="Right" AlignmentAxis="Vertical" Handle="ScrollbarHandle" MaxValue="100" MinValue="0" ValueInt="0">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#FFFFFF30"/>
+              <Widget DoNotAcceptEvents="true" Id="ScrollbarHandle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="6" SuggestedHeight="40" HorizontalAlignment="Center" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="@TheirColour"/>
+             </Children>
+            </ScrollbarWidget>
+           </Children>
+          </ScrollablePanel>
+         </Children>
+        </SoftShowWidget>
+        <RichTextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="28" VerticalAlignment="Bottom" MarginBottom="64" Brush="GameMenu.Text" Brush.FontSize="20" Text="@GainsText"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="200" SuggestedHeight="46" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="24" MarginBottom="10" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Left" Text="@TimeText"/>
+        <ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="12" StackLayout.LayoutMethod="HorizontalLeftToRight">
+         <Children>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="200" SuggestedHeight="46" MarginLeft="8" MarginRight="8" DoNotPassEventsToChildren="true" Brush="Calradia.Soft.Button" Command.Click="ExecuteHurry" IsVisible="@CanHurry" UpdateChildrenStates="true" ButtonType="Toggle" IsSelected="@Hurries">
+           <Children>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn" Color="#0B0E13FF" AlphaFactor="0.88"/>
+            <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn" Color="#B98F4FFF" Strength="0.5"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn_line" Color="#B98F4FFF" AlphaFactor="0.85"/>
+            <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn_line" Color="#FFE9C4FF" Strength="1"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="21" Brush.FontColor="#F0E6D2FF" Text="@HurryText"/>
+           </Children>
+          </ButtonWidget>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="200" SuggestedHeight="46" MarginLeft="8" MarginRight="8" DoNotPassEventsToChildren="true" Brush="Calradia.Soft.Button" Command.Click="ExecuteQuit" IsVisible="@CanQuit" UpdateChildrenStates="true">
+           <Children>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn" Color="#0B0E13FF" AlphaFactor="0.88"/>
+            <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn" Color="#B98F4FFF" Strength="0.5"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn_line" Color="#B98F4FFF" AlphaFactor="0.85"/>
+            <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn_line" Color="#FFE9C4FF" Strength="1"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="21" Brush.FontColor="#F0E6D2FF" Text="@QuitText"/>
+           </Children>
+          </ButtonWidget>
+         </Children>
+        </ListPanel>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="46" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginBottom="10" StackLayout.LayoutMethod="HorizontalLeftToRight" IsVisible="@WantsMouse">
+         <Children>
+          <InputKeyVisualWidget DoNotAcceptEvents="true" DataSource="{MouseKey}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="36" SuggestedHeight="36" VerticalAlignment="Center" KeyID="@KeyID"/>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="8" MarginRight="24" Brush="EncounterTextBrush" Brush.FontSize="19" Brush.FontColor="#B9B4AAFF" Brush.TextHorizontalAlignment="Left" Text="@MouseText"/>
+         </Children>
+        </ListPanel>
+       </Children>
+      </SoftShowWidget>
+     </Children>
+    </SoftShowWidget>
+   </Children>
+  </Widget>
+ </Window>
+</Prefab>

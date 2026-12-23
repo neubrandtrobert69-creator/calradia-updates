@@ -1,0 +1,129 @@
+<Prefab>
+  <!-- The menu on the left of the map in the soft look: text and lines on slate blue, the painting melting in below. Data and rules are the game's (GameMenuVM). -->
+  <Constants>
+    <Constant Name="Menu.Width" Value="500" />
+  </Constants>
+  <VisualDefinitions>
+    <VisualDefinition Name="Menu" EaseType="EaseOut" EaseFunction="Quint" TransitionDuration="0.65">
+      <VisualState PositionXOffset="0" State="Default" />
+      <VisualState PositionXOffset="-526" State="Disabled" />
+    </VisualDefinition>
+  </VisualDefinitions>
+  <Window>
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+      <Children>
+        <Widget Id="Overlay" VisualDefinition="Menu" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Top" PositionXOffset="-560">
+          <Children>
+
+            <!-- slides the menu out of the way -->
+            <ButtonWidget Id="ExtendButton" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="34" SuggestedHeight="72" VerticalAlignment="Top" PositionYOffset="40" MarginLeft="524" Brush="Calradia.Soft.Button" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" GamepadNavigationIndex="0">
+              <Children>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\tab" Color="#22384AF4" />
+                <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\tab" Color="#D8C4A4FF" Strength="0.25" />
+                <BrushWidget Id="ExtendButtonArrow" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="20" SuggestedHeight="20" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="GameMenu.Extend.Button.Arrow" />
+              </Children>
+            </ButtonWidget>
+
+            <NavigationScopeTargeter Id="ScopeTargeter" ScopeID="GameMenuScope" ScopeParent="..\GameMenuParent" ScopeMovements="Vertical" IsDefaultNavigationScope="true" NavigateFromScopeEdges="true" />
+            <GameMenuWidget Id="GameMenuParent" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" HorizontalAlignment="Left" MarginLeft="24" MarginBottom="24" MenuId="@MenuId" IsNight="false" IsEncounterMenu="@IsEncounterMenu" ScopeTargeter="..\ScopeTargeter" TitleContainerWidget="ContentContainerWidget\ScrollablePanel\ClipRect\ItemListPanel\TitleContainerWidget" TitleTextWidget="ContentContainerWidget\ScrollablePanel\ClipRect\ItemListPanel\TitleContainerWidget\TitleTextWidget" Overlay="..\..\Overlay" ExtendButtonWidget="..\ExtendButton" ExtendButtonArrowWidget="..\ExtendButton\ExtendButtonArrow" OptionItemsList="ContentContainerWidget\ScrollablePanel\ClipRect\ItemListPanel\OptionItemsList" EncounterModeMenuHeight="900" EncounterModeMenuWidth="!Menu.Width" NormalModeMenuWidth="!Menu.Width" NormalModeMenuHeight="900" NormalModeMenuMarginTop="110" EncounterModeMenuMarginTop="110">
+              <Children>
+
+                <!-- the soft shadow around the panel -->
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-28" MarginRight="-28" MarginTop="-28" MarginBottom="-28" Sprite="CalradiaSoft\shadow" Color="#0A1520FF" AlphaFactor="0.75" />
+
+                <!-- the painting -->
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true">
+                  <Children>
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#22384AFF" />
+                    <SoftPaintingWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="920" VerticalAlignment="Bottom" MarginLeft="-10" MarginRight="-10" SpriteName="@BackgroundCopy" Sprite="@Background" IsNight="@IsNight" List="..\..\ContentContainerWidget\ScrollablePanel\ClipRect\ItemListPanel" OtherNames="GameMenu.Background.MappingBrush" />
+                  </Children>
+                </Widget>
+
+                <Widget Id="ContentContainerWidget" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+                  <Children>
+                    <ScrollablePanel Id="ScrollablePanel" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AutoHideScrollBars="true" ClipRect="ClipRect" InnerPanel="ClipRect\ItemListPanel" VerticalScrollbar="..\ScrollbarContainer\Scrollbar">
+                      <Children>
+                        <Widget Id="ClipRect" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true">
+                          <Children>
+
+                            <!-- slate blue as far as the lines go, then it melts into the painting -->
+                            <DimensionSyncWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" Sprite="BlankWhiteSquare_9" Color="#22384AFF" WidgetToCopyHeightFrom="..\ItemListPanel" DimensionToSync="Vertical">
+                              <Children>
+                                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="150" MarginLeft="-6" MarginRight="-6" VerticalAlignment="Bottom" PositionYOffset="150" Sprite="CalradiaSoft\fade_down" Color="#22384AFF" />
+                              </Children>
+                            </DimensionSyncWidget>
+
+                            <ListPanel Id="ItemListPanel" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
+                              <Children>
+                                <Widget Id="TitleContainerWidget" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="14">
+                                  <Children>
+                                    <TextWidget Id="TitleTextWidget" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Brush="Calradia.Soft.Title" />
+                                  </Children>
+                                </Widget>
+
+                                <AutoHideRichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="14" MarginBottom="4" MarginLeft="28" MarginRight="24" Brush="Calradia.Soft.Text" Command.LinkClick="ExecuteLink" Text="@ContextText" />
+
+                                <!-- how far waiting, raiding, ... has come -->
+                                <ListPanel DataSource="{ProgressItemList}" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" MarginBottom="12" StackLayout.LayoutMethod="VerticalTopToBottom">
+                                  <ItemTemplate>
+                                    <SliderWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="420" SuggestedHeight="54" HorizontalAlignment="Center" MarginTop="8" Filler="Filler" Handle="SliderHandle" Locked="true" MaxValueFloat="100" MinValueInt="0" ValueFloat="@Progress">
+                                      <Children>
+                                        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" Brush="GameMenu.ProgressText" Text="@ProgressText" />
+                                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="420" SuggestedHeight="6" VerticalAlignment="Bottom" MarginBottom="8" Sprite="BlankWhiteSquare_9" Color="#0E1A26C0" />
+                                        <Widget Id="Filler" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="420" SuggestedHeight="6" VerticalAlignment="Bottom" MarginBottom="8" ClipContents="true">
+                                          <Children><Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="420" SuggestedHeight="6" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#D8C4A4FF" /></Children>
+                                        </Widget>
+                                        <Widget Id="SliderHandle" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="2" SuggestedHeight="6" HorizontalAlignment="Left" VerticalAlignment="Bottom" IsVisible="false" />
+                                      </Children>
+                                    </SliderWidget>
+                                  </ItemTemplate>
+                                </ListPanel>
+
+                                <NavigatableListPanel Id="OptionItemsList" DataSource="{ItemList}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="14" MarginBottom="4" StackLayout.LayoutMethod="VerticalTopToBottom">
+                                  <ItemTemplate>
+                                    <CalradiaTownMenuLine />
+                                  </ItemTemplate>
+                                </NavigatableListPanel>
+
+                                <!-- what a raid has brought so far -->
+                                <GridWidget DataSource="{PlunderItems}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" DefaultCellWidth="68" DefaultCellHeight="44" ColumnCount="6" MarginLeft="36" MarginRight="36" LayoutImp="GridLayout" MarginBottom="20">
+                                  <ItemTemplate>
+                                    <Widget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center">
+                                      <Children>
+                                        <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="62" SuggestedHeight="38" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="FaceGen.Card.Only.Default" ClipContents="true" Command.HoverBegin="ExecuteBeginTooltip" Command.HoverEnd="ExecuteEndTooltip">
+                                          <Children>
+                                            <ImageIdentifierWidget DataSource="{Visual}" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="62" SuggestedHeight="28" VerticalAlignment="Center" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" IsBig="true" />
+                                          </Children>
+                                        </ButtonWidget>
+                                        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="2" IntText="@Amount" Brush.FontSize="15" />
+                                      </Children>
+                                    </Widget>
+                                  </ItemTemplate>
+                                </GridWidget>
+                              </Children>
+                            </ListPanel>
+                          </Children>
+                        </Widget>
+                      </Children>
+                    </ScrollablePanel>
+
+                    <Widget Id="ScrollbarContainer" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" IsVisible="false" HorizontalAlignment="Right">
+                      <Children>
+                        <ScrollbarWidget Id="Scrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="8" VerticalAlignment="Top" MarginTop="20" MarginBottom="20" MarginRight="4" AlignmentAxis="Vertical" Handle="ScrollbarHandle" MaxValue="100" MinValue="0" ValueInt="0">
+                          <Children>
+                            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#C9D6E055" />
+                            <Widget Id="ScrollbarHandle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="6" HorizontalAlignment="Center" VerticalAlignment="Top" Sprite="BlankWhiteSquare_9" Color="#D8C4A4FF" />
+                          </Children>
+                        </ScrollbarWidget>
+                      </Children>
+                    </Widget>
+                  </Children>
+                </Widget>
+              </Children>
+            </GameMenuWidget>
+          </Children>
+        </Widget>
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>
