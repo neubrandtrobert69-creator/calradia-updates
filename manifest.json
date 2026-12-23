@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.1",
-  "released": "2026-12-23T18:13:20Z",
-  "notes": "Chat window you can move and resize, new round menu (hold F), simpler group and invitation windows",
+  "version": "0.9.2",
+  "released": "2026-12-23T21:26:11Z",
+  "notes": "Hire volunteers by talking to them, trade with other players, gear and number of men on the map are right",
   "server": "https://dad-pee-extreme-experimental.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -109,6 +109,11 @@
       "sha256": "838b8a9037a649cb66786bce84201d3b32c2e269304c5e1a7feba569433b0957"
     },
     {
+      "path": "GUI/Prefabs/CalradiaTrade.xml",
+      "size": 1025,
+      "sha256": "9c304facac49315d9aab065654e8289c37a23753eff48a25fc4e7f9ad6718bed"
+    },
+    {
       "path": "GUI/Soft/soft.png",
       "size": 232842,
       "sha256": "ddc1b2a3db55318f6c45c6f861ba8540f7f8bc84ec35708cd2923add6ab18ace"
@@ -121,18 +126,18 @@
     {
       "path": "SubModule.xml",
       "size": 815,
-      "sha256": "8d5978f2fbabaecda6dedef8a2ff42893330626e06a67beab2ce3a8a542d2ab9"
+      "sha256": "d94c60584956c76b4583eec5ccbb495aad8fd00efeb2983592fc6e48d4702a63"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 605184,
-      "sha256": "b32eecf62d0231f7af68b6279dafa8fa5249c1d544b5db5d279964fff0e432f4"
+      "size": 660992,
+      "sha256": "8cda2dbc35ce6ebec1751fc746e58758b2586ae464c637827a1b70a583eb7ade"
     }
   ],
   "launcher": {
     "version": "1.2.1",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 514048,
-    "sha256": "f62a76c2f802bfba1a58aa0ba37b9d42c827b09465d48e34242cc2efca20a5ab"
+    "sha256": "90d83aa9226633674219b7167f071a5b356575beda49dd8cfd791e0030e59dff"
   }
 }
