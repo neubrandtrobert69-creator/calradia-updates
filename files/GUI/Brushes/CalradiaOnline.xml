@@ -76,4 +76,10 @@
   <Brush Name="Calradia.Talk.Text" BaseBrush="Calradia.Soft.Text" Font="Galahad" TextHorizontalAlignment="Left">
     <Styles><Style Name="Default" FontColor="#F3EADAFF" FontSize="20" TextGlowColor="#160C05FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" /></Styles>
   </Brush>
+  <Brush Name="Calradia.Town.Name" Font="Galahad" FontSize="21" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles><Style Name="Default" FontColor="#F6EEDDFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#120C08FF" TextOutlineAmount="0.18" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" /></Styles>
+  </Brush>
+  <Brush Name="Calradia.Town.Clan" Font="Galahad" FontSize="15" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles><Style Name="Default" FontColor="#D8C6A0FF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#120C08FF" TextOutlineAmount="0.18" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" /></Styles>
+  </Brush>
 </Brushes>

@@ -2,7 +2,7 @@
   <Constants>
     <Constant Name="Chat.Width" Value="520" />
     <Constant Name="Chat.Height" Value="300" />
-    <Constant Name="Chat.Tab.Width" Value="92" />
+    <Constant Name="Chat.Tab.Width" Value="84" />
   </Constants>
   <Window>
     <!-- The chat window of Calradia Online: bottom left, above the game's menus. -->
@@ -53,6 +53,12 @@
                         <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ChatLog.Text" Brush.FontColor="#4A78F0FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="Kingdom" />
                       </Children>
                     </ButtonWidget>
+                    <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="!Chat.Tab.Width" Command.Click="ExecuteGroup">
+                      <Children>
+                        <Widget IsVisible="@IsGroup" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#FFFFFF30" />
+                        <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ChatLog.Text" Brush.FontColor="#4FE0C4FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="Group" />
+                      </Children>
+                    </ButtonWidget>
                   </Children>
                 </ListPanel>
               </Children>
@@ -61,7 +67,7 @@
             <!-- the lines, newest at the bottom; older ones are cut off at the top -->
             <Widget DoNotAcceptEvents="true" ClipContents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="12" MarginRight="12" MarginTop="40" MarginBottom="44">
               <Children>
-                <ListPanel DataSource="{Lines}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Bottom" StackLayout.LayoutMethod="VerticalTopToBottom">
+                <ListPanel Id="ChatLines" DataSource="{Lines}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Bottom" StackLayout.LayoutMethod="VerticalTopToBottom">
                   <ItemTemplate>
                     <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="2" Brush="ChatLog.Text" Brush.FontColor="@Color" Brush.GlobalAlphaFactor="@Alpha" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@Text" />
                   </ItemTemplate>
@@ -86,6 +92,7 @@
 
           </Children>
         </Widget>
+        <CalradiaPlayerMenu DataSource="{Menu}" />
       </Children>
     </Widget>
   </Window>

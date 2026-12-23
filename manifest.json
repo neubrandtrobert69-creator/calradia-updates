@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.8.3",
-  "released": "2026-12-23T07:57:07Z",
-  "notes": "Safer heroes, new look for menus, battles and talks, clan colours, players page, kills and wins on the character screen",
+  "version": "0.9.0",
+  "released": "2026-12-23T16:38:48Z",
+  "notes": "See each other in towns and taverns, hold F at a player, groups, whispers and mute, server messages in the chat",
   "server": "https://develop-beans-bloom-increasingly.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -20,8 +20,8 @@
     },
     {
       "path": "GUI/Brushes/CalradiaOnline.xml",
-      "size": 5752,
-      "sha256": "7ee5aafc686209d94f0e6d724762fb09d20abeedc817ca2303c54c673b152027"
+      "size": 6542,
+      "sha256": "5a90cd09d9e4bfd7cb00611e5dcd361d7ed28b65f6c08f82c73eb57086ab26a4"
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleBoard.xml",
@@ -50,8 +50,18 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaChat.xml",
-      "size": 7477,
-      "sha256": "b5f4f2faeb30e856c54cfb600abd6a408330d80a544ab05b315374c75431a4f7"
+      "size": 8252,
+      "sha256": "48b04dcdb644cf76f235d704c72a051082278461ae9ca77db5e2afcb194dc9c9"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaGroup.xml",
+      "size": 4585,
+      "sha256": "6358c32229f8816c42c83ecfddb59b304ed112a98d0231c653dad988c02eb3e1"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaGroupMap.xml",
+      "size": 1727,
+      "sha256": "45c962a08f90ffc89fab638f5b0607401bb6a2cbd75a6b435bdfd0c8f0d89250"
     },
     {
       "path": "GUI/Prefabs/CalradiaMapTalk.xml",
@@ -59,9 +69,19 @@
       "sha256": "81bcc3ea9e930982a0c4da628a334a4395df8560a6c84f6e7ac217efa1da24e6"
     },
     {
+      "path": "GUI/Prefabs/CalradiaPlayerMenu.xml",
+      "size": 3364,
+      "sha256": "5791258c62fc10919a2fc23c4e1084d6952213d8dabbce17828f1cf6c1eb3c3d"
+    },
+    {
       "path": "GUI/Prefabs/CalradiaPlayerPage.xml",
       "size": 5528,
       "sha256": "b9aeccc82eb98e60f6270ef6f1cb4b98bf28018e092dfe685f8005f5952581ff"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaPlayerRound.xml",
+      "size": 20493,
+      "sha256": "0e7db6a5b6bd0d7b164392685e6992a4fa5038db83e8b10ee35edc5ca8154a8a"
     },
     {
       "path": "GUI/Prefabs/CalradiaSidesBar.xml",
@@ -89,30 +109,35 @@
       "sha256": "2afdeeea5f7b421a0fba5de61a3a1f815f247037db5097fc9a9fa4a589466046"
     },
     {
+      "path": "GUI/Prefabs/CalradiaTownNames.xml",
+      "size": 2468,
+      "sha256": "5f1cbeb5406657dd1132472b478f6a9fa4eeb9a7df20b84abbb73a9572c5350c"
+    },
+    {
       "path": "GUI/Soft/soft.png",
-      "size": 100889,
-      "sha256": "5c273aa048cbd42d0cf0ff4ece265507a0311fbcbf7df2087e0fb1e0e17d2604"
+      "size": 105021,
+      "sha256": "2ad66386a851ef38b3bf25b09721779203b25c07632ae9b1cee27d1026cffc1b"
     },
     {
       "path": "GUI/Soft/soft.txt",
-      "size": 968,
-      "sha256": "3e15a57499d3831485f081c663c9776d1e48155463102d061b2e9dddb2baf44a"
+      "size": 1113,
+      "sha256": "1b2b76e774aaa4e708591020a309942165fb9b90059fc32e24160bf746f5c2fd"
     },
     {
       "path": "SubModule.xml",
       "size": 815,
-      "sha256": "23f3d3c3b27d11d1e318c0bd3edac75b79a1049eedd027e83ad16d5a28a82b3e"
+      "sha256": "a21b21f73b78f8f5f9b595e60a0b295d905299ff8ea5fcdb777685dd499ef091"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 533504,
-      "sha256": "3492df1d58bbd0830c6dc83a7fd4dbfd5b9b94e728f09ceff0b57189f200d6f7"
+      "size": 599040,
+      "sha256": "318c2a88054dd806d56fcbefcdf9f26ab8a21e1a7c82df82a15ed6f571cd6237"
     }
   ],
   "launcher": {
-    "version": "1.2.0",
+    "version": "1.2.1",
     "path": "launcher/CalradiaOnlineLauncher.exe",
-    "size": 380928,
-    "sha256": "29f2d987d2e8305eb3c0e8a2c84eac0c993ac34e5967ecba9b4d9a95305cf9d7"
+    "size": 386048,
+    "sha256": "34e46402568913f5414d15dfbbe0f83c25c680dfa067032400c8d5b1e6786e30"
   }
 }

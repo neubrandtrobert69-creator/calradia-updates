@@ -1,0 +1,37 @@
+<Prefab>
+ <!-- Made by Design/style/social.py: the menu of a player after a right-click on the name in the chat. -->
+ <Window>
+  <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="230" HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="@Left" MarginTop="@Top" IsOpen="@IsOpen" Seconds="0.18" Rise="8">
+   <Children>
+    <DimensionSyncWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" WidgetToCopyHeightFrom="..\Content" DimensionToSync="Vertical">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-26" MarginRight="-26" MarginTop="-26" MarginBottom="-26" Sprite="CalradiaSoft\shadow" Color="#000000FF" AlphaFactor="0.55"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\round" Color="#24384BFF" AlphaFactor="0.97"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\round_line" Color="#E6DCC8FF" AlphaFactor="0.16"/>
+     </Children>
+    </DimensionSyncWidget>
+    <ListPanel DoNotAcceptEvents="true" Id="Content" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="44">
+       <Children>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="16" MarginRight="8" Brush="Calradia.Soft.Text" Brush.FontSize="20" Brush.FontColor="#FFF3DCFF" Brush.TextHorizontalAlignment="Left" Text="@NameText"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="CalradiaSoft\line" Color="#E6DCC8FF" AlphaFactor="0.5"/>
+       </Children>
+      </Widget>
+      <ListPanel DoNotAcceptEvents="true" DataSource="{Items}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginBottom="8" StackLayout.LayoutMethod="VerticalTopToBottom">
+       <ItemTemplate>
+        <ButtonWidget DoNotPassEventsToChildren="true" UpdateChildrenStates="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="38" MarginLeft="6" MarginRight="6" Command.Click="ExecuteChoose">
+         <Children>
+          <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\round" Color="#E6DCC8FF" Strength="0.16"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="28" SuggestedHeight="21" VerticalAlignment="Center" MarginLeft="10" Sprite="@Icon" Color="#E6DCC8FF"/>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="48" Brush="Calradia.Soft.Text" Brush.FontSize="19" Brush.FontColor="#E6DCC8FF" Brush.TextHorizontalAlignment="Left" Text="@Text"/>
+         </Children>
+        </ButtonWidget>
+       </ItemTemplate>
+      </ListPanel>
+     </Children>
+    </ListPanel>
+   </Children>
+  </SoftShowWidget>
+ </Window>
+</Prefab>
