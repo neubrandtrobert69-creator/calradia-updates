@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.11",
-  "released": "2026-12-24T18:35:36Z",
-  "notes": "Store soldiers in cities (half the wage, no food, up to 2 cities).",
+  "version": "0.9.12",
+  "released": "2026-12-24T19:11:47Z",
+  "notes": "The map shows which soldiers another player really has",
   "server": "https://choosing-accountability-provincial-butter.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -171,12 +171,12 @@
     {
       "path": "SubModule.xml",
       "size": 1325,
-      "sha256": "ab5312583c1cfebbc9113904b25fa2211bce2c95667016ec514174829b97cbc9"
+      "sha256": "4f0f4c51a778766e8dabfd4295878314b8f56d01055cfe31ce4d65585acc7fab"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 1004544,
-      "sha256": "3bdda3333af7194f4d5987ec4fa432a99edbeef5a8af09ef843fcfb4f3a7ac03"
+      "size": 1006080,
+      "sha256": "24c7277f62769deda6fc78ed025789caca48d7812ad5925e0a7eea8fcb08306d"
     }
   ],
   "launcher": {
