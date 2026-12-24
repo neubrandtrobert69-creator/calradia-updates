@@ -19,7 +19,7 @@
       <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#22384AF6"/>
       <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="34" MarginRight="34" MarginTop="24" MarginBottom="26">
        <Children>
-        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="46" Brush="Calradia.Soft.Line" Brush.FontSize="36" Brush.FontColor="#F3EAD6FF" Brush.TextHorizontalAlignment="Center" Text="Choose the home of your clan"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="46" Brush="Calradia.Soft.Line" Brush.FontSize="36" Brush.FontColor="#F3EAD6FF" Brush.TextHorizontalAlignment="Center" Text="@TitleText"/>
         <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="28" MarginTop="48" Brush="Calradia.Soft.Line" Brush.FontSize="19" Brush.FontColor="#A9B4BDFF" Brush.TextHorizontalAlignment="Center" Text="An empty hall that belongs to your clan. You pay once, there is no rent."/>
         <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="94">
          <Children>
@@ -188,7 +188,7 @@
       <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#22384AF6"/>
       <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="38" MarginRight="38" MarginTop="26" MarginBottom="28">
        <Children>
-        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="44" Brush="Calradia.Soft.Line" Brush.FontSize="33" Brush.FontColor="#F3EAD6FF" Brush.TextHorizontalAlignment="Center" Text="@HallText"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="44" Brush="Calradia.Soft.Line" Brush.FontSize="30" Brush.FontColor="#F3EAD6FF" Brush.TextHorizontalAlignment="Center" Text="@HallText"/>
         <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="52" MarginTop="46" Brush="Calradia.Soft.Line" Brush.FontSize="18" Brush.FontColor="#A9B4BDFF" Brush.TextHorizontalAlignment="Center" Text="@HallRoomText"/>
         <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" MarginTop="112" Brush="Calradia.Soft.Line" Brush.FontSize="24" Brush.FontColor="#E2B26FFF" Brush.TextHorizontalAlignment="Center" Text="@PaidText"/>
         <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="8" MarginTop="152" Sprite="BlankWhiteSquare_9" Color="#13212EFF" AlphaFactor="0.9"/>
