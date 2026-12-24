@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.6",
-  "released": "2026-12-24T05:33:59Z",
-  "notes": "Safe zones around towns, 30 seconds of cooldown after a battle, smaller window before a battle",
+  "version": "0.9.7",
+  "released": "2026-12-24T15:21:51Z",
+  "notes": "Horses in battles, smoother battles between players, horse archers among the village raiders",
   "server": "https://favourite-issues-nashville-republic.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -154,20 +154,25 @@
       "sha256": "d09ee380c8d639bdb754b0574e2643524f0162f31557f6e98aba67d72db820d5"
     },
     {
+      "path": "ModuleData/furniture.xml",
+      "size": 168432,
+      "sha256": "c3d88d853cd3fb42f0066942f534317f75deacfbc9b707c58d58f916b2726c89"
+    },
+    {
       "path": "SubModule.xml",
-      "size": 815,
-      "sha256": "d4b0c32d381cdd1b57e54d236c47dc7eaacb042526b38126aeb8d63e087a7518"
+      "size": 1072,
+      "sha256": "bb832a7e8c53acf67e79f0f4e03943e4680c507eaff21fa491b0b96e7fdccc77"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 885248,
-      "sha256": "11b0ee2c9f361ad9907bff2474e07c759f9ff6e1d1b914fcfa134824f719f65d"
+      "size": 922112,
+      "sha256": "2190cb6b6415e273d312cdac877d0088f6a043c99d7a4db1806719d0ad420e48"
     }
   ],
   "launcher": {
     "version": "1.2.1",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 514048,
-    "sha256": "424e644a90897b09c9dd222d6a71945c8dc3f807b053a487cb016ec0218943b4"
+    "sha256": "a9963be06be1f2bf04e5cfa09089da791e9e799a20ec0450f2495e73a312ddd1"
   }
 }

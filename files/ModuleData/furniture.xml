@@ -1,0 +1,2560 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by Design/style/furniture/make.py out of pieces.txt: change those, not this file. -->
+<Items>
+  <Item id="co_furn_bd_oil_lamp_for_table" name="{=!}Clay oil lamp" mesh="bd_oil_lamp_for_table" value="1" weight="0.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_lantern_sturgia_a" name="{=!}Sturgian lantern, unlit" mesh="bd_lantern_sturgia_a" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_lantern_sturgia_b" name="{=!}Sturgian lantern" mesh="bd_lantern_sturgia_b" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_lantern_sturgia_c" name="{=!}Hanging Sturgian lantern" mesh="bd_lantern_sturgia_c" value="1" weight="0.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_lantern_sturgia_e" name="{=!}Hanging Sturgian lantern, unlit" mesh="bd_lantern_sturgia_e" value="1" weight="0.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_torch_khuzait_lord_a" name="{=!}Khuzait hanging lamp" mesh="bd_torch_khuzait_lord_a" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch_wall_c" name="{=!}Hanging wall fire bowl" mesh="torch_wall_c" value="1" weight="2.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch_candle_b_fire" name="{=!}Candle" mesh="torch_candle_b" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch_candle_c_fire" name="{=!}Candle stub" mesh="torch_candle_c" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch_chandelier_fire" name="{=!}Iron chandelier" mesh="torch_chandelier" prefab="torch_chandelier_fire" value="1" weight="14" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch_table_a_fire" name="{=!}Candlestick" mesh="torch_table_a" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch_table_b_fire" name="{=!}Five-armed candelabra" mesh="torch_table_b" value="1" weight="1.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch_candle_a_fire" name="{=!}Tall candle" mesh="torch_candle_a" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch_wall_a" name="{=!}Wall torch" mesh="torch_wall_a" prefab="torch_wall_a" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch_wall_b" name="{=!}Wall fire bowl" mesh="torch_wall_b" value="1" weight="2.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch_long_a" name="{=!}Tall copper torch stand" mesh="torch_long_a" value="1" weight="2.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch_short_a" name="{=!}Copper fire bowl" mesh="torch_short_a" prefab="torch_short_a" value="1" weight="2.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch_long_b" name="{=!}Tall iron torch stand" mesh="torch_long_b" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch_wall_d" name="{=!}Hanging oil lamp" mesh="torch_wall_d" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch_long_c" name="{=!}Tall fire basket" mesh="torch_long_c" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_nord_fire_stand" name="{=!}Nordic fire stand" mesh="nord_fire_stand" value="1" weight="2.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch" name="{=!}Hand torch" mesh="torch_g" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch_long_d" name="{=!}Torch on a pole" mesh="archer_target_stick" prefab="torch_long_d" value="1" weight="1.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_torch_khuzait_lord_a_open" name="{=!}Khuzait hanging censer" mesh="bd_torch_khuzait_lord_a" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_torch_long_d2" name="{=!}Standing torch" mesh="archer_target_stick" prefab="torch_long_d2" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lord_pillow_c" name="{=!}Lord's blue pillow" mesh="lord_pillow_c" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lord_pillow_d" name="{=!}Lord's blue pillow, upright" mesh="lord_pillow_d" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lord_pillow_e" name="{=!}Lord's blue pillow, flat" mesh="lord_pillow_e" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lord_pillow_f" name="{=!}Lord's green pillow, upright" mesh="lord_pillow_f" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lord_pillow_g" name="{=!}Lord's green pillow, flat" mesh="lord_pillow_g" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lord_pillow_h" name="{=!}Lord's green pillow" mesh="lord_pillow_h" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lord_pillow_a" name="{=!}Lord's neck roll with tassels" mesh="lord_pillow_a" value="1" weight="2.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lord_pillow_b" name="{=!}Lord's neck roll" mesh="lord_pillow_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_tablecloth_a" name="{=!}Yellow silk table cloth" mesh="empire_tablecloth_a" value="1" weight="2.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_pillow_a" name="{=!}Red patterned cushion" mesh="bd_pillow_a" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_pillow_b" name="{=!}Dark red cushion" mesh="bd_pillow_b" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_pillow_c" name="{=!}Brown patterned cushion" mesh="bd_pillow_c" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_pillow_d" name="{=!}Red striped cushion" mesh="bd_pillow_d" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_pillow_e" name="{=!}Brown striped cushion" mesh="bd_pillow_e" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_pillow_f" name="{=!}Wicker cushion" mesh="bd_pillow_f" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_pillow_g" name="{=!}Leather pillow" mesh="bd_pillow_g" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_pillow_h" name="{=!}White pillow" mesh="bd_pillow_h" value="1" weight="1.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_pillow_i" name="{=!}Yellow pillow" mesh="bd_pillow_i" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_pillow_j" name="{=!}Old white pillow" mesh="bd_pillow_j" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_cloth_on_table_a" name="{=!}Small linen table cloth" mesh="bd_cloth_on_table_a" value="1" weight="1.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_cloth_on_table_b" name="{=!}Linen table cloth" mesh="bd_cloth_on_table_b" value="1" weight="0.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_fabric_a" name="{=!}Pile of fabric" mesh="bd_fabric_a" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_fabric_b" name="{=!}Folded blankets" mesh="bd_fabric_b" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_fabric_c" name="{=!}Striped cloth roll" mesh="bd_fabric_c" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_khuzait_throne_b" name="{=!}Khuzait Khan's throne" mesh="bd_khuzait_throne_b" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_vlandia_lord" name="{=!}Vlandian Lord's chair" mesh="bd_chair_vlandia_lord" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_sturgia_lord" name="{=!}Sturgian Lord's chair" mesh="bd_chair_sturgia_lord" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_throne_sturgia_b" name="{=!}Sturgian throne" mesh="bd_throne_sturgia_b" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_nord_throne_unsittable" name="{=!}Nordic throne" mesh="nord_throne" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_king_a_unsittable" name="{=!}Fur throne" mesh="bd_chair_king_a" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_king_b_unsittable" name="{=!}High throne" mesh="bd_chair_king_b" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_king_c_unsittable" name="{=!}Cushioned throne" mesh="bd_chair_king_c" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_throne_empire_unsittable" name="{=!}Imperial throne" mesh="throne_empire" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_khuzait_lord_a_unsittable" name="{=!}Khuzait armchair" mesh="bd_chair_khuzait_lord_a" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_khuzait_lord_c_unsittable" name="{=!}Khuzait bench with fur" mesh="bd_chair_khuzait_lord_c" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_khuzait_lord_b_unsittable" name="{=!}Khuzait bench" mesh="bd_chair_khuzait_lord_b" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_bed_a" name="{=!}Imperial canopy bed" mesh="empire_bed_a" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_convolute_a" name="{=!}Red bedroll" mesh="bed_convolute_a" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_convolute_b" name="{=!}Striped bedroll" mesh="bed_convolute_b" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_convolute_c" name="{=!}Wicker bedroll" mesh="bed_convolute_c" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_convolute_d" name="{=!}White bedroll" mesh="bed_convolute_d" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_convolute_e" name="{=!}Cream bedroll" mesh="bed_convolute_e" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_convolute_f" name="{=!}Green bedroll" mesh="bed_convolute_f" value="1" weight="1.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_convolute_g" name="{=!}Grey bedroll" mesh="bed_convolute_g" value="1" weight="1.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_convolute_h" name="{=!}Dark red bedroll" mesh="bed_convolute_h" value="1" weight="1.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_convolute_i" name="{=!}Blue bedroll" mesh="bed_convolute_i" value="1" weight="1.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_khuzait_lord_a" name="{=!}Khuzait Khan's canopy bed" mesh="bed_khuzait_lord_a" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_khuzait_lord_b" name="{=!}Khuzait canopy bed" mesh="bed_khuzait_lord_b" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_khuzait_lord_c" name="{=!}Khuzait curtained bed" mesh="bed_khuzait_lord_c" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_aserai_king_a" name="{=!}Aserai King's bed" mesh="bed_aserai_king_a" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_aserai_king_b" name="{=!}Aserai King's bed, open" mesh="bed_aserai_king_b" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_battania_lord_a" name="{=!}Battanian Lord's bed" mesh="bed_battania_lord_a" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_battania_lord_b" name="{=!}Battanian Lord's bed, tidy" mesh="bed_battania_lord_b" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_battania_lord_c" name="{=!}Battanian Lord's narrow bed" mesh="bed_battania_lord_c" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_battania_king_a" name="{=!}Battanian King's bed" mesh="bed_battania_king_a" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_battania_king_c" name="{=!}Battanian King's canopy bed" mesh="bed_battania_king_c" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_battania_king_d" name="{=!}Battanian King's canopy bed, tied curtains" mesh="bed_battania_king_d" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_battania_king_b" name="{=!}Battanian King's bed, tidy" mesh="bed_battania_king_b" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_double_size_a" name="{=!}Double bed" mesh="bed_tavern_d" prefab="bed_double_size_a" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_sturgia_bed_lord_a" name="{=!}Sturgian Lord's bed, green panel" mesh="sturgia_bed_lord_a" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_sturgia_bed_lord_b" name="{=!}Sturgian Lord's bed, orange panel" mesh="sturgia_bed_lord_b" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_sturgia_bed_king_a" name="{=!}Sturgian King's bed, green curtain" mesh="sturgia_bed_king_a" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_sturgia_bed_king_b" name="{=!}Sturgian King's bed, blue curtains" mesh="sturgia_bed_king_b" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_sturgia_bed_king_c" name="{=!}Sturgian King's bed, yellow curtains" mesh="sturgia_bed_king_c" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_sturgia_bed_king_d" name="{=!}Sturgian King's bed, open curtains" mesh="sturgia_bed_king_d" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_sturgia_bed_lord_c" name="{=!}Sturgian Lord's bed with cushions" mesh="sturgia_bed_lord_c" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_bed_khuzait_lord_d" name="{=!}Khuzait Lord's bed, olive" mesh="bd_bed_khuzait_lord_d" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_bed_khuzait_lord_e" name="{=!}Khuzait Lord's bed, brown" mesh="bd_bed_khuzait_lord_e" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_bed_khuzait_lord_f" name="{=!}Khuzait Lord's bed, green" mesh="bd_bed_khuzait_lord_f" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_lord_a" name="{=!}Vlandian canopy bed" mesh="bed_lord_a" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_tavern_a" name="{=!}Simple bed with hide" mesh="bed_tavern_a" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_tavern_b" name="{=!}Simple bed, tan" mesh="bed_tavern_b" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_tavern_c" name="{=!}Simple bed, green" mesh="bed_tavern_c" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_tavern_d" name="{=!}Simple bed, red" mesh="bed_tavern_d" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_tavern_e" name="{=!}Wooden bed, green" mesh="bed_tavern_e" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_tavern_f" name="{=!}Wooden bed, olive" mesh="bed_tavern_f" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_tavern_g" name="{=!}Wooden bed, red" mesh="bed_tavern_g" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_tavern_h" name="{=!}Box bed with hide" mesh="bed_tavern_h" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_tavern_i" name="{=!}Box bed, tan" mesh="bed_tavern_i" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_tavern_j" name="{=!}Box bed, white" mesh="bed_tavern_j" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_tavern_k" name="{=!}Box bed, red" mesh="bed_tavern_k" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_straw_a" name="{=!}Straw bed with dark fur" mesh="bed_straw_a" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_straw_b" name="{=!}Straw bed with brown fur" mesh="bed_straw_b" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_straw_c" name="{=!}Straw bed, grey" mesh="bed_straw_c" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_straw_d" name="{=!}Straw bed, open grey blanket" mesh="bed_straw_d" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_straw_e" name="{=!}Straw bed, brown" mesh="bed_straw_e" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_straw_f" name="{=!}Straw bed, dark" mesh="bed_straw_f" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_straw_g" name="{=!}Straw bed, violet" mesh="bed_straw_g" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_wodden_straw_a" name="{=!}Wooden straw bed with dark fur" mesh="bed_wodden_straw_a" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_wodden_straw_b" name="{=!}Wooden straw bed with brown fur" mesh="bed_wodden_straw_b" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_wodden_straw_c" name="{=!}Wooden straw bed, brown" mesh="bed_wodden_straw_c" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_wodden_straw_d" name="{=!}Wooden straw bed, grey" mesh="bed_wodden_straw_d" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_wodden_straw_e" name="{=!}Wooden straw bed, green" mesh="bed_wodden_straw_e" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_wodden_straw_f" name="{=!}Wooden straw bed, dark" mesh="bed_wodden_straw_f" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_wodden_straw_g" name="{=!}Wooden straw bed, violet" mesh="bed_wodden_straw_g" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_ground_a" name="{=!}Red sleeping mat" mesh="bed_ground_a" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_ground_b" name="{=!}Striped sleeping mat" mesh="bed_ground_b" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_ground_c" name="{=!}Sleeping mat, blue" mesh="bed_ground_c" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_ground_d" name="{=!}Sleeping mat, tan" mesh="bed_ground_d" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_ground_e" name="{=!}Sleeping mat, grey" mesh="bed_ground_e" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_ground_f" name="{=!}Sleeping mat, dark" mesh="bed_ground_f" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_ground_g" name="{=!}White sleeping mat, dark red" mesh="bed_ground_g" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_ground_h" name="{=!}White sleeping mat, violet" mesh="bed_ground_h" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_ground_i" name="{=!}White sleeping mat, green" mesh="bed_ground_i" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bed_ground_j" name="{=!}White sleeping mat" mesh="bed_ground_j" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_vlandia_bed_a" name="{=!}Vlandian Lord's bed" mesh="vlandia_bed_a" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_cradle" name="{=!}Cradle" mesh="cradle" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_sofa_b" name="{=!}Imperial daybed" mesh="empire_sofa_b" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_sofa_a" name="{=!}Imperial daybed with headboard" mesh="empire_sofa_a" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_sofa_c" name="{=!}Imperial sofa" mesh="empire_sofa_c" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_d_unsittable" name="{=!}Long luxury bench" mesh="bd_chair_empire_d" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sofa_a_unsittable" name="{=!}Red floor sofa" mesh="bd_sofa_a" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sofa_b_unsittable" name="{=!}Striped floor sofa" mesh="bd_sofa_b" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sofa_c_unsittable" name="{=!}Patterned floor sofa" mesh="bd_sofa_c" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_c_unsittable" name="{=!}Luxury bench" mesh="bd_chair_empire_c" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_b_unsittable" name="{=!}Luxury lounge chair" mesh="bd_chair_empire_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_a_unsittable" name="{=!}Luxury chair" mesh="bd_chair_empire_a" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_trunk_a_unsittable" name="{=!}Plank bench" mesh="bd_chair_trunk_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_sofa_a_unsittable" name="{=!}Wooden sofa with cushions" mesh="bd_chair_sofa_a" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_sofa_b_unsittable" name="{=!}Wooden sofa" mesh="bd_chair_sofa_b" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_a_unsittable" name="{=!}Carved armchair" mesh="bd_chair_a" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_b_unsittable" name="{=!}Wooden chair" mesh="bd_chair_b" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_c_unsittable" name="{=!}Wooden stool" mesh="bd_chair_c" value="1" weight="1.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_d_unsittable" name="{=!}Long bench" mesh="bd_chair_d" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_e_unsittable" name="{=!}High stool" mesh="bd_chair_empire_e" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_f_unsittable" name="{=!}Imperial chair" mesh="bd_chair_empire_f" value="1" weight="2.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_c_pillow_a_unsittable" name="{=!}Luxury bench, red cushion" mesh="bd_chair_empire_c_pillow_a" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_c_pillow_b_unsittable" name="{=!}Luxury bench, blue cushion" mesh="bd_chair_empire_c_pillow_b" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_c_pillow_c_unsittable" name="{=!}Luxury bench, green cushion" mesh="bd_chair_empire_c_pillow_c" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_d_pillow_a_unsittable" name="{=!}Long luxury bench, red cushion" mesh="bd_chair_empire_d_pillow_a" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_d_pillow_b_unsittable" name="{=!}Long luxury bench, blue cushion" mesh="bd_chair_empire_d_pillow_b" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_d_pillow_c_unsittable" name="{=!}Long luxury bench, green cushion" mesh="bd_chair_empire_d_pillow_c" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_a_pillow_a_unsittable" name="{=!}Luxury chair, red cushion" mesh="bd_chair_empire_a_pillow_a" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_a_pillow_b_unsittable" name="{=!}Luxury chair, blue cushion" mesh="bd_chair_empire_a_pillow_b" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_a_pillow_c_unsittable" name="{=!}Luxury chair, green cushion" mesh="bd_chair_empire_a_pillow_c" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_b_pillow_a_unsittable" name="{=!}Luxury lounge chair, red cushion" mesh="bd_chair_empire_b_pillow_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_b_pillow_b_unsittable" name="{=!}Luxury lounge chair, blue cushion" mesh="bd_chair_empire_b_pillow_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_empire_b_pillow_c_unsittable" name="{=!}Luxury lounge chair, green cushion" mesh="bd_chair_empire_b_pillow_c" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_g_unsittable" name="{=!}Low woven stool" mesh="bd_chair_g" value="1" weight="1.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_e_unsittable" name="{=!}Woven stool" mesh="bd_chair_e" value="1" weight="1.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chair_f_unsittable" name="{=!}Folding stool" mesh="bd_chair_f" value="1" weight="1.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_vlandia_bench_a_unsittable" name="{=!}Vlandian bench" mesh="vlandia_bench_a" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_vlandia_bench_b_unsittable" name="{=!}Vlandian wall bench" mesh="vlandia_bench_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_bench_a_unsittable" name="{=!}Sturgian bench with furs" mesh="bd_sturgia_bench_a" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_bench_b_unsittable" name="{=!}Sturgian bench" mesh="bd_sturgia_bench_b" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_bench_c_unsittable" name="{=!}Deep Sturgian bench with furs" mesh="bd_sturgia_bench_c" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_empire_seat_a_unsittable" name="{=!}Imperial footstool, purple" mesh="bd_empire_seat_a" value="1" weight="1.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_empire_seat_b_unsittable" name="{=!}Imperial footstool, green and gold" mesh="bd_empire_seat_b" value="1" weight="1.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_empire_seat_c_unsittable" name="{=!}Imperial footstool, green" mesh="bd_empire_seat_c" value="1" weight="1.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_aserai_seat_a_unsittable" name="{=!}Aserai footstool" mesh="bd_aserai_seat_a" value="1" weight="1.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_seat_a_unsittable" name="{=!}Sturgian folding seat" mesh="bd_sturgia_seat_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_khuzait_seat_a_unsittable" name="{=!}Khuzait folding stool" mesh="bd_khuzait_seat_a" value="1" weight="1.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgian_chair_a_unsittable" name="{=!}Tree trunk stool" mesh="bd_sturgian_chair_a" value="1" weight="1.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgian_chair_b_unsittable" name="{=!}Tree trunk chair" mesh="bd_sturgian_chair_b" value="1" weight="1.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_aserai_table_a" name="{=!}Aserai counter" mesh="tavern_aserai_table_a" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_aserai_table_b" name="{=!}Aserai corner counter" mesh="tavern_aserai_table_b" value="1" weight="13" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_aserai_table_c" name="{=!}Aserai rounded counter" mesh="tavern_aserai_table_c" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_battania_table_a" name="{=!}Battanian counter" mesh="tavern_battania_table_a" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_battania_table_b" name="{=!}Battanian corner counter" mesh="tavern_battania_table_b" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_battania_table_c" name="{=!}Battanian rounded counter" mesh="tavern_battania_table_c" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_endtable_a" name="{=!}Imperial side table" mesh="empire_endtable_a" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_empire_table_a" name="{=!}Imperial counter" mesh="tavern_empire_table_a" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire__lord_endtable_a" name="{=!}Imperial Lord's side table" mesh="empire__lord_endtable_a" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_empire_table_b" name="{=!}Imperial kitchen counter" mesh="tavern_empire_table_b" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_empire_table_c" name="{=!}Imperial rounded counter" mesh="tavern_empire_table_c" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_empire_table_d" name="{=!}Imperial corner counter" mesh="tavern_empire_table_d" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_khuzait_table_a" name="{=!}Khuzait counter" mesh="tavern_khuzait_table_a" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_khuzait_table_b" name="{=!}Khuzait corner counter" mesh="tavern_khuzait_table_b" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_khuzait_table_c" name="{=!}Khuzait rounded counter" mesh="tavern_khuzait_table_c" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_khuzait_table_shelf" name="{=!}Counter shelf" mesh="tavern_khuzait_table_shelf" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_sturgia_table_a" name="{=!}Sturgian counter" mesh="tavern_sturgia_table_a" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_sturgia_table_b" name="{=!}Short Sturgian counter" mesh="tavern_sturgia_table_b" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_sturgia_table_c" name="{=!}Sturgian corner counter" mesh="tavern_sturgia_table_c" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_vlandia_table_a" name="{=!}Vlandian counter" mesh="tavern_vlandia_table_a" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_vlandia_table_b" name="{=!}Vlandian corner counter" mesh="tavern_vlandia_table_b" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_vlandia_table_c" name="{=!}Vlandian rounded counter" mesh="tavern_vlandia_table_c" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_table_dinner_a" name="{=!}Dining table with mugs" mesh="bd_table_b" prefab="table_dinner_a" value="1" weight="14" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_masa" name="{=!}Heavy dining table" mesh="bd_table_c" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_table_workstation_a" name="{=!}Rough work table" mesh="bd_sturgia_table_workstation_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_table_workstation_b" name="{=!}Rough work table with antlers" mesh="bd_sturgia_table_workstation_b" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_table_bedside_a" name="{=!}Rough bedside table with pot" mesh="bd_sturgia_table_bedside_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_table_bedside_b" name="{=!}Rough bedside table" mesh="bd_sturgia_table_bedside_b" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_sturgia_table_a" name="{=!}Light Sturgian table" mesh="sturgia_table_a" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_sturgia_table_b" name="{=!}Dark Sturgian table" mesh="sturgia_table_b" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_sturgia_table_c" name="{=!}Sturgian table" mesh="sturgia_table_c" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_khuzait_lord_a" name="{=!}Khuzait Lord's round table" mesh="bd_table_khuzait_lord_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_small_b" name="{=!}Small table with turned legs" mesh="bd_table_small_b" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_small_a" name="{=!}Small carved table" mesh="bd_table_small_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_small_c" name="{=!}Aserai inlaid table" mesh="bd_table_small_c" value="1" weight="2.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_trunk_a" name="{=!}Tree trunk table" mesh="bd_table_trunk_a" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_kitchen_a" name="{=!}Long kitchen table" mesh="bd_table_kitchen_a" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_kitchen_b" name="{=!}Long kitchen table with shelf" mesh="bd_table_kitchen_b" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_a" name="{=!}Plank table" mesh="bd_table_a" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_b" name="{=!}Trestle table" mesh="bd_table_b" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_c" name="{=!}Dining table" mesh="bd_table_c" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_d" name="{=!}Long dining table" mesh="bd_table_d" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_e" name="{=!}Sturdy table" mesh="bd_table_e" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_f" name="{=!}Low round table" mesh="bd_table_f" value="1" weight="2.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_table_empire_a" name="{=!}Imperial round table, marble top" mesh="table_empire_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_table_empire_b" name="{=!}Imperial round table" mesh="table_empire_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_table_empire_c" name="{=!}Imperial lion table, round" mesh="table_empire_c" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_table_empire_d" name="{=!}Imperial column table" mesh="table_empire_d" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_table_empire_e" name="{=!}Imperial dining table" mesh="table_empire_e" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_table_empire_f" name="{=!}Imperial lion dining table" mesh="table_empire_f" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_table_empire_g" name="{=!}Imperial square table" mesh="table_empire_g" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_table_empire_h" name="{=!}Imperial lion table, square" mesh="table_empire_h" value="1" weight="2.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_vlandia_tavern_a" name="{=!}Laid Vlandian table, simple" mesh="bd_table_b" prefab="bd_table_vlandia_tavern_a" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_vlandia_tavern_b" name="{=!}Laid Vlandian table, rich" mesh="bd_table_b" prefab="bd_table_vlandia_tavern_b" value="1" weight="14" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_aserai_tavern_a" name="{=!}Laid Aserai table, fruit" mesh="bd_table_c" prefab="bd_table_aserai_tavern_a" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_aserai_tavern_b" name="{=!}Laid Aserai table, jugs" mesh="bd_table_c" prefab="bd_table_aserai_tavern_b" value="1" weight="13" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_table_aserai_tavern_c" name="{=!}Laid Aserai table, rich" mesh="bd_table_c" prefab="bd_table_aserai_tavern_c" value="1" weight="14" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chest_sturgia_a" name="{=!}Sturgian chest" mesh="bd_chest_sturgia_a" value="1" weight="2.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chest_sturgia_b" name="{=!}Old Sturgian chest" mesh="bd_chest_sturgia_b" value="1" weight="1.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chest_sturgia_c" name="{=!}Bound Sturgian chest" mesh="bd_chest_sturgia_c" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chest_sturgia_d" name="{=!}Sturgian chest with handles" mesh="bd_chest_sturgia_d" value="1" weight="2.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chest_sturgia_e" name="{=!}Red Sturgian chest" mesh="bd_chest_sturgia_e" value="1" weight="2.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chest_sturgia_f" name="{=!}Green Sturgian chest" mesh="bd_chest_sturgia_f" value="1" weight="2.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chest_a" name="{=!}Wooden chest" mesh="bd_chest_a" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chest_b" name="{=!}Carved chest" mesh="bd_chest_b" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chest_c" name="{=!}Treasure chest" mesh="bd_chest_c" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_chest_d" name="{=!}Aserai inlaid chest" mesh="bd_chest_d" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_chest_empire_a" name="{=!}Imperial chest" mesh="chest_empire_a" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_chest_empire_b" name="{=!}Low imperial chest" mesh="chest_empire_b" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_chest_empire_c" name="{=!}Imperial chest of drawers" mesh="chest_empire_c" value="1" weight="1.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_vlandia_chest_a" name="{=!}Vlandian chest" mesh="vlandia_chest_a" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_vlandia_chest_b" name="{=!}Vlandian chest with lock" mesh="vlandia_chest_b" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_vlandia_chest_c" name="{=!}Carved Vlandian chest" mesh="vlandia_chest_c" prefab="vlandia_chest_c" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_cupboard_a" name="{=!}Imperial cupboard" mesh="empire_cupboard_a" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_heap_a" name="{=!}Tall shelf with goods" mesh="bd_big_shelf_a" prefab="bd_shelf_heap_a" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_heap_b" name="{=!}Tall shelf with sacks" mesh="bd_big_shelf_a" prefab="bd_shelf_heap_b" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_heap_c1" name="{=!}Wall shelf with crates" mesh="bd_shelf_a" prefab="bd_shelf_heap_c1" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_heap_c2" name="{=!}Wall shelf with open crate" mesh="bd_shelf_a" prefab="bd_shelf_heap_c2" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_cupboard_a" name="{=!}Open cupboard" mesh="bd_cupboard_a" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_big_shelf_a" name="{=!}Tall shelf" mesh="bd_big_shelf_a" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_b" name="{=!}Double wall shelf" mesh="bd_shelf_b" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_a" name="{=!}Wall shelf" mesh="bd_shelf_a" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_aserai_wardrobe" name="{=!}Aserai wardrobe" mesh="bd_aserai_wardrobe" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_pot_holder_01" name="{=!}Low iron pot stand" mesh="empire_pot_holder_01" value="1" weight="2.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_pot_holder_02" name="{=!}Tall iron pot stand" mesh="empire_pot_holder_02" value="1" weight="1.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_c" name="{=!}Double wall shelf with dishes" mesh="bd_shelf_b" prefab="bd_shelf_c" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_d" name="{=!}Double wall shelf with pots" mesh="kitchen_bowl_d" prefab="bd_shelf_d" value="1" weight="14" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_hanged_a" name="{=!}Hanging shelf" mesh="bd_shelf_hanged_a" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_hanged_b" name="{=!}Hanging shelf with cloth" mesh="bd_shelf_hanged_b" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_hanged_c" name="{=!}Hanging shelf with sack" mesh="bd_shelf_hanged_c" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_hanged_d" name="{=!}Hanging shelf with rope" mesh="bd_shelf_hanged_d" value="1" weight="13" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_hanged_e" name="{=!}Hanging shelf on hooks" mesh="bd_shelf_hanged_e" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_cupboard_khuzait_lord_a" name="{=!}Khuzait Lord's cupboard" mesh="bd_cupboard_khuzait_lord_a" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_cupboard_khuzait_lord_b" name="{=!}Light Khuzait Lord's cupboard" mesh="bd_cupboard_khuzait_lord_b" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wardrobe_khuzait_lord_a" name="{=!}Khuzait Lord's wardrobe" mesh="bd_wardrobe_khuzait_lord_a" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_heap_c" name="{=!}Wall shelf with broken crates" mesh="bd_shelf_a" prefab="bd_shelf_heap_c" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_heap_d" name="{=!}Wall shelf with buckets" mesh="bd_shelf_a" prefab="bd_shelf_heap_d" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_heap_g" name="{=!}Wall shelf with sacks" mesh="bd_shelf_a" prefab="bd_shelf_heap_g" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_heap_h" name="{=!}Wall shelf with clay jars" mesh="bd_shelf_a" prefab="bd_shelf_heap_h" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_heap_i" name="{=!}Wall shelf with clay dishes" mesh="bd_shelf_a" prefab="bd_shelf_heap_i" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_heap_j" name="{=!}Wall shelf with metal dishes" mesh="bd_shelf_a" prefab="bd_shelf_heap_j" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_2_heap_a" name="{=!}Double wall shelf with crates" mesh="bd_shelf_b" prefab="bd_shelf_2_heap_a" value="1" weight="14" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_shelf_2_heap_b" name="{=!}Double wall shelf with buckets" mesh="bd_shelf_b" prefab="bd_shelf_2_heap_b" value="1" weight="14" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_cupboard_empire_a" name="{=!}Open imperial cupboard" mesh="cupboard_empire_a" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shelf_empire_a" name="{=!}Imperial wall shelf" mesh="shelf_empire_a" value="1" weight="2.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_vlandia_closet_i" name="{=!}Vlandian wardrobe" mesh="vlandia_closet_i" prefab="vlandia_closet_i" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_vlandia_closet_h" name="{=!}Vlandian drawer cabinet" mesh="vlandia_closet_h" prefab="vlandia_closet_h" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_vlandia_closet_b" name="{=!}Vlandian cabinet" mesh="vlandia_closet_b" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_vlandia_closet_a" name="{=!}Carved Vlandian cabinet" mesh="vlandia_closet_a" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_vlandia_closet_e" name="{=!}Large Vlandian wardrobe" mesh="vlandia_closet_e" prefab="vlandia_closet_e" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_vlandia_closet_f" name="{=!}Low Vlandian drawer cabinet" mesh="vlandia_closet_f" prefab="vlandia_closet_f" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_cupboard_kitchen_a" name="{=!}Kitchen cupboard with dishes" mesh="bd_cupboard_a" prefab="bd_cupboard_kitchen_a" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_weapon_rack_a" name="{=!}Empty weapon rack" mesh="weapon_rack_a" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_weapon_rack_vlandia_a" name="{=!}Vlandian weapon rack" mesh="weapon_rack_vlandia_a" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_weapon_rack_sturgia_a" name="{=!}Sturgian weapon rack" mesh="weapon_rack_sturgia_a" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_weapon_rack_aserai_a" name="{=!}Aserai weapon rack" mesh="weapon_rack_aserai_a" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_spear_rack" name="{=!}Rack with spears" mesh="spear_new_f_1-9m" prefab="spear_rack" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantarmory_b" name="{=!}Pile of armour" mesh="shop_prop_merchantarmory_b" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantweapons_melee_c" name="{=!}Rack with swords and maces" mesh="shop_prop_merchantweapons_melee_c" value="1" weight="14" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantweapons_shield_c" name="{=!}Rack with shields" mesh="shop_prop_merchantweapons_shield_c" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantweapons_ranged_c" name="{=!}Rack with bows" mesh="shop_prop_merchantweapons_ranged_c" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantarmory_light_c" name="{=!}Bench with light armour" mesh="shop_prop_merchantarmory_light_c" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantarmory_medium_c" name="{=!}Bench with leather armour" mesh="shop_prop_merchantarmory_medium_c" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantarmory_heavy_c" name="{=!}Bench with heavy armour" mesh="shop_prop_merchantarmory_heavy_c" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_aserai_stove_a" name="{=!}Clay dome oven" mesh="tavern_aserai_stove_a" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_battania_stove_a" name="{=!}Round stone stove" mesh="tavern_battania_stove_a" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_empire_stove_a" name="{=!}Imperial brick stove" mesh="tavern_empire_stove_a" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_khuzait_stove_a" name="{=!}White clay oven" mesh="tavern_khuzait_stove_a" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_khuzait_stove_b" name="{=!}Wide white clay oven" mesh="tavern_khuzait_stove_b" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_vlandia_stove_a" name="{=!}Low stone stove" mesh="tavern_vlandia_stove_a" value="1" weight="13" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_kitchen_stove_arab" name="{=!}Aserai kitchen stove" mesh="bd_kitchen_stove_arab" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_kitchen_stove_khuzait" name="{=!}Khuzait kitchen stove" mesh="bd_kitchen_stove_khuzait" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_kitchen_stove_vlandia" name="{=!}Vlandian kitchen stove" mesh="bd_kitchen_stove_vlandia" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_kitchen_stove_sturgia" name="{=!}Sturgian kitchen stove" mesh="bd_kitchen_stove_sturgia" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_kitchen_stove_empire" name="{=!}Imperial kitchen stove" mesh="bd_kitchen_stove_empire" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_kitchen_stove_battania" name="{=!}Battanian hearth with spit" mesh="bd_kitchen_stove_battania" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_roasting_spit_a" name="{=!}Wooden roasting spit" mesh="bd_roasting_spit_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_roasting_spit_b" name="{=!}Iron roasting spit" mesh="bd_roasting_spit_b" value="1" weight="2.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_cauldron_sturgia" name="{=!}Hanging Sturgian cauldron" mesh="bd_cauldron_sturgia" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_nord_fire_place" name="{=!}Nordic hearth" mesh="nord_fire_place" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_fire_stones_battania" name="{=!}Mossy fire ring" mesh="fire_stones_battania" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_fire_stones_desert" name="{=!}Desert stone fire ring" mesh="fire_stones_desert" value="1" weight="2.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_fire_stones_steppe" name="{=!}Light stone fire ring" mesh="fire_stones_steppe" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_fire_stones_bonfire" name="{=!}Burning fire ring" mesh="fire_stones_battania" prefab="fire_stones_bonfire" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_cauldron" name="{=!}Cauldron" mesh="cauldron" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_cauldron_stew" name="{=!}Cauldron with stew" mesh="cauldron_stew" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_cauldron" name="{=!}Cauldron on tripod" mesh="kitchen_cauldron" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_bedcurtain_a" name="{=!}Red silk curtain" mesh="empire_bedcurtain_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_carpet_empire_a_hang_b" name="{=!}Imperial sun wall carpet, wide" mesh="carpet_empire_a_hang_b" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_carpet_empire_b_hang_b" name="{=!}Imperial red wall carpet, wide" mesh="carpet_empire_b_hang_b" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_carpet_empire_c_hang_b" name="{=!}Imperial green wall carpet, wide" mesh="carpet_empire_c_hang_b" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_carpet_empire_d_hang_b" name="{=!}Imperial striped wall carpet, wide" mesh="carpet_empire_d_hang_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_carpet_empire_a_hang_a" name="{=!}Imperial sun wall carpet, tall" mesh="carpet_empire_a_hang_a" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_carpet_empire_b_hang_a" name="{=!}Imperial red wall carpet, tall" mesh="carpet_empire_b_hang_a" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_carpet_empire_c_hang_a" name="{=!}Imperial green wall carpet, tall" mesh="carpet_empire_c_hang_a" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_carpet_empire_d_hang_a" name="{=!}Imperial striped wall carpet, tall" mesh="carpet_empire_d_hang_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_tapestry_vlandia" name="{=!}Vlandian battle tapestry" mesh="bd_tapestry_vlandia" value="1" weight="1.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_tapestry_sturgia" name="{=!}Sturgian dragon tapestry" mesh="bd_tapestry_sturgia" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_tapestry_battania" name="{=!}Battanian wall shield" mesh="bd_tapestry_battania" value="1" weight="14" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_tapestry_khuzait" name="{=!}Khuzait tapestry on pole" mesh="bd_tapestry_khuzait" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_cloth_wall_a_battania" name="{=!}Battanian wall cloth, red" mesh="bd_cloth_wall_a_battania" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_cloth_wall_b_battania" name="{=!}Battanian wall cloth, long red" mesh="bd_cloth_wall_b_battania" value="1" weight="2.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_cloth_wall_c_battania" name="{=!}Battanian wall cloth, blue" mesh="bd_cloth_wall_c_battania" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_cloth_wall_d_battania" name="{=!}Battanian draped cloth" mesh="bd_cloth_wall_d_battania" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_cloth_wall_a" name="{=!}Cream wall cloth" mesh="bd_cloth_wall_a" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_cloth_wall_c" name="{=!}Red wall cloth" mesh="bd_cloth_wall_c" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_cloth_wall_b" name="{=!}Green wall cloth" mesh="bd_cloth_wall_b" value="1" weight="2.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgian_tapestry_cream" name="{=!}Sturgian horse tapestry, cream" mesh="bd_sturgian_tapestry_cream" value="1" weight="0.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgian_tapestry_green" name="{=!}Sturgian horse tapestry, green" mesh="bd_sturgian_tapestry_green" value="1" weight="0.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgian_curtain" name="{=!}Red Sturgian curtain" mesh="bd_sturgian_curtain" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_wall_tapestry_a" name="{=!}Fringed horse tapestry, cream" mesh="bd_sturgia_wall_tapestry_a" value="1" weight="0.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_wall_tapestry_c" name="{=!}Fringed horse tapestry, green" mesh="bd_sturgia_wall_tapestry_c" value="1" weight="0.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_wall_tapestry_e" name="{=!}Fringed horse tapestry, pale" mesh="bd_sturgia_wall_tapestry_e" value="1" weight="0.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_tapestry_aserai_a" name="{=!}Aserai tapestry with tassels, green" mesh="bd_tapestry_aserai_a" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_tapestry_aserai_b" name="{=!}Aserai tapestry with tassels, violet" mesh="bd_tapestry_aserai_b" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_tapestry_aserai_c" name="{=!}Large Aserai tapestry" mesh="bd_tapestry_aserai_c" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_tapestry_aserai_d" name="{=!}Aserai tapestry, gold leaves" mesh="bd_tapestry_aserai_d" value="1" weight="2.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_tapestry_aserai_e" name="{=!}Aserai tapestry, green flowers" mesh="bd_tapestry_aserai_e" value="1" weight="2.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_tapestry_aserai_f" name="{=!}Hanging Aserai tapestry, gold leaves" mesh="bd_tapestry_aserai_f" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_tapestry_aserai_g" name="{=!}Hanging Aserai tapestry, green flowers" mesh="bd_tapestry_aserai_g" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_tapestry_imperial_a" name="{=!}Imperial eagle tapestry with fringe" mesh="bd_tapestry_imperial_a" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_tapestry_imperial_b" name="{=!}Imperial eagle tapestry" mesh="bd_tapestry_imperial_b" value="1" weight="2.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_tapestry_imperial_c" name="{=!}Narrow imperial tapestry, arrows" mesh="bd_tapestry_imperial_c" value="1" weight="1.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_tapestry_imperial_d" name="{=!}Narrow imperial tapestry, stars" mesh="bd_tapestry_imperial_d" value="1" weight="1.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_wall_carpet_a" name="{=!}Wall carpet, gold" mesh="wall_carpet_a" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_wall_carpet_b" name="{=!}Wall carpet, brown" mesh="wall_carpet_b" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_wall_carpet_c" name="{=!}Wall carpet, rose" mesh="wall_carpet_c" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_wall_carpet_d" name="{=!}Wall carpet, orange" mesh="wall_carpet_d" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_wall_carpet_e" name="{=!}Wall carpet, dark red" mesh="wall_carpet_e" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_hung_fur_a" name="{=!}Hanging narrow fur" mesh="hung_fur_a" value="1" weight="2.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_hung_fur_b" name="{=!}Hanging spotted fur" mesh="hung_fur_b" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_hung_fur_c" name="{=!}Hanging light fur" mesh="hung_fur_c" value="1" weight="2.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_hung_fur_d" name="{=!}Hanging wolf fur" mesh="hung_fur_d" value="1" weight="1.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_hung_fur_e" name="{=!}Light fur on a pole" mesh="hung_fur_e" value="1" weight="2.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_hung_fur_f" name="{=!}Spotted fur on a pole" mesh="hung_fur_f" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mat_fur_a" name="{=!}Spotted fur rug" mesh="mat_fur_a" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mat_fur_b" name="{=!}Light fur rug" mesh="mat_fur_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mat_fur_c" name="{=!}Wolf fur rug" mesh="mat_fur_c" value="1" weight="1.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mat_carpet_a" name="{=!}Carpet, gold" mesh="mat_carpet_a" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mat_carpet_b" name="{=!}Carpet, brown" mesh="mat_carpet_b" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mat_carpet_c" name="{=!}Carpet, rose" mesh="mat_carpet_c" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mat_carpet_d" name="{=!}Carpet, orange" mesh="mat_carpet_d" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mat_carpet_e" name="{=!}Carpet, dark red" mesh="mat_carpet_e" value="1" weight="2.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mat_wicker_a" name="{=!}Wicker mat" mesh="mat_wicker_a" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mat_wicker_b" name="{=!}Light wicker mat" mesh="mat_wicker_b" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mat_wicker_c" name="{=!}Round-edged wicker mat" mesh="mat_wicker_c" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mat_carpet_f" name="{=!}Long red striped carpet" mesh="mat_carpet_f" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mat_carpet_g" name="{=!}Long brown striped carpet" mesh="mat_carpet_g" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_carpet_empire_a" name="{=!}Imperial sun carpet" mesh="carpet_empire_a" value="1" weight="1.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_carpet_empire_b" name="{=!}Imperial red carpet" mesh="carpet_empire_b" value="1" weight="1.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_carpet_empire_c" name="{=!}Imperial green carpet" mesh="carpet_empire_c" value="1" weight="1.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_carpet_empire_d" name="{=!}Imperial striped carpet" mesh="carpet_empire_d" value="1" weight="1.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_carpet_empire_e" name="{=!}Imperial cream carpet" mesh="carpet_empire_e" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_arabian_carpet_a" name="{=!}Aserai carpet, red stripes" mesh="arabian_carpet_a" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_arabian_carpet_b" name="{=!}Aserai carpet, brown stripes" mesh="arabian_carpet_b" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_arabian_carpet_c" name="{=!}Aserai carpet, red diamonds" mesh="arabian_carpet_c" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_arabian_carpet_d" name="{=!}Aserai wall carpet, red stripes" mesh="arabian_carpet_d" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_arabian_carpet_e" name="{=!}Aserai wall carpet, brown stripes" mesh="arabian_carpet_e" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_arabian_carpet_f" name="{=!}Aserai wall carpet, red diamonds" mesh="arabian_carpet_f" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_arabian_carpet_creased_a" name="{=!}Folded Aserai carpet, red stripes" mesh="arabian_carpet_creased_a" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_arabian_carpet_creased_b" name="{=!}Folded Aserai carpet, brown stripes" mesh="arabian_carpet_creased_b" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_arabian_carpet_creased_c" name="{=!}Folded Aserai carpet, red diamonds" mesh="arabian_carpet_creased_c" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mat_carpet_h" name="{=!}Plain mat" mesh="mat_carpet_h" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mat_carpet_i" name="{=!}Long plain mat" mesh="mat_carpet_i" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_khuzait_a" name="{=!}Khuzait wall carpet, cream" mesh="bd_carpet_khuzait_a" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_khuzait_b" name="{=!}Narrow Khuzait wall carpet, cream" mesh="bd_carpet_khuzait_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_khuzait_c" name="{=!}Narrow Khuzait wall carpet, knots" mesh="bd_carpet_khuzait_c" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_khuzait_d" name="{=!}Khuzait wall carpet, black and gold" mesh="bd_carpet_khuzait_d" value="1" weight="2.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_khuzait_e" name="{=!}Narrow Khuzait wall carpet, brown" mesh="bd_carpet_khuzait_e" value="1" weight="2.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_khuzait_f" name="{=!}Khuzait wall carpet, blue" mesh="bd_carpet_khuzait_f" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_khuzait_g" name="{=!}Khuzait wall carpet, green border" mesh="bd_carpet_khuzait_g" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_khuzait_h" name="{=!}Khuzait carpet, green border" mesh="bd_carpet_khuzait_h" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_khuzait_i" name="{=!}Khuzait carpet, green circles" mesh="bd_carpet_khuzait_i" value="1" weight="1.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_khuzait_j" name="{=!}Khuzait carpet, blue and red" mesh="bd_carpet_khuzait_j" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_khuzait_k" name="{=!}Khuzait carpet, brown" mesh="bd_carpet_khuzait_k" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_khuzait_l" name="{=!}Khuzait carpet, green pattern" mesh="bd_carpet_khuzait_l" value="1" weight="2.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_khuzait_m" name="{=!}Khuzait carpet, knots" mesh="bd_carpet_khuzait_m" value="1" weight="2.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_khuzait_n" name="{=!}Khuzait runner, black pattern" mesh="bd_carpet_khuzait_n" value="1" weight="0.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_khuzait_round_a" name="{=!}Round Khuzait carpet" mesh="bd_carpet_khuzait_round_a" value="1" weight="2.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_battania_a" name="{=!}Battanian wall carpet, green" mesh="bd_carpet_battania_a" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_carpet_battania_b" name="{=!}Battanian wall carpet, blue" mesh="bd_carpet_battania_b" value="1" weight="2.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_keep_d_interior_flag" name="{=!}Long red wall banner" mesh="empire_keep_d_interior_flag" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_keep_d_interior_flag_hanger" name="{=!}Golden banner rod" mesh="empire_keep_d_interior_flag_hanger" value="1" weight="1.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_banner_khuzait_keep" name="{=!}Khuzait hall banner" mesh="banner_khuzait_keep" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_banner_khuzait_village" name="{=!}Plain Khuzait banner" mesh="banner_khuzait_village" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_banner_sturgia_village" name="{=!}Plain Sturgian banner" mesh="banner_sturgia_village" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_banner_sturgia_keep" name="{=!}Sturgian hall banner" mesh="banner_sturgia_keep" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_banner_empire_keep" name="{=!}Imperial hall banner" mesh="banner_empire_keep" value="1" weight="2.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_banner_empire_village" name="{=!}Plain imperial banner" mesh="banner_empire_village" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_banner_aserai_keep" name="{=!}Aserai hall banner" mesh="banner_aserai_keep" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_banner_aserai_village" name="{=!}Plain Aserai banner" mesh="banner_aserai_village" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_banner_battania_village" name="{=!}Plain Battanian banner" mesh="banner_battania_village" value="1" weight="2.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_banner_battania_keep" name="{=!}Battanian hall banner" mesh="banner_battania_keep" value="1" weight="3.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_banner_vlandia_village" name="{=!}Plain Vlandian banner" mesh="banner_vlandia_village" value="1" weight="2.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_banner_vlandia_keep" name="{=!}Vlandian hall banner" mesh="banner_vlandia_keep" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_swallowtail_banner" name="{=!}Swallowtail flag" mesh="banner_test" value="1" weight="1.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_gonfalon_banner" name="{=!}Gonfalon banner" mesh="map_banner" value="1" weight="0.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_flag_stand_big" name="{=!}Large swallowtail banner" mesh="flag_stand_blue" prefab="flag_stand_big" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_flag_b" name="{=!}Red and green eagle banner" mesh="flag_b" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_flagpole_b_ground" name="{=!}Eagle banner on pole" mesh="flagpole_b" prefab="flagpole_b_ground" value="1" weight="1.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_Dragon_banner" name="{=!}Black dragon banner" mesh="dragon_banner_body" prefab="Dragon_banner" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lionhead" name="{=!}Stone lion head" mesh="lionhead" value="1" weight="2.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_keep_d_interior_wall_art_a1" name="{=!}Imperial wall painting, narrow, seal" mesh="empire_keep_d_interior_wall_art_a1" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_keep_d_interior_wall_art_a3" name="{=!}Imperial wall painting, narrow, cross" mesh="empire_keep_d_interior_wall_art_a3" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_keep_d_interior_wall_art_b1" name="{=!}Imperial wall painting, narrow, warrior" mesh="empire_keep_d_interior_wall_art_b1" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_keep_d_interior_wall_art_b2" name="{=!}Imperial wall painting, narrow, dancer" mesh="empire_keep_d_interior_wall_art_b2" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_keep_d_interior_wall_art_c1" name="{=!}Imperial wall painting, narrow, statue" mesh="empire_keep_d_interior_wall_art_c1" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_keep_d_interior_wall_art_c2" name="{=!}Imperial wall painting, narrow, small statue" mesh="empire_keep_d_interior_wall_art_c2" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_keep_d_interior_wall_art_d1" name="{=!}Imperial wall painting, wide, seal" mesh="empire_keep_d_interior_wall_art_d1" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_keep_d_interior_wall_art_d3" name="{=!}Imperial wall painting, wide, cross" mesh="empire_keep_d_interior_wall_art_d3" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_keep_d_interior_wall_art_e1" name="{=!}Imperial wall painting, wide, statue" mesh="empire_keep_d_interior_wall_art_e1" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_skull_ram" name="{=!}Ram skull trophy" mesh="bd_skull_ram" value="1" weight="1.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_skull_antilope_b" name="{=!}Antelope skull trophy, curled horns" mesh="bd_skull_antilope_b" value="1" weight="1.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_skull_antilope_a" name="{=!}Antelope skull trophy, long horns" mesh="bd_skull_antilope_a" value="1" weight="1.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_target_board" name="{=!}Archery target on stand" mesh="bd_target_board" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_decoration_weapons_o" name="{=!}Studded shield with ivory sabres" mesh="sword_arabian_c" prefab="bd_wall_decoration_weapons_o" value="1" weight="1.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_decoration_weapons_n" name="{=!}Black shield with knight swords" mesh="viking_sword_h" prefab="bd_wall_decoration_weapons_n" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_decoration_weapons_m" name="{=!}Long shield with knight swords" mesh="vlandia_twohanded_sword_b" prefab="bd_wall_decoration_weapons_m" value="1" weight="2.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_decoration_weapons_l" name="{=!}Shield with crossed axes" mesh="axe_g" prefab="bd_wall_decoration_weapons_l" value="1" weight="2.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_decoration_weapons_k" name="{=!}Shield with curved sabres" mesh="sword_arabian_d" prefab="bd_wall_decoration_weapons_k" value="1" weight="1.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_decoration_weapons_j" name="{=!}Shield with crossed lances" mesh="pillum_roman_b" prefab="bd_wall_decoration_weapons_j" value="1" weight="2.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_decoration_weapons_h" name="{=!}Broken shield with lances" mesh="pillum_roman_b" prefab="bd_wall_decoration_weapons_h" value="1" weight="2.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_decoration_weapons_g" name="{=!}Studded shield with sabres" mesh="sword_arabian_e" prefab="bd_wall_decoration_weapons_g" value="1" weight="1.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_decoration_weapons_f" name="{=!}Shield with crossed sabres" mesh="sword_arabian_e" prefab="bd_wall_decoration_weapons_f" value="1" weight="2.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_decoration_weapons_e" name="{=!}Shield with crossed sabres, large" mesh="sword_arabian_a" prefab="bd_wall_decoration_weapons_e" value="1" weight="1.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_decoration_weapons_d" name="{=!}Shield with crossed spears, round" mesh="aserai_shields_d" prefab="bd_wall_decoration_weapons_d" value="1" weight="2.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_decoration_weapons_c" name="{=!}Shield with crossed swords, long" mesh="vlandia_twohanded_sword_b" prefab="bd_wall_decoration_weapons_c" value="1" weight="2.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_decoration_weapons_b" name="{=!}Broken shield with spears" mesh="pillum_roman_b" prefab="bd_wall_decoration_weapons_b" value="1" weight="2.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_weapon_heap_axe_a" name="{=!}Pile of axes" mesh="weapon_heap_axe_a" value="1" weight="0.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_weapon_heap_arrow_a" name="{=!}Pile of arrows" mesh="weapon_heap_arrow_a" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_weapon_heap_sword_a" name="{=!}Pile of swords" mesh="weapon_heap_sword_a" value="1" weight="0.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_weapon_heap_bow_a" name="{=!}Pile of bows" mesh="weapon_heap_bow_a" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_weapon_heap_crossbow_a" name="{=!}Pile of crossbows" mesh="weapon_heap_crossbow_a" value="1" weight="1.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_horn_pile_a" name="{=!}Large pile of antlers" mesh="bd_sturgia_horn_pile_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_horn_pile_b" name="{=!}Pile of antlers" mesh="bd_sturgia_horn_pile_b" value="1" weight="2.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_horn_pile_c" name="{=!}Small pile of antlers" mesh="bd_sturgia_horn_pile_c" value="1" weight="1.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_wall_decoration_horn_c" name="{=!}Deer antler trophy, wide" mesh="bd_sturgia_wall_decoration_horn_c" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_wall_decoration_horn_b" name="{=!}Moose antler trophy" mesh="bd_sturgia_wall_decoration_horn_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_wall_decoration_horn_a" name="{=!}Deer antler trophy" mesh="bd_sturgia_wall_decoration_horn_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_goat_horn" name="{=!}Goat horn" mesh="bd_sturgia_goat_horn" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_decoration_weapons_a" name="{=!}Shield with crossed swords, black" mesh="sturgia_shield_a" prefab="bd_wall_decoration_weapons_a" value="1" weight="1.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_boar_head" name="{=!}Boar head" mesh="boar_head" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_desert_cow_skull" name="{=!}Cow skull" mesh="desert_cow_skull" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_target_board_2" name="{=!}Worn archery target on stand" mesh="bd_target_board" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_target_board_colored" name="{=!}Coloured archery target" mesh="target_board_colored" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_screen_a" name="{=!}Imperial wooden screen" mesh="empire_screen_a" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_statue_horse" name="{=!}Bronze horse statue" mesh="empire_statue_horse" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_statue_chariot" name="{=!}Bronze chariot statue" mesh="empire_statue_chariot" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_statue_bust_a" name="{=!}Marble bust on column" mesh="empire_statue_bust_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_statue_bust_place_a" name="{=!}Brick wall niche" mesh="empire_statue_bust_place_a" value="1" weight="12" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_statue_bust_place_b" name="{=!}Deep brick wall niche" mesh="empire_statue_bust_place_b" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_statue_plinth_a" name="{=!}Brick statue base" mesh="empire_statue_plinth_a" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_statue_plinth_b" name="{=!}Stone statue base" mesh="empire_statue_plinth_b" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_statue_plinth_c" name="{=!}Narrow statue base" mesh="empire_statue_plinth_c" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_statue_plinth_d" name="{=!}Tall statue base" mesh="empire_statue_plinth_d" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_statue_plinth_e" name="{=!}Wide statue base" mesh="empire_statue_plinth_e" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_aserai_screen_b" name="{=!}Aserai screen, brown" mesh="bd_aserai_screen_b" value="1" weight="2.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_aserai_screen_a" name="{=!}Aserai screen, red" mesh="bd_aserai_screen_a" value="1" weight="2.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_battania_statue_a" name="{=!}Carved spirit stone" mesh="bd_battania_statue_a" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_battania_statue_b" name="{=!}Smooth spirit stone" mesh="bd_battania_statue_b" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_statue" name="{=!}Bronze warrior statue" mesh="bd_sturgia_statue" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_battania_statue_male_small" name="{=!}Small Battanian stone man" mesh="bd_battania_statue_male_small" value="1" weight="2.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_battania_statue_female_small" name="{=!}Small Battanian stone woman" mesh="bd_battania_statue_female_small" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_battania_statue_female_medium" name="{=!}Battanian stone woman" mesh="bd_battania_statue_female_medium" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_battania_statue_male_medium" name="{=!}Battanian stone man" mesh="bd_battania_statue_male_medium" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_battania_statue_female_tall" name="{=!}Tall Battanian stone woman" mesh="bd_battania_statue_female_tall" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_battania_statue_boudica" name="{=!}Battanian stone queen" mesh="bd_battania_statue_boudica" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_statue_bust_a_mini_a" name="{=!}Small marble bust" mesh="empire_statue_bust_a_mini_a" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_statue_bust_a_mini_b" name="{=!}Small bronze bust" mesh="empire_statue_bust_a_mini_b" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_aserai_courtyard_flowerpot_a" name="{=!}Aserai stone planter" mesh="aserai_courtyard_flowerpot_a" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_a" name="{=!}Glazed bowl, deep green" mesh="empire_lord_pot_a" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_brass" name="{=!}Copper vase" mesh="empire_lord_pot_brass" value="1" weight="1.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_p" name="{=!}Tall glazed vase, green stripes" mesh="empire_lord_pot_p" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_b" name="{=!}Glazed bowl, green leaves" mesh="empire_lord_pot_b" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_c" name="{=!}Glazed bowl, light green rim" mesh="empire_lord_pot_c" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_d" name="{=!}Flat glazed bowl, green leaves" mesh="empire_lord_pot_d" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_e" name="{=!}Glazed pot, blue" mesh="empire_lord_pot_e" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_f" name="{=!}Glazed pot, cream" mesh="empire_lord_pot_f" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_g" name="{=!}Glazed pot, blue stripes" mesh="empire_lord_pot_g" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_h" name="{=!}Glazed bowl, green and cream" mesh="empire_lord_pot_h" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_i" name="{=!}Glazed pot, green" mesh="empire_lord_pot_i" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_j" name="{=!}Glazed bowl, blue and cream" mesh="empire_lord_pot_j" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_k" name="{=!}Glazed bowl, blue" mesh="empire_lord_pot_k" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_l" name="{=!}Glazed bowl, cream" mesh="empire_lord_pot_l" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_m" name="{=!}Glazed bowl, blue rim" mesh="empire_lord_pot_m" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_n" name="{=!}Glazed bowl, light cream" mesh="empire_lord_pot_n" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_lord_pot_o" name="{=!}Glazed bowl, yellow and green" mesh="empire_lord_pot_o" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_garden_flowerpot_a" name="{=!}Fluted stone planter" mesh="empire_garden_flowerpot_a" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_garden_flowerpot_b" name="{=!}Stone planter with ivy" mesh="empire_garden_flowerpot_b" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_garden_flowerpot_c" name="{=!}Twisted stone planter" mesh="empire_garden_flowerpot_c" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_garden_flowerpot_d" name="{=!}Climbing plant on trellis" mesh="empire_garden_flowerpot_d" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_street_pottery_03_b" name="{=!}Tall amphora on stand" mesh="empire_pot_holder_02" prefab="empire_street_pottery_03_b" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_street_pottery_05_b" name="{=!}Ribbed amphora on stand" mesh="empire_pot_holder_01" prefab="empire_street_pottery_05_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pot_a" name="{=!}Tall clay jar" mesh="pot_a" value="1" weight="2.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pot_b" name="{=!}Round clay jar" mesh="pot_b" value="1" weight="2.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_battania_pot_on_trunk_b" name="{=!}Wash bowl on a tree trunk" mesh="bd_battania_pot_on_trunk_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_aserai_vaze_a" name="{=!}Aserai gourd vase, red" mesh="bd_aserai_vaze_a" value="1" weight="1.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_aserai_vaze_b" name="{=!}Aserai gourd vase" mesh="bd_aserai_vaze_b" value="1" weight="1.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_aserai_vaze_d" name="{=!}Aserai bottle vase" mesh="bd_aserai_vaze_d" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_aserai_pot_cupper_a" name="{=!}Aserai copper pot" mesh="bd_aserai_pot_cupper_a" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_aserai_pot_cupper_b" name="{=!}Aserai copper pot on stand" mesh="bd_aserai_pot_cupper_b" value="1" weight="1.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_incense_g" name="{=!}Hanging copper censer" mesh="bd_incense_g" value="1" weight="1.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_incense_f" name="{=!}Hanging censer with handles" mesh="bd_incense_f" value="1" weight="2.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_incense_e" name="{=!}Hanging copper censer, round" mesh="bd_incense_e" value="1" weight="1.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_battania_pot_on_trunk_a" name="{=!}Low wash bowl on a tree trunk" mesh="bd_battania_pot_on_trunk_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_battania_pot" name="{=!}Pewter wash bowl" mesh="bd_battania_pot" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_street_pottery_01" name="{=!}Wide amphora" mesh="empire_street_pottery_01" value="1" weight="1.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_street_pottery_02" name="{=!}Amphora" mesh="empire_street_pottery_02" value="1" weight="2.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_street_pottery_03" name="{=!}Tall amphora" mesh="empire_street_pottery_03" value="1" weight="1.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_street_pottery_04" name="{=!}Wide ribbed amphora" mesh="empire_street_pottery_04" value="1" weight="1.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_street_pottery_05" name="{=!}Ribbed amphora" mesh="empire_street_pottery_05" value="1" weight="2.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_street_pottery_06" name="{=!}Tall ribbed amphora" mesh="empire_street_pottery_06" value="1" weight="1.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_street_pottery_07" name="{=!}Tall clay vase" mesh="empire_street_pottery_07" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_street_pottery_08" name="{=!}Ribbed clay vase" mesh="empire_street_pottery_08" value="1" weight="1.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_street_pottery_09" name="{=!}Large clay vase" mesh="empire_street_pottery_09" value="1" weight="1.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_street_pottery_10" name="{=!}Round clay vase" mesh="empire_street_pottery_10" value="1" weight="1.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_street_pottery_11" name="{=!}Large ribbed clay vase" mesh="empire_street_pottery_11" value="1" weight="1.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_empire_street_pottery_12" name="{=!}Tall ribbed clay vase" mesh="empire_street_pottery_12" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_flask_sturgia_a" name="{=!}Hanging leather flasks" mesh="bd_flask_sturgia_a" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_flask_sturgia_b" name="{=!}Leather flask" mesh="bd_flask_sturgia_b" value="1" weight="1.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_flask_sturgia_c" name="{=!}Leather flask with rope" mesh="bd_flask_sturgia_c" value="1" weight="0.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_urn_a" name="{=!}Large covered jar" mesh="bd_urn_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_urn_b" name="{=!}Covered jar" mesh="bd_urn_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_pot_a" name="{=!}Silver Sturgian pot" mesh="bd_sturgia_pot_a" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_pot_b" name="{=!}Silver Sturgian pot, gold bands" mesh="bd_sturgia_pot_b" value="1" weight="0.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_a" name="{=!}Ceramic jar, grey" mesh="pottery_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_a2" name="{=!}Ceramic jar, clay" mesh="pottery_a2" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_a3" name="{=!}Ceramic jar, pink" mesh="pottery_a3" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_a4" name="{=!}Ceramic jar, orange" mesh="pottery_a4" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_a5" name="{=!}Ceramic jar, brown" mesh="pottery_a5" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_a6" name="{=!}Ceramic jar, spotted" mesh="pottery_a6" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_a7" name="{=!}Ceramic jar, black" mesh="pottery_a7" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_b" name="{=!}Slim ceramic jar, grey" mesh="pottery_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_b2" name="{=!}Slim ceramic jar, pink" mesh="pottery_b2" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_b3" name="{=!}Slim ceramic jar, orange" mesh="pottery_b3" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_b4" name="{=!}Slim ceramic jar, brown" mesh="pottery_b4" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_b5" name="{=!}Slim ceramic jar, spotted" mesh="pottery_b5" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_c" name="{=!}Wide ceramic jar, grey" mesh="pottery_c" value="1" weight="2.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_c2" name="{=!}Wide ceramic jar, clay" mesh="pottery_c2" value="1" weight="2.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_c3" name="{=!}Wide ceramic jar, pink" mesh="pottery_c3" value="1" weight="2.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_c4" name="{=!}Wide ceramic jar, orange" mesh="pottery_c4" value="1" weight="2.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_c5" name="{=!}Wide ceramic jar, brown" mesh="pottery_c5" value="1" weight="2.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_c6" name="{=!}Wide ceramic jar, spotted" mesh="pottery_c6" value="1" weight="2.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_c7" name="{=!}Wide ceramic jar, black" mesh="pottery_c7" value="1" weight="2.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_d" name="{=!}Ceramic tableware, clay" mesh="pottery_d" value="1" weight="2.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_d2" name="{=!}Ceramic tableware, white" mesh="pottery_d2" value="1" weight="2.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_d3" name="{=!}Ceramic tableware, pink" mesh="pottery_d3" value="1" weight="2.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_d4" name="{=!}Ceramic tableware, light" mesh="pottery_d4" value="1" weight="2.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_d5" name="{=!}Ceramic tableware, black" mesh="pottery_d5" value="1" weight="2.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_e" name="{=!}Flat ceramic vase, white" mesh="pottery_e" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_e2" name="{=!}Flat ceramic vase, light" mesh="pottery_e2" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_f" name="{=!}Round ceramic vase, white" mesh="pottery_f" value="1" weight="3.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_f2" name="{=!}Round ceramic vase, light" mesh="pottery_f2" value="1" weight="3.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_f3" name="{=!}Round ceramic vase, brown" mesh="pottery_f3" value="1" weight="3.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_f4" name="{=!}Round ceramic vase, black" mesh="pottery_f4" value="1" weight="3.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_g" name="{=!}Ceramic vase with neck, clay" mesh="pottery_g" value="1" weight="1.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_g2" name="{=!}Ceramic vase with neck, white" mesh="pottery_g2" value="1" weight="1.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_h" name="{=!}Narrow ceramic vase, orange" mesh="pottery_h" value="1" weight="2.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_pottery_h2" name="{=!}Narrow ceramic vase, light" mesh="pottery_h2" value="1" weight="2.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_incense_khuzait_lord_a" name="{=!}Khuzait incense holder" mesh="bd_incense_khuzait_lord_a" value="1" weight="0.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_urn_bronze" name="{=!}Bronze urn" mesh="urn_bronze" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_vase" name="{=!}Dark engraved vase" mesh="vase" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_merchandise_pottery" name="{=!}Clay jugs and bowl" mesh="merchandise_pottery" value="1" weight="1.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantpottery_c" name="{=!}Pile of pottery" mesh="shop_prop_merchantpottery_c" value="1" weight="14" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantpottery_b" name="{=!}Pile of bricks" mesh="shop_prop_merchantpottery_b" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_market_potteryPile2" name="{=!}Table with pottery" mesh="bd_table_d" prefab="market_potteryPile2" value="1" weight="13" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_market_potteryPile3" name="{=!}Long table with pottery" mesh="bd_table_d" prefab="market_potteryPile3" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_market_potteryPile4" name="{=!}Small table with pottery" mesh="kitchen_mug_a" prefab="market_potteryPile4" value="1" weight="13" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantpottery_d" name="{=!}Wall shelf with jugs" mesh="shop_prop_merchantpottery_d" value="1" weight="2.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantpottery_e" name="{=!}Hanging jug" mesh="shop_prop_merchantpottery_e" value="1" weight="0.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantpottery_f" name="{=!}Rack with potter's tools" mesh="shop_prop_merchantpottery_f" value="1" weight="0.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_flora_plant_a" name="{=!}Green grass plant" mesh="flora_plant_a" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_flora_plant_d" name="{=!}Lavender plant" mesh="flora_plant_d" value="1" weight="2.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_flora_plant_e" name="{=!}Reed plant" mesh="flora_plant_e" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_flora_plant_f" name="{=!}Tall grass plant" mesh="flora_plant_f" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_flora_plant_g" name="{=!}Leafy bush" mesh="flora_plant_g" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_flora_plant_h" name="{=!}Thistle plant" mesh="flora_plant_h" value="1" weight="1.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_flora_plant_k" name="{=!}White flower" mesh="flora_plant_k" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_flora_plant_l" name="{=!}Violet flowers" mesh="flora_plant_l" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_ivy_european_01" name="{=!}Ivy arch" mesh="ivy_european_01" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_ivy_european_02" name="{=!}Hanging ivy" mesh="ivy_european_02" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_ivy_european_03" name="{=!}Ivy wall" mesh="ivy_european_03" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_ivy_european_04" name="{=!}Ivy vine" mesh="ivy_european_04" value="1" weight="14" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_ivy_european_05" name="{=!}Ivy garland" mesh="ivy_european_05" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_ivy_european_06" name="{=!}Curved ivy garland" mesh="ivy_european_06" value="1" weight="13" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_ivy_02" name="{=!}Climbing ivy, wide" mesh="ivy_european_03" prefab="ivy_02" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_ivy_03" name="{=!}Climbing ivy" mesh="ivy_european_06" prefab="ivy_03" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lib_book_closed_a" name="{=!}Brown book" mesh="lib_book_closed_a" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lib_book_open_a" name="{=!}Open book with writing" mesh="lib_book_open_a" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lib_book_closed_b" name="{=!}Green book" mesh="lib_book_closed_b" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lib_book_closed_c" name="{=!}Thin green book" mesh="lib_book_closed_c" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lib_book_open_b" name="{=!}Open empty book" mesh="lib_book_open_b" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lib_scroll_a" name="{=!}Thick scroll" mesh="lib_scroll_a" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lib_book_open_c" name="{=!}Open book with fencing pictures" mesh="lib_book_open_c" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lib_scroll_b" name="{=!}Thin scroll" mesh="lib_scroll_b" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lib_scroll_c" name="{=!}Tied scroll" mesh="lib_scroll_c" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lib_scroll_d" name="{=!}Bundle of scrolls" mesh="lib_scroll_d" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lib_inkwell" name="{=!}Inkwell" mesh="lib_inkwell" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lib_book_open_d" name="{=!}Open book of herbs" mesh="lib_book_open_d" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lib_quill_pen" name="{=!}Quill pen" mesh="lib_quill_pen" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_lib_scroll_e" name="{=!}Tied thin scroll" mesh="lib_scroll_e" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_khuzait_scroll" name="{=!}Khuzait scroll" mesh="khuzait_scroll" value="1" weight="0.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_khuzait_drums_b" name="{=!}Khuzait drum on pole" mesh="bd_khuzait_drums_b" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_khuzait_drums_a" name="{=!}Khuzait wall drums" mesh="bd_khuzait_drums_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_Boardgame_Aserai" name="{=!}Aserai game board" mesh="boardgame_aserai" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_Boardgame_Tablut" name="{=!}Tablut game board" mesh="boardgame_tablut" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_Boardgame_Tablut_White" name="{=!}White game piece" mesh="boardpiece_tablut_white" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_Boardgame_Tablut_Black" name="{=!}Black game piece" mesh="boardpiece_tablut_black" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_Boardgame_Vlandia" name="{=!}Vlandian game board" mesh="boardgame_vlandia" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_Boardgame_Sturgia" name="{=!}Chequered game board" mesh="boardgame_sturgia" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_Boardgame_Khuzait" name="{=!}Khuzait game board" mesh="boardgame_khuzait" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_Boardgame_Baghchai" name="{=!}Bagh chal game board" mesh="boardgame_baghchai" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_tavern_guitar" name="{=!}Tavern lute" mesh="guitar" value="1" weight="1.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_musical_instrument_harp" name="{=!}Harp" mesh="musical_instrument_harp" value="1" weight="0.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_musical_instrument_hurdygurdy" name="{=!}Hurdy-gurdy" mesh="musical_instrument_hurdygurdy" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_musical_instrument_bodhran" name="{=!}Frame drum" mesh="musical_instrument_bodhran" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_musical_instrument_vielle" name="{=!}Fiddle" mesh="musical_instrument_vielle" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_musical_instrument_kemane" name="{=!}Spike fiddle" mesh="musical_instrument_kemane" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_musical_instrument_bow" name="{=!}Fiddle bow" mesh="musical_instrument_bow" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_musical_instrument_flute" name="{=!}Flute" mesh="musical_instrument_flute" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_musical_instrument_khomus" name="{=!}Jaw harp" mesh="musical_instrument_khomus" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_musical_instrument_dombra" name="{=!}Long-necked lute" mesh="musical_instrument_dombra" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_musical_instrument_oud" name="{=!}Oud" mesh="musical_instrument_oud" value="1" weight="0.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_musical_instrument_cornu" name="{=!}Bronze war horn" mesh="musical_instrument_cornu" value="1" weight="1.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sack_heap_c" name="{=!}Group of tied sacks" mesh="bd_sack_c" prefab="bd_sack_heap_c" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_barrel_heap_a" name="{=!}Stack of barrels" mesh="bd_barrel_a" prefab="bd_barrel_heap_a" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_barrel_heap_b" name="{=!}Pile of lying barrels" mesh="rock_001" prefab="bd_barrel_heap_b" value="1" weight="10" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_basket_heap_a" name="{=!}Group of baskets" mesh="foods_basket_a" prefab="bd_basket_heap_a" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_basket_heap_aserai_a" name="{=!}Group of Aserai baskets" mesh="bd_basket_aserai_a" prefab="bd_basket_heap_aserai_a" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_basket_heap_aserai_b" name="{=!}Pile of Aserai baskets" mesh="bd_basket_aserai_a" prefab="bd_basket_heap_aserai_b" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_basket_heap_a2" name="{=!}Pile of baskets" mesh="foods_basket_a" prefab="bd_basket_heap_a2" value="1" weight="13" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sack_heap_a" name="{=!}Pile of sacks" mesh="bd_sack_c" prefab="bd_sack_heap_a" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sack_heap_b" name="{=!}Large pile of sacks" mesh="bd_sack_c" prefab="bd_sack_heap_b" value="1" weight="15" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_mill_flour_sack" name="{=!}White flour sack" mesh="mill_flour_sack" value="1" weight="1.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sack_a" name="{=!}Large sack" mesh="bd_sack_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sack_b" name="{=!}Tied sack" mesh="bd_sack_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sack_c" name="{=!}Lying sack" mesh="bd_sack_c" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_barrel_a" name="{=!}Barrel" mesh="bd_barrel_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_barrel_b" name="{=!}Open barrel" mesh="bd_barrel_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_bucket_a" name="{=!}Bucket" mesh="bd_bucket_a" value="1" weight="1.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_basket_a" name="{=!}Tall wicker basket" mesh="bd_basket_a" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_barrel_c" name="{=!}Two barrels on a rack" mesh="bd_barrel_c" value="1" weight="9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_washtub_a" name="{=!}Washtub" mesh="bd_washtub_a" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_washtub_b" name="{=!}Tall washtub" mesh="bd_washtub_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_baskets_a" name="{=!}Hanging baskets, four" mesh="bd_wall_baskets_a" value="1" weight="11" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_baskets_b" name="{=!}Hanging baskets, three" mesh="bd_wall_baskets_b" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_basket_aserai_a" name="{=!}Aserai basket with lid" mesh="bd_basket_aserai_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_basket_aserai_b" name="{=!}Aserai basket with lid, dark" mesh="bd_basket_aserai_b" value="1" weight="2.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_basket_aserai_c" name="{=!}Aserai basket with lid, striped" mesh="bd_basket_aserai_c" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_basket_aserai_e" name="{=!}Open Aserai basket" mesh="bd_basket_aserai_e" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_bucket" name="{=!}Hanging bucket" mesh="bd_wall_bucket" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_barrel_e" name="{=!}Broken barrel" mesh="bd_barrel_e" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_barrel_d" name="{=!}Broken barrel, lying" mesh="bd_barrel_d" value="1" weight="6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_barrel_f" name="{=!}Barrel wreck" mesh="bd_barrel_f" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgian_buttertub_a" name="{=!}Sturgian butter churn" mesh="bd_sturgian_buttertub_a" value="1" weight="1.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgian_buttertub_b" name="{=!}Sturgian butter churn, old" mesh="bd_sturgian_buttertub_b" value="1" weight="1.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgian_buttertub_c" name="{=!}Tall Sturgian butter churn" mesh="bd_sturgian_buttertub_c" value="1" weight="1.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_empty_sack" name="{=!}Empty sack" mesh="bd_empty_sack" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bucket_filled" name="{=!}Bucket of water" mesh="bd_bucket_d" value="1" weight="1.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bucket_empty" name="{=!}Empty bucket" mesh="bd_bucket_c" value="1" weight="1.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_fish_basket" name="{=!}Basket of fish" mesh="merchandise_fish_c" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_flour_sack" name="{=!}Open flour sack" mesh="flour_sack" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_basket_a" name="{=!}Dark wicker basket" mesh="foods_basket_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_basket_b" name="{=!}Basket of watermelons" mesh="foods_basket_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_basket_c" name="{=!}Wicker basket" mesh="foods_basket_c" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_basket_d" name="{=!}Basket of melons" mesh="foods_basket_d" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_basket_e" name="{=!}Basket of apricots" mesh="foods_basket_e" value="1" weight="1.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_basket_a" name="{=!}Flat wicker basket" mesh="kitchen_basket_a" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_basket_grape" name="{=!}Basket of blue grapes" mesh="kitchen_basket_grape" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_basket_grape_b" name="{=!}Basket of red grapes" mesh="kitchen_basket_grape_b" value="1" weight="2.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_basket_b" name="{=!}Basket of eggs" mesh="kitchen_basket_b" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_basket_apple" name="{=!}Basket of apples" mesh="foods_basket_apple" value="1" weight="1.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_basket_olive_a" name="{=!}Basket of olives" mesh="foods_basket_olive_a" value="1" weight="2.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_basket_cabbage" name="{=!}Basket of cabbages" mesh="foods_basket_cabbage" value="1" weight="2.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_market_cabbage_crate" name="{=!}Crate of cabbages" mesh="foods_cabbage_a" prefab="market_cabbage_crate" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_market_cabbage_basket" name="{=!}Large basket of cabbages" mesh="foods_cabbage_a" prefab="market_cabbage_basket" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_market_apple_crate" name="{=!}Crate of apples" mesh="market_apple_crate" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_carrots_basket" name="{=!}Basket of carrots" mesh="foods_carrots_basket" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_market_leek_crate" name="{=!}Crate of leeks" mesh="foods_leek_crate" value="1" weight="1.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_market_leek_basket" name="{=!}Basket of leeks" mesh="foods_leek_basket" value="1" weight="5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_orange_basket" name="{=!}Basket of oranges" mesh="foods_orange_basket" value="1" weight="1.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_merchandise_fish_barrel_a" name="{=!}Barrel of fish" mesh="bd_barrel_b" prefab="merchandise_fish_barrel_a" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_crate_a" name="{=!}Crate" mesh="crate_a" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_crate_b" name="{=!}Dark crate" mesh="crate_b" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_crate_b_empty" name="{=!}Open dark crate" mesh="crate_b_empty" value="1" weight="2.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_crate_a_empty" name="{=!}Open crate" mesh="crate_a_empty" value="1" weight="2.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_crate_c" name="{=!}Old crate" mesh="crate_c" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantwinery_c" name="{=!}Group of barrels" mesh="shop_prop_merchantwinery_c" value="1" weight="14" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_ladder_a" name="{=!}Narrow ladder" mesh="bd_ladder_a" value="1" weight="7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_ladder_b" name="{=!}Ladder" mesh="bd_ladder_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_broom_a" name="{=!}Broom" mesh="bd_broom_a" value="1" weight="0.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_pouches_b" name="{=!}Hanging pouches" mesh="bd_wall_pouches_b" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_pouches" name="{=!}Hanging pouches, uneven" mesh="bd_wall_pouches" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_wall_scales" name="{=!}Wall scales" mesh="bd_wall_scales" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_smithy_anvil" name="{=!}Anvil on barrel" mesh="smithy_anvil" value="1" weight="2.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_weavery_loom_a" name="{=!}Weaving loom" mesh="weavery_loom_a" value="1" weight="14" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_weavery_spinning_wheel" name="{=!}Spinning wheel" mesh="weavery_spinning_wheel" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_anvil" name="{=!}Anvil with hammer" mesh="bd_anvil" value="1" weight="4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_yarn_a" name="{=!}Yarn" mesh="bd_yarn_a" value="1" weight="0.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_yarn_c" name="{=!}Yarn, narrow" mesh="bd_yarn_c" value="1" weight="1.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_yarn_d" name="{=!}Yarn, thick" mesh="bd_yarn_d" value="1" weight="1.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_yarn_g" name="{=!}Yarn, bundle" mesh="bd_yarn_g" value="1" weight="1.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_yarn_h" name="{=!}Yarn, large bundle" mesh="bd_yarn_h" value="1" weight="1.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_yarn_i" name="{=!}Yarn on a branch" mesh="bd_yarn_i" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_market_brooms" name="{=!}Barrel with brooms" mesh="bd_broom_a" prefab="market_brooms" value="1" weight="8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_hawk_stand_b" name="{=!}Hawk perch" mesh="hawk_stand_b" value="1" weight="1.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_hawk_cage_a" name="{=!}Bird cage" mesh="hawk_cage_a" value="1" weight="2.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_hawk_stand_a" name="{=!}Iron hawk perch" mesh="hawk_stand_a" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_hawk_stand_c" name="{=!}Tree trunk hawk perch" mesh="hawk_stand_c" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_aserai_plate_cupper" name="{=!}Aserai copper plate" mesh="bd_aserai_plate_cupper" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_bowl_b_two" name="{=!}Two stacked wooden bowls" mesh="kitchen_bowl_b" prefab="kitchen_bowl_b_two" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_bowl_b_four" name="{=!}Four stacked wooden bowls" mesh="kitchen_bowl_b" prefab="kitchen_bowl_b_four" value="1" weight="0.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_goblet_sturgia_a" name="{=!}Engraved goblet" mesh="bd_goblet_sturgia_a" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_chicken_roast" name="{=!}Roast chicken, decoration" mesh="chicken_roast" value="1" weight="0.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_spoon" name="{=!}Metal spoon" mesh="kitchen_spoon" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_orange" name="{=!}Orange, decoration" mesh="foods_orange_a" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_orange_slice" name="{=!}Half orange, decoration" mesh="foods_orange_slice_a" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_crab_green" name="{=!}Crab, decoration" mesh="crab_green" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_cured_ham_leg" name="{=!}Cured ham, decoration" mesh="cured_ham_leg" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_bread" name="{=!}Bread, decoration" mesh="bread" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_bread_piece" name="{=!}Piece of bread, decoration" mesh="bread_piece" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_clay_pot_stew" name="{=!}Clay pot with stew" mesh="clay_pot_stew" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_Cooked_mutton" name="{=!}Roast mutton, decoration" mesh="cooked_mutton" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_Cooked_ribs" name="{=!}Roast ribs, decoration" mesh="cooked_ribs" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_Cooked_sheep_head" name="{=!}Roast sheep head, decoration" mesh="cooked_sheep_head" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_Cooked_pig_head" name="{=!}Roast pig head, decoration" mesh="cooked_pig_head" value="1" weight="0.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_Cooked_lobster" name="{=!}Cooked lobster, decoration" mesh="cooked_lobster" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mead_tub" name="{=!}Mead tub" mesh="mead_tub_a" prefab="mead_tub" value="1" weight="13" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mead_cup_wooden_a" name="{=!}Wooden tankard" mesh="mead_cup_wooden_a" prefab="mead_cup_wooden_a" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mead_cup_wooden_b" name="{=!}Wooden tankard with lid" mesh="mead_cup_wooden_b" prefab="mead_cup_wooden_b" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mead_cup_wooden_c" name="{=!}Turned wooden goblet" mesh="mead_cup_wooden_c" prefab="mead_cup_wooden_c" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mead_cup_metal_a" name="{=!}Pewter tankard" mesh="mead_cup_metal_a" prefab="mead_cup_metal_a" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mead_cup_metal_b" name="{=!}Pewter tankard with lid" mesh="mead_cup_metal_b" prefab="mead_cup_metal_b" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_mead_cup_metal_c" name="{=!}Wide pewter tankard" mesh="mead_cup_metal_c" prefab="mead_cup_metal_c" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_watermelon_a" name="{=!}Watermelon, decoration" mesh="foods_watermelon_a" value="1" weight="0.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_watermelon_b" name="{=!}Cut watermelon, decoration" mesh="foods_watermelon_b" value="1" weight="0.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_watermelon_b_piece" name="{=!}Slice of watermelon, decoration" mesh="foods_watermelon_b_piece" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_melon_a" name="{=!}Melon, decoration" mesh="foods_melon_a" value="1" weight="0.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_melon_b" name="{=!}Half melon, decoration" mesh="foods_melon_b" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_melon_b_piece" name="{=!}Slice of melon, decoration" mesh="foods_melon_b_piece" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_pitcher_a" name="{=!}Round clay jug" mesh="kitchen_pitcher_a" value="1" weight="0.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_pitcher_b" name="{=!}Clay jug" mesh="kitchen_pitcher_b" value="1" weight="0.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_mug_a" name="{=!}Clay mug" mesh="kitchen_mug_a" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_mug_b" name="{=!}Clay cup" mesh="kitchen_mug_b" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_bottle_a" name="{=!}Green bottle" mesh="kitchen_bottle_a" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_bottle_b" name="{=!}Ribbed clay bottle" mesh="kitchen_bottle_b" value="1" weight="0.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_bottle_c" name="{=!}Wide green bottle" mesh="kitchen_bottle_c" value="1" weight="0.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_plate_a" name="{=!}Metal plate" mesh="kitchen_plate_a" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_plate_b" name="{=!}Metal tray" mesh="kitchen_plate_b" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_bowl_b" name="{=!}Wooden bowl" mesh="kitchen_bowl_b" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_bowl_a" name="{=!}Large wooden bowl" mesh="kitchen_bowl_a" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_bowl_c" name="{=!}Clay bowl" mesh="kitchen_bowl_c" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_bowl_d" name="{=!}Long clay bowl" mesh="kitchen_bowl_d" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_hanger_a" name="{=!}Kitchen rack with jug and garlic" mesh="kitchen_hanger_a" value="1" weight="1.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_pitcher_c" name="{=!}Copper pitcher" mesh="kitchen_pitcher_c" value="1" weight="0.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_pitcher_d" name="{=!}Tin pitcher" mesh="kitchen_pitcher_d" value="1" weight="0.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_pitcher_e" name="{=!}Dark engraved pitcher" mesh="kitchen_pitcher_e" value="1" weight="0.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_mug_c" name="{=!}Tin mug" mesh="kitchen_mug_c" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_garlic_bundle" name="{=!}Long garlic braid" mesh="kitchen_garlic_bundle" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_garlic_a" name="{=!}Hanging garlic" mesh="kitchen_garlic_a" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_garlic_b" name="{=!}Garlic braid" mesh="kitchen_garlic_b" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_garlic_c" name="{=!}Garlic, decoration" mesh="kitchen_garlic_c" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_pan_a" name="{=!}Iron ladle" mesh="kitchen_pan_a" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_trivet" name="{=!}Iron trivet" mesh="kitchen_trivet" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_sausage_a" name="{=!}Hanging sausage" mesh="kitchen_sausage_a" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_sausage_b" name="{=!}Hanging string of sausages" mesh="kitchen_sausage_b" value="1" weight="0.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_sausage_c" name="{=!}Sausage, decoration" mesh="kitchen_sausage_c" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_plate_sauce" name="{=!}Bowl of sauce with spoon" mesh="kitchen_plate_sauce" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_plate_grape" name="{=!}Plate of grapes" mesh="kitchen_plate_grape" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_hanger_b" name="{=!}Rail with ladles" mesh="kitchen_hanger_b" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_bowl_fish" name="{=!}Clay bowl with fish" mesh="kitchen_bowl_fish" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_pie" name="{=!}Pie, decoration" mesh="kitchen_pie" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_plate_c" name="{=!}Small metal plate" mesh="kitchen_plate_c" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_bowl_stew_a" name="{=!}Bowl of stew" mesh="kitchen_bowl_stew_a" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_bowl_stew_b" name="{=!}Half eaten bowl of stew" mesh="kitchen_bowl_stew_b" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_plate_steak" name="{=!}Plate with steak" mesh="kitchen_plate_steak" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_food_fish" name="{=!}Fish, decoration" mesh="kitchen_food_fish" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_food_leek" name="{=!}Leek, decoration" mesh="kitchen_food_leek" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_food_bread_a" name="{=!}Bread roll, decoration" mesh="kitchen_food_bread_a" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_food_egg" name="{=!}Egg, decoration" mesh="kitchen_food_egg" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_food_bread_b" name="{=!}Flat bread roll, decoration" mesh="kitchen_food_bread_b" value="1" weight="1.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_food_bread_c" name="{=!}Bitten bread roll, decoration" mesh="kitchen_food_bread_c" value="1" weight="1.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_food_bread_c_slice" name="{=!}Slice of bread, decoration" mesh="kitchen_food_bread_c_slice" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_knife" name="{=!}Kitchen knife, decoration" mesh="kitchen_knife" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_food_flora" name="{=!}Hanging herbs" mesh="kitchen_food_flora" value="1" weight="0.7" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_hook" name="{=!}Iron hook" mesh="kitchen_hook" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_pot_a" name="{=!}Tall iron pot" mesh="kitchen_pot_a" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_pot_b" name="{=!}Round iron pot with stew" mesh="kitchen_pot_b" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_pot_c" name="{=!}Iron pot with handle" mesh="kitchen_pot_c" value="1" weight="1.0" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_pot_d" name="{=!}Hanging iron pot with stew" mesh="kitchen_pot_d" value="1" weight="1.9" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_pot_e" name="{=!}Hanging iron pot" mesh="kitchen_pot_e" value="1" weight="1.6" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_pot_f" name="{=!}Large iron pot with stew" mesh="kitchen_pot_f" value="1" weight="1.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_potcover_a" name="{=!}Wooden pot lid" mesh="kitchen_cover_a" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_pumpkin_a" name="{=!}Pumpkin, decoration" mesh="foods_pumpkin_a" value="1" weight="0.8" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_pumpkin_b" name="{=!}Half pumpkin, decoration" mesh="foods_pumpkin_b" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_cabbage_a" name="{=!}Cabbage, decoration" mesh="foods_cabbage_a" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_apple_a" name="{=!}Apple, decoration" mesh="foods_apple_a" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_cutting_food_leek" name="{=!}Sliced leek, decoration" mesh="kitchen_cutting_food_leek" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_cutting_food_bread" name="{=!}Sliced bread, decoration" mesh="kitchen_cutting_food_bread" value="1" weight="0.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_merchandise_cheese_a" name="{=!}Cheese wheel, decoration" mesh="merchandise_cheese_a" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_merchandise_cheese_b" name="{=!}Cut cheese wheel, decoration" mesh="merchandise_cheese_b" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_merchandise_cheese_b_slice" name="{=!}Piece of cheese, decoration" mesh="merchandise_cheese_b_slice" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantwinery_b" name="{=!}Two baskets of grapes" mesh="shop_prop_merchantwinery_b" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_carrots_a" name="{=!}Carrot, decoration" mesh="foods_carrots_a" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_foods_carrots_b" name="{=!}Three carrots, decoration" mesh="foods_carrots_b" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantwinery_d" name="{=!}Wall shelf with kegs" mesh="shop_prop_merchantwinery_d" value="1" weight="3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantwinery_e" name="{=!}Hanging wine flasks" mesh="shop_prop_merchantwinery_e" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_shop_prop_merchantwinery_f" name="{=!}Rail with wine tools" mesh="shop_prop_merchantwinery_f" value="1" weight="1.4" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_bd_sturgia_horn_cup" name="{=!}Horn cup" mesh="bd_sturgia_horn_cup" value="1" weight="0.1" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_drinking_horn" name="{=!}Drinking horn" mesh="drinking_horn" value="1" weight="0.3" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_horn" name="{=!}Drinking horn with band" mesh="kitchen_horn" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_chopping_board_a" name="{=!}Round chopping board" mesh="kitchen_chopping_board_a" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_furn_kitchen_chopping_board_b" name="{=!}Rectangular chopping board" mesh="kitchen_chopping_board_b" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+</Items>
