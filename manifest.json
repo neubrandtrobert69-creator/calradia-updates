@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.8",
-  "released": "2026-12-24T15:51:02Z",
-  "notes": "New items for clan banners: 236 templates, 36 backgrounds and 144 paints. Making banners from them comes later.",
+  "version": "0.9.9",
+  "released": "2026-12-24T17:19:02Z",
+  "notes": "Naming a clan is free. Clearer town menu lines. Preparations for the clan halls, which open later.",
   "server": "https://favourite-issues-nashville-republic.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -79,6 +79,11 @@
       "sha256": "6d698c32b0b3f9ae1bf2104719b2af564a64f6960d30cb2378ea38bfa6b37d50"
     },
     {
+      "path": "GUI/Prefabs/CalradiaHall.xml",
+      "size": 30354,
+      "sha256": "654ab1d86b572a68b2d29cb14e2f2ae3df70f3b027d15eea95c325152ee222ed"
+    },
+    {
       "path": "GUI/Prefabs/CalradiaMapTalk.xml",
       "size": 1085,
       "sha256": "81bcc3ea9e930982a0c4da628a334a4395df8560a6c84f6e7ac217efa1da24e6"
@@ -126,7 +131,7 @@
     {
       "path": "GUI/Prefabs/CalradiaTownMenuLine.xml",
       "size": 5115,
-      "sha256": "2afdeeea5f7b421a0fba5de61a3a1f815f247037db5097fc9a9fa4a589466046"
+      "sha256": "eceacf675d1b57e61507a9ded90369511b38c00dfacbbfa75ef9e566f256b000"
     },
     {
       "path": "GUI/Prefabs/CalradiaTownNames.xml",
@@ -166,18 +171,18 @@
     {
       "path": "SubModule.xml",
       "size": 1324,
-      "sha256": "dbc5849bb5dacefbcb62023f83ef82804d4fe8da2a44f3793595db2d64b7c76a"
+      "sha256": "43b84455eee5d733373c2c443d6e80cb7e6a6cd000469c2d6105e143dcdef310"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 925696,
-      "sha256": "edb9552b18354f11f97a851c21a0941341cfa9699ddf714473fecd64403cac8b"
+      "size": 955392,
+      "sha256": "a07326ade9d5a411153a1615c43d19560dda29baa19b4f1e233b28b759de46be"
     }
   ],
   "launcher": {
     "version": "1.2.1",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 514048,
-    "sha256": "55563e0e26f6fbfee42c03ff464b9959e8e12447c1a0fa7ec510c83b5072bddd"
+    "sha256": "e85a25ea4dbd4f16405e4ccb3d8e4c47bfdeef4abf57b2e6377bae25d29bc987"
   }
 }
