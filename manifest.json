@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.4",
-  "released": "2026-12-24T04:46:03Z",
-  "notes": "Soft edges on the settlement menu; clan mates and allies are green on the map, your group turquoise",
+  "version": "0.9.5",
+  "released": "2026-12-24T05:00:49Z",
+  "notes": "New menus in towns and villages: Enter town, Enter the village, Enter clan hall (opens later); no more shop, smithy and hostile action there",
   "server": "https://dad-pee-extreme-experimental.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -156,18 +156,18 @@
     {
       "path": "SubModule.xml",
       "size": 815,
-      "sha256": "8ea2de767abe4f2595c81cc13d15d1d2d4e9767fb2f3673756a5c794fdc9c821"
+      "sha256": "56b7248f984b82dad3fb0a9427577e32f67c627e2f3d28a81a0bf7b2745a2761"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 879104,
-      "sha256": "2e792d90b5b563487a4a98817ae960ac47f212af3e9f7bb5541ff69a8818c413"
+      "size": 882176,
+      "sha256": "dc3054cf63cf1aaf04b3af8f17ccd2ed9631742f64c1fffd80ff949a8013a109"
     }
   ],
   "launcher": {
     "version": "1.2.1",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 514048,
-    "sha256": "8192b1f7837e222ab7611dac1d1672e2fd524baa7a3b89a84b2c439cb73e981d"
+    "sha256": "7e8b7f4fbbc8f4e0a164147ebd40d17135a1f42a97f1a745634ab9d5c7e01875"
   }
 }
