@@ -15,27 +15,22 @@
         <Widget Id="Overlay" VisualDefinition="Menu" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Top" PositionXOffset="-560">
           <Children>
 
-            <!-- slides the menu out of the way -->
-            <ButtonWidget Id="ExtendButton" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="34" SuggestedHeight="72" VerticalAlignment="Top" PositionYOffset="40" MarginLeft="524" Brush="Calradia.Soft.Button" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" GamepadNavigationIndex="0">
-              <Children>
-                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\tab" Color="#22384AF4" />
-                <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\tab" Color="#D8C4A4FF" Strength="0.25" />
-                <BrushWidget Id="ExtendButtonArrow" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="20" SuggestedHeight="20" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="GameMenu.Extend.Button.Arrow" />
-              </Children>
-            </ButtonWidget>
-
             <NavigationScopeTargeter Id="ScopeTargeter" ScopeID="GameMenuScope" ScopeParent="..\GameMenuParent" ScopeMovements="Vertical" IsDefaultNavigationScope="true" NavigateFromScopeEdges="true" />
             <GameMenuWidget Id="GameMenuParent" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" HorizontalAlignment="Left" MarginLeft="24" MarginBottom="24" MenuId="@MenuId" IsNight="false" IsEncounterMenu="@IsEncounterMenu" ScopeTargeter="..\ScopeTargeter" TitleContainerWidget="ContentContainerWidget\ScrollablePanel\ClipRect\ItemListPanel\TitleContainerWidget" TitleTextWidget="ContentContainerWidget\ScrollablePanel\ClipRect\ItemListPanel\TitleContainerWidget\TitleTextWidget" Overlay="..\..\Overlay" ExtendButtonWidget="..\ExtendButton" ExtendButtonArrowWidget="..\ExtendButton\ExtendButtonArrow" OptionItemsList="ContentContainerWidget\ScrollablePanel\ClipRect\ItemListPanel\OptionItemsList" EncounterModeMenuHeight="900" EncounterModeMenuWidth="!Menu.Width" NormalModeMenuWidth="!Menu.Width" NormalModeMenuHeight="900" NormalModeMenuMarginTop="110" EncounterModeMenuMarginTop="110">
               <Children>
 
-                <!-- the soft shadow around the panel -->
-                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-28" MarginRight="-28" MarginTop="-28" MarginBottom="-28" Sprite="CalradiaSoft\shadow" Color="#0A1520FF" AlphaFactor="0.75" />
-
-                <!-- the painting -->
-                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true">
+                <!-- the panel behind the lines: the painting, and slate blue as far as the lines go, which melts into the painting. All of it fades away
+                     towards the edges of this widget, which lies 50 around the menu (the mask fade.png). -->
+                <Widget Id="Panel" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-50" MarginRight="-50" MarginTop="-50" MarginBottom="-50">
                   <Children>
-                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#22384AFF" />
-                    <SoftPaintingWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="920" VerticalAlignment="Bottom" MarginLeft="-10" MarginRight="-10" SpriteName="@BackgroundCopy" Sprite="@Background" IsNight="@IsNight" List="..\..\ContentContainerWidget\ScrollablePanel\ClipRect\ItemListPanel" OtherNames="GameMenu.Background.MappingBrush" />
+                    <SoftFadeWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#22384AFF" Within="..\..\Panel" />
+                    <SoftPaintingWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="1104" VerticalAlignment="Bottom" MarginLeft="-10" MarginRight="-10" SpriteName="@BackgroundCopy" Sprite="@Background" IsNight="@IsNight" List="..\..\ContentContainerWidget\ScrollablePanel\ClipRect\ItemListPanel" OtherNames="GameMenu.Background.MappingBrush" Within="..\..\Panel" />
+                    <DimensionSyncWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" PositionYOffset="50" WidgetToCopyHeightFrom="..\..\ContentContainerWidget\ScrollablePanel\ClipRect\ItemListPanel" DimensionToSync="Vertical">
+                      <Children>
+                        <SoftFadeWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="-50" Sprite="BlankWhiteSquare_9" Color="#22384AFF" Within="..\..\..\Panel" />
+                        <SoftFadeWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="150" VerticalAlignment="Bottom" PositionYOffset="150" Sprite="CalradiaSoft\fade_down" Color="#22384AFF" Within="..\..\..\Panel" />
+                      </Children>
+                    </DimensionSyncWidget>
                   </Children>
                 </Widget>
 
@@ -45,13 +40,6 @@
                       <Children>
                         <Widget Id="ClipRect" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true">
                           <Children>
-
-                            <!-- slate blue as far as the lines go, then it melts into the painting -->
-                            <DimensionSyncWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" Sprite="BlankWhiteSquare_9" Color="#22384AFF" WidgetToCopyHeightFrom="..\ItemListPanel" DimensionToSync="Vertical">
-                              <Children>
-                                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="150" MarginLeft="-6" MarginRight="-6" VerticalAlignment="Bottom" PositionYOffset="150" Sprite="CalradiaSoft\fade_down" Color="#22384AFF" />
-                              </Children>
-                            </DimensionSyncWidget>
 
                             <ListPanel Id="ItemListPanel" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom">
                               <Children>
@@ -121,6 +109,15 @@
                 </Widget>
               </Children>
             </GameMenuWidget>
+
+            <!-- slides the menu out of the way: an arrow on a soft spot, in the fading edge -->
+            <ButtonWidget Id="ExtendButton" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="72" VerticalAlignment="Top" PositionYOffset="40" MarginLeft="526" Brush="Calradia.Soft.Button" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" GamepadNavigationIndex="0">
+              <Children>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="120" SuggestedHeight="150" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="CalradiaSoft\spark" Color="#22384AFF" />
+                <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="90" SuggestedHeight="110" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="CalradiaSoft\spark" Color="#D8C4A4FF" Strength="0.5" />
+                <BrushWidget Id="ExtendButtonArrow" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="20" SuggestedHeight="20" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="GameMenu.Extend.Button.Arrow" />
+              </Children>
+            </ButtonWidget>
           </Children>
         </Widget>
       </Children>

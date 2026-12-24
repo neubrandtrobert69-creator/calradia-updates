@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.3",
-  "released": "2026-12-24T04:26:37Z",
-  "notes": "Clan quests, command your own soldiers, join running battles, clans and diplomacy on key L",
+  "version": "0.9.4",
+  "released": "2026-12-24T04:46:03Z",
+  "notes": "Soft edges on the settlement menu; clan mates and allies are green on the map, your group turquoise",
   "server": "https://dad-pee-extreme-experimental.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -120,8 +120,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaTownMenu.xml",
-      "size": 12798,
-      "sha256": "70bb8ebcb3de22ca6293141179f1dfe2309cb900f55511ddd995e5b1a93a7176"
+      "size": 13125,
+      "sha256": "41b00df6e6d0684907fe5cb8d45eedd7e865854f138d57b2e06c4753f14b415e"
     },
     {
       "path": "GUI/Prefabs/CalradiaTownMenuLine.xml",
@@ -139,6 +139,11 @@
       "sha256": "9c304facac49315d9aab065654e8289c37a23753eff48a25fc4e7f9ad6718bed"
     },
     {
+      "path": "GUI/Soft/fade.png",
+      "size": 6397,
+      "sha256": "b1533cc6d5cd46423cb070194933d99988c0e148e926f6d9c78062412c2c806f"
+    },
+    {
       "path": "GUI/Soft/soft.png",
       "size": 232842,
       "sha256": "ddc1b2a3db55318f6c45c6f861ba8540f7f8bc84ec35708cd2923add6ab18ace"
@@ -151,18 +156,18 @@
     {
       "path": "SubModule.xml",
       "size": 815,
-      "sha256": "091421b34b616e7b299f53f57751817a97007543bb18ee9087cd51b8e49aa091"
+      "sha256": "8ea2de767abe4f2595c81cc13d15d1d2d4e9767fb2f3673756a5c794fdc9c821"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 876544,
-      "sha256": "93ca4fc1d8e2c0b0f5400228689f5d5287da3df47f590f4b913a2633a3183bec"
+      "size": 879104,
+      "sha256": "2e792d90b5b563487a4a98817ae960ac47f212af3e9f7bb5541ff69a8818c413"
     }
   ],
   "launcher": {
     "version": "1.2.1",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 514048,
-    "sha256": "c3ce816031388f1b8d36c371c6234d4deeb0f8273ecbd703b51b0a3dc917e7b8"
+    "sha256": "8192b1f7837e222ab7611dac1d1672e2fd524baa7a3b89a84b2c439cb73e981d"
   }
 }
