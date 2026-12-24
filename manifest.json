@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.7",
-  "released": "2026-12-24T15:21:51Z",
-  "notes": "Horses in battles, smoother battles between players, horse archers among the village raiders",
+  "version": "0.9.8",
+  "released": "2026-12-24T15:51:02Z",
+  "notes": "New items for clan banners: 236 templates, 36 backgrounds and 144 paints. Making banners from them comes later.",
   "server": "https://favourite-issues-nashville-republic.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -154,25 +154,30 @@
       "sha256": "d09ee380c8d639bdb754b0574e2643524f0162f31557f6e98aba67d72db820d5"
     },
     {
+      "path": "ModuleData/banner_parts.xml",
+      "size": 80792,
+      "sha256": "b11e9e07770f1556746df48129a6ea5886e21d9f8a919c9502798d48ebdfa832"
+    },
+    {
       "path": "ModuleData/furniture.xml",
       "size": 168432,
       "sha256": "c3d88d853cd3fb42f0066942f534317f75deacfbc9b707c58d58f916b2726c89"
     },
     {
       "path": "SubModule.xml",
-      "size": 1072,
-      "sha256": "bb832a7e8c53acf67e79f0f4e03943e4680c507eaff21fa491b0b96e7fdccc77"
+      "size": 1324,
+      "sha256": "dbc5849bb5dacefbcb62023f83ef82804d4fe8da2a44f3793595db2d64b7c76a"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 922112,
-      "sha256": "2190cb6b6415e273d312cdac877d0088f6a043c99d7a4db1806719d0ad420e48"
+      "size": 925696,
+      "sha256": "edb9552b18354f11f97a851c21a0941341cfa9699ddf714473fecd64403cac8b"
     }
   ],
   "launcher": {
     "version": "1.2.1",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 514048,
-    "sha256": "a9963be06be1f2bf04e5cfa09089da791e9e799a20ec0450f2495e73a312ddd1"
+    "sha256": "55563e0e26f6fbfee42c03ff464b9959e8e12447c1a0fa7ec510c83b5072bddd"
   }
 }

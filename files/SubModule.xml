@@ -2,7 +2,7 @@
 <Module>
   <Name value="Calradia Online"/>
   <Id value="CalradiaOnline"/>
-  <Version value="v0.9.7"/>
+  <Version value="v0.9.8"/>
   <SingleplayerModule value="true"/>
   <MultiplayerModule value="false"/>
   <DependedModules>
@@ -26,6 +26,14 @@
   <Xmls>
     <XmlNode>
       <XmlName id="Items" path="furniture"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="Items" path="banner_parts"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>

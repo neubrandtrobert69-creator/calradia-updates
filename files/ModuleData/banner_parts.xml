@@ -1,0 +1,1252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by Design/style/banner-parts/make.py out of parts.txt: change those, not this file. -->
+<Items>
+  <Item id="co_banner_template_100" name="{=!}Template: Double headed eagle" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_101" name="{=!}Template: Double headed eagle 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_102" name="{=!}Template: Double headed eagle 3" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_103" name="{=!}Template: Bird" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_104" name="{=!}Template: Bird 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_105" name="{=!}Template: Bird 3" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_106" name="{=!}Template: Eagle standard" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_107" name="{=!}Template: Bird standard" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_108" name="{=!}Template: Spread wings" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_109" name="{=!}Template: Spread wings 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_110" name="{=!}Template: Winged bar" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_111" name="{=!}Template: Knotted bird" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_112" name="{=!}Template: Winged beast" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_113" name="{=!}Template: Rooster" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_114" name="{=!}Template: Standing bird" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_115" name="{=!}Template: Swallow" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_116" name="{=!}Template: Diving bird" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_117" name="{=!}Template: Swallow 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_118" name="{=!}Template: Raven" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_119" name="{=!}Template: Eagle head" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_120" name="{=!}Template: Winged dragon" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_121" name="{=!}Template: Running dragon" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_122" name="{=!}Template: Dragon" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_123" name="{=!}Template: Lion head" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_124" name="{=!}Template: Horse" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_125" name="{=!}Template: Rearing horse" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_126" name="{=!}Template: Rearing horse 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_127" name="{=!}Template: Standing horse" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_128" name="{=!}Template: Horse archer" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_129" name="{=!}Template: Rider" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_130" name="{=!}Template: Rider 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_131" name="{=!}Template: Horse head" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_132" name="{=!}Template: Ram skull" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_133" name="{=!}Template: Deer head" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_134" name="{=!}Template: Deer head 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_135" name="{=!}Template: Deer" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_136" name="{=!}Template: Leaping deer" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_137" name="{=!}Template: Stag" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_138" name="{=!}Template: Bear" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_139" name="{=!}Template: Curled beast" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_140" name="{=!}Template: Rampant lion" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_141" name="{=!}Template: Lion" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_142" name="{=!}Template: Running lion" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_143" name="{=!}Template: Lion 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_144" name="{=!}Template: Lion 3" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_145" name="{=!}Template: Hound" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_146" name="{=!}Template: Hound 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_147" name="{=!}Template: Wolf standard" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_148" name="{=!}Template: Fox" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_149" name="{=!}Template: Boar" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_150" name="{=!}Template: Square beast" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_151" name="{=!}Template: Boar standard" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_152" name="{=!}Template: Sheep" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_153" name="{=!}Template: Ram head" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_154" name="{=!}Template: Snake" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_155" name="{=!}Template: Viper" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_156" name="{=!}Template: Scorpion" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_157" name="{=!}Template: Swan" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_158" name="{=!}Template: Fish" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_159" name="{=!}Template: Fish 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_160" name="{=!}Template: Lion with spear" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_161" name="{=!}Template: Imperial eagle" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_162" name="{=!}Template: Imperial eagle 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_163" name="{=!}Template: Imperial eagle 3" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_164" name="{=!}Template: Imperial eagle 4" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_200" name="{=!}Template: Olive branch" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_201" name="{=!}Template: Wheat ear" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_202" name="{=!}Template: Laurel branch" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_203" name="{=!}Template: Fir tree" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_204" name="{=!}Template: Curled tree" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_205" name="{=!}Template: Flower bud" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_206" name="{=!}Template: Rose" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_207" name="{=!}Template: Bellflower" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_208" name="{=!}Template: Flower stem" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_209" name="{=!}Template: Leaf" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_210" name="{=!}Template: Clover" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_211" name="{=!}Template: Apple" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_212" name="{=!}Template: Tree" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_213" name="{=!}Template: Maple leaf" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_214" name="{=!}Template: Oak leaf" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_215" name="{=!}Template: Jagged leaf" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_216" name="{=!}Template: Palm leaf" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_217" name="{=!}Template: Palm frond" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_218" name="{=!}Template: Tulip" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_219" name="{=!}Template: Three leaves" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_220" name="{=!}Template: Five-petal flower" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_221" name="{=!}Template: Four-petal flower" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_222" name="{=!}Template: Berry wreath" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_223" name="{=!}Template: Whirling leaves" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_300" name="{=!}Template: Short sword" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_301" name="{=!}Template: Sword" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_302" name="{=!}Template: Long sword" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_303" name="{=!}Template: Mace" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_304" name="{=!}Template: Spear" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_305" name="{=!}Template: Flanged mace" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_306" name="{=!}Template: Battle axe" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_307" name="{=!}Template: Axe" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_308" name="{=!}Template: Pitchfork" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_309" name="{=!}Template: Sabre" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_310" name="{=!}Template: Double axe" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_311" name="{=!}Template: Bow" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_312" name="{=!}Template: Bow and arrow" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_313" name="{=!}Template: Bow and quiver" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_314" name="{=!}Template: Bow with three arrows" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_315" name="{=!}Template: Crossbow" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_316" name="{=!}Template: Shield" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_317" name="{=!}Template: Round shield" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_318" name="{=!}Template: Pointed shield" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_319" name="{=!}Template: Quartered shield" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_320" name="{=!}Template: Throne" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_321" name="{=!}Template: Goblet" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_322" name="{=!}Template: Column" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_323" name="{=!}Template: Stone frame" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_324" name="{=!}Template: Wall" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_325" name="{=!}Template: Castle wall" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_326" name="{=!}Template: Gatehouse" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_327" name="{=!}Template: Tower" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_328" name="{=!}Template: Watchtower" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_329" name="{=!}Template: Tent" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_330" name="{=!}Template: Bridge" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_331" name="{=!}Template: Door" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_332" name="{=!}Template: Longship" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_333" name="{=!}Template: Ship" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_334" name="{=!}Template: Catapult" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_335" name="{=!}Template: Horseshoe" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_336" name="{=!}Template: Crossed keys" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_337" name="{=!}Template: Scales" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_338" name="{=!}Template: Candelabra" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_339" name="{=!}Template: Lute" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_340" name="{=!}Template: Crown" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_341" name="{=!}Template: Open hand" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_342" name="{=!}Template: Raised hand" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_343" name="{=!}Template: Sceptre" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_344" name="{=!}Template: Emperor's head" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_345" name="{=!}Template: Helmet" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_346" name="{=!}Template: Great helm" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_347" name="{=!}Template: Masked helmet" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_400" name="{=!}Template: Emblem 1" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_401" name="{=!}Template: Hollow sun" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_402" name="{=!}Template: Emblem 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_403" name="{=!}Template: Emblem 3" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_404" name="{=!}Template: Emblem 4" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_405" name="{=!}Template: Wheel" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_406" name="{=!}Template: Emblem 5" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_407" name="{=!}Template: Emblem 6" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_408" name="{=!}Template: Emblem 7" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_409" name="{=!}Template: Emblem 8" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_410" name="{=!}Template: Emblem 9" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_411" name="{=!}Template: Sun" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_412" name="{=!}Template: Emblem 10" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_413" name="{=!}Template: Emblem 11" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_414" name="{=!}Template: Emblem 12" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_415" name="{=!}Template: Emblem 13" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_416" name="{=!}Template: Emblem 14" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_417" name="{=!}Template: Emblem 15" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_418" name="{=!}Template: Emblem 16" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_419" name="{=!}Template: Cross" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_421" name="{=!}Template: Emblem 17" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_422" name="{=!}Template: Emblem 18" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_423" name="{=!}Template: Laurel wreath" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_424" name="{=!}Template: Lily" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_425" name="{=!}Template: Two moons" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_426" name="{=!}Template: Moon face" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_427" name="{=!}Template: Crescent moon" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_428" name="{=!}Template: Crescent moon 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_429" name="{=!}Template: Emblem 19" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_430" name="{=!}Template: Hand with ring" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_431" name="{=!}Template: Emblem 20" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_432" name="{=!}Template: Emblem 21" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_433" name="{=!}Template: Knotted dragon" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_434" name="{=!}Template: Coiled dragon" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_435" name="{=!}Template: Bird arrow" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_436" name="{=!}Template: Emblem 22" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_437" name="{=!}Template: Triangle knot" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_438" name="{=!}Template: Emblem 23" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_439" name="{=!}Template: Knot" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_440" name="{=!}Template: Palm tree" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_441" name="{=!}Template: Emblem 24" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_442" name="{=!}Template: Emblem 25" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_443" name="{=!}Template: Statue" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_444" name="{=!}Template: Emblem 26" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_445" name="{=!}Template: Ceremonial axe" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_446" name="{=!}Template: Triple moon" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_447" name="{=!}Template: Emblem 27" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_448" name="{=!}Template: Tied horseshoe" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_449" name="{=!}Template: Emblem 28" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_450" name="{=!}Template: Emblem 29" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_451" name="{=!}Template: Emblem 30" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_452" name="{=!}Template: Emblem 31" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_453" name="{=!}Template: Emblem 32" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_454" name="{=!}Template: Emblem 33" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_455" name="{=!}Template: Emblem 34" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_456" name="{=!}Template: Emblem 35" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_457" name="{=!}Template: Three arrows" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_458" name="{=!}Template: Eye" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_459" name="{=!}Template: Emblem 36" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_460" name="{=!}Template: Triple spiral" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_461" name="{=!}Template: Emblem 37" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_462" name="{=!}Template: Emblem 38" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_463" name="{=!}Template: Emblem 39" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_500" name="{=!}Template: Hollow circle" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_501" name="{=!}Template: Hollow triangle" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_502" name="{=!}Template: Hollow square" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_503" name="{=!}Template: Circle" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_504" name="{=!}Template: Triangle" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_505" name="{=!}Template: Square" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_506" name="{=!}Template: Oval" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_507" name="{=!}Template: Pentagon" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_508" name="{=!}Template: Hexagon" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_509" name="{=!}Template: Octagon" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_510" name="{=!}Template: Bar" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_511" name="{=!}Template: Chevron" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_512" name="{=!}Template: Rhombus" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_513" name="{=!}Template: Spade" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_514" name="{=!}Template: Heart" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_515" name="{=!}Template: Four-pointed star" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_516" name="{=!}Template: Star" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_517" name="{=!}Template: Hollow star" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_518" name="{=!}Template: Six-pointed star" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_519" name="{=!}Template: Eight-pointed star" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_520" name="{=!}Template: Many-pointed star" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_521" name="{=!}Template: Many-pointed star 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_522" name="{=!}Template: Diagonal cross" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_523" name="{=!}Template: Six-armed cross" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_524" name="{=!}Template: Lightning" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_525" name="{=!}Template: Double cross" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_526" name="{=!}Template: Letter K" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_527" name="{=!}Template: Letter C" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_528" name="{=!}Template: Letter V" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_529" name="{=!}Template: Letter P" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_530" name="{=!}Template: Rune 1" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_531" name="{=!}Template: Rune 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_532" name="{=!}Template: Rune 3" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_533" name="{=!}Template: Rune 4" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_534" name="{=!}Template: Rune 5" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_template_535" name="{=!}Template: Rune 6" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_1" name="{=!}Background: Vertical halves" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_2" name="{=!}Background: Side stripe" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_3" name="{=!}Background: Quarters" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_4" name="{=!}Background: Big checkers" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_5" name="{=!}Background: Small checkers" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_6" name="{=!}Background: Big triangles" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_7" name="{=!}Background: Small triangles" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_8" name="{=!}Background: Big rhombuses" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_9" name="{=!}Background: Small rhombuses" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_10" name="{=!}Background: Fine grid" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_11" name="{=!}Background: Plain" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_12" name="{=!}Background: Diagonal halves" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_13" name="{=!}Background: Wedge" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_14" name="{=!}Background: Four triangles" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_15" name="{=!}Background: Six rays" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_16" name="{=!}Background: Ten rays" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_17" name="{=!}Background: Many rays" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_18" name="{=!}Background: Swirl" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_19" name="{=!}Background: Swirl 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_20" name="{=!}Background: Swirl 3" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_21" name="{=!}Background: Swirl 4" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_22" name="{=!}Background: Swirl 5" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_23" name="{=!}Background: Diagonal bar" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_24" name="{=!}Background: Vertical bar" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_25" name="{=!}Background: Thin vertical bar" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_26" name="{=!}Background: Two lines" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_27" name="{=!}Background: Cross" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_28" name="{=!}Background: Diagonal cross" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_29" name="{=!}Background: Horizontal stripes" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_30" name="{=!}Background: Diagonal stripes" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_31" name="{=!}Background: Hollow square" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_32" name="{=!}Background: Square" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_33" name="{=!}Background: Rhombus" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_34" name="{=!}Background: Circle" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_35" name="{=!}Background: Horizontal halves" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_background_36" name="{=!}Background: Horizontal halves 2" mesh="banner_aserai_village" value="1" weight="0.2" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_0" name="{=!}Paint: Golden brown" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_1" name="{=!}Paint: Dark red-brown" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_2" name="{=!}Paint: Dark green" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_3" name="{=!}Paint: Pale cyan" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_4" name="{=!}Paint: Purple" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_5" name="{=!}Paint: Cream yellow" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_6" name="{=!}Paint: Deep violet blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_7" name="{=!}Paint: Gold" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_8" name="{=!}Paint: Dark plum" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_9" name="{=!}Paint: Light orange" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_10" name="{=!}Paint: Sea green" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_11" name="{=!}Paint: Wheat" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_12" name="{=!}Paint: Navy blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_13" name="{=!}Paint: Pale blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_14" name="{=!}Paint: Rust red" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_15" name="{=!}Paint: Golden yellow" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_16" name="{=!}Paint: Turquoise" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_17" name="{=!}Paint: Sand yellow" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_18" name="{=!}Paint: Pale olive green" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_19" name="{=!}Paint: Silver gray" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_20" name="{=!}Paint: Light gray" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_21" name="{=!}Paint: Greenish white" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_22" name="{=!}Paint: Ice white" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_23" name="{=!}Paint: Gray brown" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_24" name="{=!}Paint: Reddish gray" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_25" name="{=!}Paint: Warm gray" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_26" name="{=!}Paint: Light beige" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_27" name="{=!}Paint: Linen" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_28" name="{=!}Paint: Pale sage" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_29" name="{=!}Paint: Bone" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_30" name="{=!}Paint: Stone gray" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_31" name="{=!}Paint: Ivory" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_32" name="{=!}Paint: Ash white" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_33" name="{=!}Paint: Wool white" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_34" name="{=!}Paint: Chalk white" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_35" name="{=!}Paint: Smoke white" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_36" name="{=!}Paint: Apricot" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_38" name="{=!}Paint: Pumpkin orange" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_39" name="{=!}Paint: Old gold" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_41" name="{=!}Paint: Cream white" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_42" name="{=!}Paint: Parchment" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_43" name="{=!}Paint: Pale straw" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_44" name="{=!}Paint: Straw yellow" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_45" name="{=!}Paint: Dull yellow" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_46" name="{=!}Paint: Tan" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_47" name="{=!}Paint: Corn yellow" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_48" name="{=!}Paint: Vermilion" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_49" name="{=!}Paint: Salmon" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_50" name="{=!}Paint: Light salmon" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_51" name="{=!}Paint: Muted red" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_52" name="{=!}Paint: Dusty pink" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_53" name="{=!}Paint: Pink gray" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_54" name="{=!}Paint: Peach pink" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_55" name="{=!}Paint: Watermelon red" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_56" name="{=!}Paint: Pale peach" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_57" name="{=!}Paint: Old rose" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_58" name="{=!}Paint: Pale pinkish gray" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_59" name="{=!}Paint: Chestnut brown" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_60" name="{=!}Paint: Light terracotta" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_61" name="{=!}Paint: Walnut brown" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_62" name="{=!}Paint: Pink-gray-brown" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_63" name="{=!}Paint: Light clay" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_64" name="{=!}Paint: Pale clay" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_65" name="{=!}Paint: Raspberry" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_66" name="{=!}Paint: Dusty rose" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_67" name="{=!}Paint: Dull purple" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_68" name="{=!}Paint: Gray purple" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_69" name="{=!}Paint: Light gray purple" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_70" name="{=!}Paint: Magenta" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_71" name="{=!}Paint: Royal purple" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_72" name="{=!}Paint: Petrol blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_73" name="{=!}Paint: Dark cyan" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_74" name="{=!}Paint: Light teal" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_75" name="{=!}Paint: Light purplish blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_76" name="{=!}Paint: Purplish blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_77" name="{=!}Paint: Indigo blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_78" name="{=!}Paint: Orchid pink" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_79" name="{=!}Paint: Orchid purple" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_80" name="{=!}Paint: Light copper" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_81" name="{=!}Paint: Lavender blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_82" name="{=!}Paint: Fire orange" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_83" name="{=!}Paint: Crimson red" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_84" name="{=!}Paint: Bright yellow" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_85" name="{=!}Paint: Bright pink" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_86" name="{=!}Paint: Light purple" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_87" name="{=!}Paint: Brownish mauve" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_88" name="{=!}Paint: Neon green" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_89" name="{=!}Paint: Emerald green" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_90" name="{=!}Paint: Lime green" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_91" name="{=!}Paint: Burnt orange" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_92" name="{=!}Paint: Brown" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_93" name="{=!}Paint: Light pink" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_94" name="{=!}Paint: Amethyst purple" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_95" name="{=!}Paint: Khaki brown" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_96" name="{=!}Paint: Dark olive brown" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_97" name="{=!}Paint: Dark brown" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_98" name="{=!}Paint: Dark reddish brown" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_99" name="{=!}Paint: Charcoal brown" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_100" name="{=!}Paint: Dark violet" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_101" name="{=!}Paint: Blue gray" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_102" name="{=!}Paint: Grayish blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_103" name="{=!}Paint: Light grayish blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_104" name="{=!}Paint: Powder blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_105" name="{=!}Paint: Light steel blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_106" name="{=!}Paint: Pale lavender" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_107" name="{=!}Paint: Lilac pink" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_108" name="{=!}Paint: Pale cyan gray" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_109" name="{=!}Paint: Mist gray" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_110" name="{=!}Paint: Ash gray" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_111" name="{=!}Paint: Pearl gray" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_112" name="{=!}Paint: Olive gray" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_113" name="{=!}Paint: Olive brown" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_114" name="{=!}Paint: Light olive yellow" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_115" name="{=!}Paint: Light sky blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_116" name="{=!}Paint: Black blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_118" name="{=!}Paint: Coral" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_119" name="{=!}Paint: Bright blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_120" name="{=!}Paint: Grass green" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_121" name="{=!}Paint: Sunflower yellow" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_122" name="{=!}Paint: Bronze" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_123" name="{=!}Paint: Coffee brown" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_126" name="{=!}Paint: Forest green" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_127" name="{=!}Paint: Snow white" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_130" name="{=!}Paint: Violet" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_131" name="{=!}Paint: Amber yellow" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_134" name="{=!}Paint: Dusty teal" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_135" name="{=!}Paint: Pale apricot" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_138" name="{=!}Paint: Medium blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_139" name="{=!}Paint: Pale gray" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_142" name="{=!}Paint: Dark red" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_143" name="{=!}Paint: Deep yellow" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_146" name="{=!}Paint: Royal blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_147" name="{=!}Paint: Dusky rose" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_148" name="{=!}Paint: Oxblood red" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_149" name="{=!}Paint: Black" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_150" name="{=!}Paint: Light stone gray" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_151" name="{=!}Paint: Rosy pink" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_152" name="{=!}Paint: Baby blue" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_153" name="{=!}Paint: Pale green" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_154" name="{=!}Paint: Leather brown" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_155" name="{=!}Paint: Honey yellow" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_156" name="{=!}Paint: Gray beige" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_157" name="{=!}Paint: Dark gray brown" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_banner_paint_172" name="{=!}Paint: White" mesh="banner_aserai_village" value="1" weight="0.5" is_merchandise="false" Type="Book">
+    <Flags Civilian="true" />
+  </Item>
+</Items>
