@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.9",
-  "released": "2026-12-24T17:19:02Z",
-  "notes": "Naming a clan is free. Clearer town menu lines. Preparations for the clan halls, which open later.",
+  "version": "0.9.10",
+  "released": "2026-12-24T18:03:39Z",
+  "notes": "The game's cheat mode is switched off in Calradia Online.",
   "server": "https://choosing-accountability-provincial-butter.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -170,19 +170,19 @@
     },
     {
       "path": "SubModule.xml",
-      "size": 1324,
-      "sha256": "43b84455eee5d733373c2c443d6e80cb7e6a6cd000469c2d6105e143dcdef310"
+      "size": 1325,
+      "sha256": "d54edbc7bae0b68cc3f2324e1212b95fe14f02ec6095c7c2fa25f7d55ee285e3"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 955392,
-      "sha256": "a07326ade9d5a411153a1615c43d19560dda29baa19b4f1e233b28b759de46be"
+      "size": 957440,
+      "sha256": "a805fd9f8516afe2edcab97c0b0a44451f87f46d928b15248cef4b9ed1802c9d"
     }
   ],
   "launcher": {
     "version": "1.2.1",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 514048,
-    "sha256": "e85a25ea4dbd4f16405e4ccb3d8e4c47bfdeef4abf57b2e6377bae25d29bc987"
+    "sha256": "a0efebf77a2a0e4ae13bc00e4f2ec2a9f00373b953f676665af4c1a2caa07148"
   }
 }
