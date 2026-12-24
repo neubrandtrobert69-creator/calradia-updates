@@ -1,0 +1,322 @@
+<Prefab>
+ <!-- Made by Design/style/clan.py: the clan page (key L), out of the parts of the game's own windows. -->
+ <Constants>
+  <Constant Name="Tab.Left.Width" BrushLayer="Default" BrushName="Header.Tab.Left" BrushValueType="Width"/>
+  <Constant Name="Tab.Left.Width.Scaled" MultiplyResult="0.9" Value="!Tab.Left.Width"/>
+  <Constant Name="Tab.Left.Height" BrushLayer="Default" BrushName="Header.Tab.Left" BrushValueType="Height"/>
+  <Constant Name="Tab.Left.Height.Scaled" MultiplyResult="0.9" Value="!Tab.Left.Height"/>
+  <Constant Name="Tab.Center.Width" BrushLayer="Default" BrushName="Header.Tab.Center" BrushValueType="Width"/>
+  <Constant Name="Tab.Center.Width.Scaled" MultiplyResult="0.9" Value="!Tab.Center.Width"/>
+  <Constant Name="Tab.Center.Height" BrushLayer="Default" BrushName="Header.Tab.Center" BrushValueType="Height"/>
+  <Constant Name="Tab.Center.Height.Scaled" MultiplyResult="0.9" Value="!Tab.Center.Height"/>
+  <Constant Name="Tab.Right.Width" BrushLayer="Default" BrushName="Header.Tab.Right" BrushValueType="Width"/>
+  <Constant Name="Tab.Right.Width.Scaled" MultiplyResult="0.9" Value="!Tab.Right.Width"/>
+  <Constant Name="Tab.Right.Height" BrushLayer="Default" BrushName="Header.Tab.Right" BrushValueType="Height"/>
+  <Constant Name="Tab.Right.Height.Scaled" MultiplyResult="0.9" Value="!Tab.Right.Height"/>
+  <Constant Name="Sort.1.Width" BrushLayer="Default" BrushName="Clan.Members.Sort.1" BrushValueType="Width"/>
+  <Constant Name="Sort.1.Height" BrushLayer="Default" BrushName="Clan.Members.Sort.1" BrushValueType="Height"/>
+  <Constant Name="Sort.2.Width" BrushLayer="Default" BrushName="Clan.Members.Sort.2" BrushValueType="Width"/>
+  <Constant Name="Sort.2.Height" BrushLayer="Default" BrushName="Clan.Members.Sort.2" BrushValueType="Height"/>
+  <Constant Name="Scroll.Header.Width" BrushLayer="Default" BrushName="Scroll.Header" BrushValueType="Width"/>
+  <Constant Name="Scroll.Header.Height" BrushLayer="Default" BrushName="Scroll.Header" BrushValueType="Height"/>
+  <Constant Name="Popup.CloseButton.Width" BrushLayer="Default" BrushName="Popup.CloseButton" BrushValueType="Width"/>
+  <Constant Name="Popup.CloseButton.Height" BrushLayer="Default" BrushName="Popup.CloseButton" BrushValueType="Height"/>
+ </Constants>
+ <VisualDefinitions>
+  <VisualDefinition Name="BottomMenu" EaseType="EaseOut" EaseFunction="Quint" TransitionDuration="0.45">
+   <VisualState PositionYOffset="0" State="Default"/>
+  </VisualDefinition>
+  <VisualDefinition Name="TopPanel" EaseType="EaseOut" EaseFunction="Quint" TransitionDuration="0.45">
+   <VisualState PositionYOffset="0" State="Default"/>
+  </VisualDefinition>
+ </VisualDefinitions>
+ <Window>
+  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+   <Children>
+    <Standard.Background/>
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="196" VisualDefinition="TopPanel" VerticalAlignment="Top" PositionYOffset="-196" Sprite="SPKingdom\kingdom_top_header">
+     <Children>
+      <MaskedTextureWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="105" SuggestedHeight="126" DataSource="{ClanLogo}" HorizontalAlignment="Left" VerticalAlignment="Top" PositionXOffset="85" MarginTop="15" Brush="Kingdom.TornBanner.Big" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsInClan">
+       <Children>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="330" SuggestedHeight="40" HorizontalAlignment="Left" VerticalAlignment="Top" MarginLeft="205" MarginTop="50" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="21" Brush.FontColor="#D8CFC0FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@OwnText"/>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="170" SuggestedHeight="130" DataSource="{LeaderFace}" DoNotPassEventsToChildren="true" HorizontalAlignment="Right" VerticalAlignment="Top" MarginRight="100" MarginTop="5" Sprite="leader_slot_9" Command.Click="ExecuteLink">
+         <Children>
+          <ImageIdentifierWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DataSource="{ImageIdentifier}" MarginLeft="17" MarginRight="18" MarginTop="17" MarginBottom="18" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+         </Children>
+        </ButtonWidget>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="230" HorizontalAlignment="Right" VerticalAlignment="Top" MarginRight="70" MarginTop="130" Brush="Clan.Leader.Text" Text="@LeaderText"/>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="210" SuggestedHeight="52" HorizontalAlignment="Right" VerticalAlignment="Top" MarginRight="285" MarginTop="42" DoNotPassEventsToChildren="true" Brush="Popup.Delete.Button" Command.Click="ExecuteLeave">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Popup.Button.Text" Brush.FontSize="22" Text="@LeaveText"/>
+         </Children>
+        </ButtonWidget>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="887" SuggestedHeight="150" HorizontalAlignment="Center" VerticalAlignment="Top" Sprite="StdAssets\tabbar_long">
+       <Children>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="560" SuggestedHeight="47" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="10" Brush="Kingdom.NameTitle.Text" Text="@TitleText"/>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsInClan">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="60" SuggestedHeight="60" HorizontalAlignment="Center" VerticalAlignment="Center" PositionXOffset="-575" PositionYOffset="32">
+         <Children>
+          <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DataSource="{PreviousTabInputKey}" KeyID="@KeyID" IsVisible="@IsVisible"/>
+         </Children>
+        </Widget>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="HorizontalLeftToRight" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="38">
+         <Children>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Tab.Left.Width.Scaled" SuggestedHeight="!Tab.Left.Height.Scaled" VerticalAlignment="Center" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Header.Tab.Left" Command.Click="ExecuteShowMembers" IsSelected="@IsMembersShown">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Clan.TabControl.Text" Text="Members" PositionXOffset="10" MarginTop="3"/>
+           </Children>
+          </ButtonWidget>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Tab.Center.Width.Scaled" SuggestedHeight="!Tab.Center.Height.Scaled" VerticalAlignment="Center" PositionYOffset="2" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Header.Tab.Center" Command.Click="ExecuteShowRanks" IsSelected="@IsRanksShown">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Clan.TabControl.Text" Text="Ranks"/>
+           </Children>
+          </ButtonWidget>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Tab.Center.Width.Scaled" SuggestedHeight="!Tab.Center.Height.Scaled" VerticalAlignment="Center" PositionYOffset="2" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Header.Tab.Center" Command.Click="ExecuteShowDiplomacy" IsSelected="@IsDiplomacyShown">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Clan.TabControl.Text" Text="@DiplomacyText"/>
+           </Children>
+          </ButtonWidget>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Tab.Right.Width.Scaled" SuggestedHeight="!Tab.Right.Height.Scaled" VerticalAlignment="Center" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Header.Tab.Right" Command.Click="ExecuteShowHistory" IsSelected="@IsHistoryShown">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Clan.TabControl.Text" Text="History" PositionXOffset="-10" MarginTop="3"/>
+           </Children>
+          </ButtonWidget>
+         </Children>
+        </ListPanel>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="60" SuggestedHeight="60" HorizontalAlignment="Center" VerticalAlignment="Center" PositionXOffset="575" PositionYOffset="32">
+         <Children>
+          <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DataSource="{NextTabInputKey}" KeyID="@KeyID" IsVisible="@IsVisible"/>
+         </Children>
+        </Widget>
+       </Children>
+      </Widget>
+     </Children>
+    </Widget>
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="188" MarginBottom="75">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsInClan">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsMembersShown">
+         <Children>
+          <BrushListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="17" MarginTop="6" MarginBottom="9" Brush="Frame1Brush">
+           <Children>
+            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" RenderLate="true">
+             <Children>
+              <BrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Sort.1.Width" SuggestedHeight="!Sort.1.Height" Brush="Clan.Members.Sort.1">
+               <Children>
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Clan.LeftPanel.Header.Text" MarginBottom="8" Text="Name"/>
+               </Children>
+              </BrushWidget>
+              <BrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Sort.2.Width" SuggestedHeight="!Sort.2.Height" Brush="Clan.Members.Sort.2">
+               <Children>
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Clan.LeftPanel.Header.Text" MarginBottom="8" Text="Rank"/>
+               </Children>
+              </BrushWidget>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Scroll.Header.Width" SuggestedHeight="!Scroll.Header.Height" Sprite="StdAssets\scroll_header" ExtendRight="3" ExtendTop="6" ExtendLeft="3" ExtendBottom="4"/>
+             </Children>
+            </ListPanel>
+            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent">
+             <Children>
+              <ScrollablePanel WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="3" MarginBottom="3" AutoHideScrollBars="true" ClipRect="Clip" InnerPanel="Clip\Mates" VerticalScrollbar="..\MatesBar\Scrollbar">
+               <Children>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Id="Clip" ClipContents="true">
+                 <Children>
+                  <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" Id="Mates" DataSource="{Mates}">
+                   <ItemTemplate>
+                    <ClanLordTuple/>
+                   </ItemTemplate>
+                  </ListPanel>
+                 </Children>
+                </Widget>
+               </Children>
+              </ScrollablePanel>
+              <Standard.VerticalScrollbar Id="MatesBar" HeightSizePolicy="StretchToParent" HorizontalAlignment="Right" MarginLeft="2" MarginRight="2" MarginBottom="3"/>
+             </Children>
+            </ListPanel>
+           </Children>
+          </BrushListPanel>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="700" MarginRight="60" IsVisible="@HasChosen">
+           <Children>
+            <CharacterTableauWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="600" SuggestedHeight="1000" DataSource="{Hero}" HorizontalAlignment="Left" VerticalAlignment="Bottom" PositionXOffset="-60" PositionYOffset="100" BannerCodeText="@BannerCodeText" BodyProperties="@BodyProperties" CharStringId="@CharStringId" EquipmentCode="@EquipmentCode" IsFemale="@IsFemale" MountCreationKey="@MountCreationKey" StanceIndex="@StanceIndex" ArmorColor1="@ArmorColor1" ArmorColor2="@ArmorColor2" Race="@Race"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="465" SuggestedHeight="123" HorizontalAlignment="Left" VerticalAlignment="Bottom" PositionYOffset="20" Sprite="Clan\clan_portrait_shadow"/>
+            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="520" StackLayout.LayoutMethod="VerticalTopToBottom" HorizontalAlignment="Right" VerticalAlignment="Center" MarginRight="60" MarginBottom="60">
+             <Children>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="56" Brush="Clan.RightPanel.Name.Text" Brush.FontSize="40" Brush.TextHorizontalAlignment="Center" Text="@ChosenName"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="42" Brush="Clan.TabControl.Text" Brush.FontSize="30" Brush.FontColor="#E1BE8FFF" Brush.TextHorizontalAlignment="Center" Text="@ChosenRank"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="36" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="24" Brush.FontColor="#D8CFC0FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@ChosenFacts"/>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="4" MarginTop="18" MarginBottom="26" Sprite="Clan\divider_mid"/>
+              <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="260" SuggestedHeight="40" HorizontalAlignment="Center" MarginBottom="22" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteWhisper" IsVisible="@MayWhisper">
+               <Children>
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="Whisper"/>
+               </Children>
+              </ButtonWidget>
+              <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="260" SuggestedHeight="40" HorizontalAlignment="Center" MarginBottom="22" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteEncyclopedia">
+               <Children>
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="Encyclopedia"/>
+               </Children>
+              </ButtonWidget>
+              <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="260" SuggestedHeight="40" HorizontalAlignment="Center" MarginBottom="22" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteRank" IsVisible="@MayRank">
+               <Children>
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="Change rank"/>
+               </Children>
+              </ButtonWidget>
+              <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="260" SuggestedHeight="40" HorizontalAlignment="Center" MarginBottom="22" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteMakeLeader" IsVisible="@MayMakeLeader">
+               <Children>
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="Make leader"/>
+               </Children>
+              </ButtonWidget>
+              <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="260" SuggestedHeight="40" HorizontalAlignment="Center" MarginBottom="22" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteRemove" IsVisible="@MayRemove">
+               <Children>
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="Remove from clan"/>
+               </Children>
+              </ButtonWidget>
+             </Children>
+            </ListPanel>
+           </Children>
+          </Widget>
+         </Children>
+        </Widget>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsRanksShown">
+         <Children>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="1220" StackLayout.LayoutMethod="VerticalTopToBottom" HorizontalAlignment="Center" VerticalAlignment="Center" MarginBottom="40">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="24" Brush.FontColor="#D8CFC0FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@RanksText"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="4" MarginTop="10" MarginBottom="18" Sprite="Clan\divider_mid"/>
+            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="64" StackLayout.LayoutMethod="HorizontalLeftToRight">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="370"/>
+              <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" DataSource="{RightNames}">
+               <ItemTemplate>
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="210" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="22" Brush.FontColor="#E1BE8FFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@Text"/>
+               </ItemTemplate>
+              </ListPanel>
+             </Children>
+            </ListPanel>
+            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" DataSource="{RankLines}">
+             <ItemTemplate>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="78" MarginTop="4">
+               <Children>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.22"/>
+                <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                 <Children>
+                  <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="290" MarginLeft="30" Brush="Clan.TabControl.Text" Brush.FontSize="28" Brush.FontColor="#E1BE8FFF" Brush.TextHorizontalAlignment="Left" Text="@Name"/>
+                  <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="50" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="24" Brush.FontColor="#9A9284FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@CountText"/>
+                  <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" DataSource="{Boxes}">
+                   <ItemTemplate>
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="210">
+                     <Children>
+                      <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" VerticalAlignment="Center" DoNotPassEventsToChildren="true" Brush="SPOptions.Checkbox.Empty.Button" Command.Click="ExecuteToggle" IsEnabled="@CanChange">
+                       <Children>
+                        <ImageWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="SPOptions.Checkbox.Full.Button" IsVisible="@IsOn"/>
+                       </Children>
+                      </ButtonWidget>
+                     </Children>
+                    </Widget>
+                   </ItemTemplate>
+                  </ListPanel>
+                 </Children>
+                </ListPanel>
+               </Children>
+              </Widget>
+             </ItemTemplate>
+            </ListPanel>
+           </Children>
+          </ListPanel>
+         </Children>
+        </Widget>
+        <DiplomacyPanel DataSource="{Diplomacy}"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsHistoryShown">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="1100" HorizontalAlignment="Center" MarginTop="40" MarginBottom="40">
+           <Children>
+            <ScrollablePanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginRight="30" AutoHideScrollBars="true" ClipRect="Clip" InnerPanel="Clip\Past" VerticalScrollbar="..\PastBar\Scrollbar">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Id="Clip" ClipContents="true">
+               <Children>
+                <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" Id="Past" DataSource="{History}">
+                 <ItemTemplate>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="48" MarginBottom="4">
+                   <Children>
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.22"/>
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="210" MarginLeft="20" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="21" Brush.FontColor="#9A9284FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@When"/>
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="235" MarginRight="15" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="24" Brush.FontColor="#D8CFC0FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@Text"/>
+                   </Children>
+                  </Widget>
+                 </ItemTemplate>
+                </ListPanel>
+               </Children>
+              </Widget>
+             </Children>
+            </ScrollablePanel>
+            <Standard.VerticalScrollbar Id="PastBar" HeightSizePolicy="StretchToParent" HorizontalAlignment="Right" MarginLeft="2" MarginRight="2" MarginBottom="3"/>
+           </Children>
+          </Widget>
+         </Children>
+        </Widget>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsAlone">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="540" SuggestedHeight="923" HorizontalAlignment="Right" VerticalAlignment="Bottom" PositionYOffset="80" Sprite="SPGeneral\background_illustration_diplomacy" AlphaFactor="0.7"/>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="760" StackLayout.LayoutMethod="VerticalTopToBottom" HorizontalAlignment="Center" VerticalAlignment="Center" MarginBottom="50">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="120" MarginBottom="30" IsVisible="@IsInvited">
+           <Children>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.35"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="50" MarginTop="8" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="25" Brush.FontColor="#E1BE8FFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@InvitedText"/>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="220" SuggestedHeight="40" HorizontalAlignment="Center" VerticalAlignment="Bottom" PositionXOffset="-140" MarginBottom="14" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteJoin">
+             <Children>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="Join"/>
+             </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="220" SuggestedHeight="40" HorizontalAlignment="Center" VerticalAlignment="Bottom" PositionXOffset="140" MarginBottom="14" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteDecline">
+             <Children>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="No, thanks"/>
+             </Children>
+            </ButtonWidget>
+           </Children>
+          </Widget>
+          <MaskedTextureWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="150" SuggestedHeight="180" DataSource="{ClanLogo}" HorizontalAlignment="Center" MarginBottom="6" Brush="Kingdom.TornBanner.Big" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" MarginBottom="20" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="22" Brush.FontColor="#9A9284FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="This will be the logo of your clan."/>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" MarginBottom="6" Brush="Clan.TabControl.Text" Brush.FontSize="24" Brush.FontColor="#E1BE8FFF" Brush.TextHorizontalAlignment="Center" Text="Name"/>
+          <BrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="560" SuggestedHeight="55" HorizontalAlignment="Center" Brush="SPOptions.Dropdown.Center">
+           <Children>
+            <EditableTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Crafting.NameInput.Text" Text="@FoundName" MaxLength="32"/>
+           </Children>
+          </BrushWidget>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" MarginTop="16" MarginBottom="6" Brush="Clan.TabControl.Text" Brush.FontSize="24" Brush.FontColor="#E1BE8FFF" Brush.TextHorizontalAlignment="Center" Text="Tag, 2 to 5 letters"/>
+          <BrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="200" SuggestedHeight="55" HorizontalAlignment="Center" Brush="SPOptions.Dropdown.Center">
+           <Children>
+            <EditableTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Crafting.NameInput.Text" Text="@FoundTag" MaxLength="5"/>
+           </Children>
+          </BrushWidget>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="44" StackLayout.LayoutMethod="HorizontalLeftToRight" HorizontalAlignment="Center" MarginTop="26" IsVisible="@HasPrice">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="Clan.TabControl.Text" Brush.FontSize="30" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Center" Text="@FoundPrice"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="30" VerticalAlignment="Center" Sprite="General\Icons\Coin@2x"/>
+           </Children>
+          </ListPanel>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" MarginBottom="14" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="22" Brush.FontColor="#D9A07AFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@FoundProblem"/>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="300" SuggestedHeight="46" HorizontalAlignment="Center" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteFound" IsEnabled="@CanFound">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="Found the clan"/>
+           </Children>
+          </ButtonWidget>
+         </Children>
+        </ListPanel>
+       </Children>
+      </Widget>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsWaiting" Brush="Clan.TabControl.Text" Brush.FontSize="30" Brush.FontColor="#E1BE8FFF" Brush.TextHorizontalAlignment="Center" Text="@WaitText"/>
+     </Children>
+    </Widget>
+    <Standard.DialogCloseButtons VisualDefinition="BottomMenu" PositionYOffset="100" Parameter.DoneButtonAction="ExecuteClose" Parameter.DoneButtonText="Done" Parameter.DoneInputKeyDataSource="{DoneInputKey}" Parameter.ShowCancel="false"/>
+   </Children>
+  </Widget>
+ </Window>
+</Prefab>

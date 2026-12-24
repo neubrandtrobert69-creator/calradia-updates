@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.2",
-  "released": "2026-12-23T21:26:11Z",
-  "notes": "Hire volunteers by talking to them, trade with other players, gear and number of men on the map are right",
+  "version": "0.9.3",
+  "released": "2026-12-24T04:26:37Z",
+  "notes": "Clan quests, command your own soldiers, join running battles, clans and diplomacy on key L",
   "server": "https://dad-pee-extreme-experimental.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -20,13 +20,13 @@
     },
     {
       "path": "GUI/Brushes/CalradiaOnline.xml",
-      "size": 6958,
-      "sha256": "6727c626ca432e46ac7c94e6695b4d096976ff00e02f753255da23fa8b6ed36b"
+      "size": 7790,
+      "sha256": "d2effd53577044ff27335f8c8fd467759ca93710e7caf5e9894bfe5774947bf2"
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleBoard.xml",
-      "size": 42682,
-      "sha256": "2a29e73255f048026eccd0b3ab6695fc1717fde32f743968b42d8356297e372d"
+      "size": 40603,
+      "sha256": "a8f2a15cabdc387c4a5e52a31fcafb1e7e2e6ed8700c3c75e91ede109d267393"
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleIcons.xml",
@@ -34,9 +34,19 @@
       "sha256": "537d26e441d35c845525068559daea06ebd3d631b8cc06bbeb7e6a9ee88093fd"
     },
     {
+      "path": "GUI/Prefabs/CalradiaBattleNote.xml",
+      "size": 2560,
+      "sha256": "fa3253045ddd7bb0ed9af3966dab33d73e93d233341adddae1cd50d7a8084b26"
+    },
+    {
       "path": "GUI/Prefabs/CalradiaBattleWait.xml",
-      "size": 15860,
-      "sha256": "c6cc272087dcdbbc02bfbabacbb0ba29d7aaa43b654f1b63845e23dc84a74d90"
+      "size": 14440,
+      "sha256": "5c91ef61862728cdaa139787a127d2a6b5c5017695e9728746a3ba3241bd0927"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaCaptain.xml",
+      "size": 2911,
+      "sha256": "75bd70f676f8e711f0ef3b9ddec2c94bfb10442a441887f55a904fbecb7f47cc"
     },
     {
       "path": "GUI/Prefabs/CalradiaCharacterSelect.xml",
@@ -50,8 +60,18 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaChat.xml",
-      "size": 14917,
-      "sha256": "5dd636d8868be44fee6cb8cb1d7bba81adbd83c2fefa1b4befb10902ece35ffc"
+      "size": 15427,
+      "sha256": "6b72ed8206bf0fd85457b3f6ccf7e5a11bf15d0dbdaed087ac15d531a724ef56"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaClan.xml",
+      "size": 33226,
+      "sha256": "aba627991e9b5023d0afb4191c3eba9b0d44c124b329441147020bb28bfdc16a"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaClanPage.xml",
+      "size": 7369,
+      "sha256": "ee2d56220ce03225c65e719aa16b3b20db210a8eea473ed91bca727529a7c9c3"
     },
     {
       "path": "GUI/Prefabs/CalradiaGroup.xml",
@@ -70,13 +90,18 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaPlayerPage.xml",
-      "size": 5528,
-      "sha256": "b9aeccc82eb98e60f6270ef6f1cb4b98bf28018e092dfe685f8005f5952581ff"
+      "size": 5708,
+      "sha256": "8d47dbe545914c04dc4fe74ba8345f12bec9442dab62bd24bb336a3172a6cb94"
     },
     {
       "path": "GUI/Prefabs/CalradiaPlayerRound.xml",
-      "size": 19352,
-      "sha256": "461a2f6869f63d649270b9afbcaf52ed76c85ac84af319894460ecb418868212"
+      "size": 23899,
+      "sha256": "255481c23897886341997da5602019901d870855a63f8c61f914d05e2a81ab0c"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaQuest.xml",
+      "size": 3299,
+      "sha256": "0f235e988d90c94386bf9a1ee16356e8ddf57f58e1dec4c046cf2be6cde9c382"
     },
     {
       "path": "GUI/Prefabs/CalradiaSidesBar.xml",
@@ -126,18 +151,18 @@
     {
       "path": "SubModule.xml",
       "size": 815,
-      "sha256": "d94c60584956c76b4583eec5ccbb495aad8fd00efeb2983592fc6e48d4702a63"
+      "sha256": "091421b34b616e7b299f53f57751817a97007543bb18ee9087cd51b8e49aa091"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 660992,
-      "sha256": "8cda2dbc35ce6ebec1751fc746e58758b2586ae464c637827a1b70a583eb7ade"
+      "size": 876544,
+      "sha256": "93ca4fc1d8e2c0b0f5400228689f5d5287da3df47f590f4b913a2633a3183bec"
     }
   ],
   "launcher": {
     "version": "1.2.1",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 514048,
-    "sha256": "90d83aa9226633674219b7167f071a5b356575beda49dd8cfd791e0030e59dff"
+    "sha256": "c3ce816031388f1b8d36c371c6234d4deeb0f8273ecbd703b51b0a3dc917e7b8"
   }
 }

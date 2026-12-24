@@ -1,0 +1,33 @@
+<Prefab>
+ <!-- Made by Design/style/quest.py: the health of the captain of the raiders, and the mark above his head. -->
+ <Window>
+  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+   <Children>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="428" SuggestedHeight="58" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="46" IsOpen="@IsShown" Slide="0" Rise="-30">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#0B0E13C8"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" MarginTop="3" Brush="GameMenu.Text" Brush.FontSize="23" Brush.FontColor="#FFEFD0FF" Brush.TextHorizontalAlignment="Center" Text="@NameText"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="382" SuggestedHeight="14" HorizontalAlignment="Center" MarginTop="34">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="1" MarginRight="1" MarginTop="1" MarginBottom="1" Sprite="BlankWhiteSquare_9" Color="#1A0F0EFF"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@Bar" HorizontalAlignment="Left" MarginLeft="1" MarginTop="1" MarginBottom="1" Sprite="BlankWhiteSquare_9" Color="#B0322BFF"/>
+       </Children>
+      </Widget>
+     </Children>
+    </SoftShowWidget>
+    <SoftFloatWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="44" SuggestedHeight="52" HorizontalAlignment="Left" VerticalAlignment="Top" At="@Position" Light="@Alpha">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\dot" Color="#7E1D18F0"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\mark_ring" Color="#A98D5CFF"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="32" SuggestedHeight="24" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="CalradiaSoft\icon_skull" Color="#FFEFD0FF"/>
+       </Children>
+      </Widget>
+     </Children>
+    </SoftFloatWidget>
+   </Children>
+  </Widget>
+ </Window>
+</Prefab>

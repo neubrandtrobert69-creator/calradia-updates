@@ -1,0 +1,31 @@
+<Prefab>
+ <!-- Made by Design/style/quest.py: one line under the bar at the top of a battle. -->
+ <Window>
+  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+   <Children>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="640" SuggestedHeight="38" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="48" IsOpen="@IsHigh" Slide="0" Rise="-20">
+     <Children>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" HorizontalFlip="true" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#0B0E13E0"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#0B0E13E0"/>
+       </Children>
+      </ListPanel>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="22" Brush.FontColor="#FFEFD0FF" Brush.TextHorizontalAlignment="Center" Text="@NoteText"/>
+     </Children>
+    </SoftShowWidget>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="640" SuggestedHeight="38" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="110" IsOpen="@IsLow" Slide="0" Rise="-20">
+     <Children>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" HorizontalFlip="true" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#0B0E13E0"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#0B0E13E0"/>
+       </Children>
+      </ListPanel>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="22" Brush.FontColor="#FFEFD0FF" Brush.TextHorizontalAlignment="Center" Text="@NoteText"/>
+     </Children>
+    </SoftShowWidget>
+   </Children>
+  </Widget>
+ </Window>
+</Prefab>

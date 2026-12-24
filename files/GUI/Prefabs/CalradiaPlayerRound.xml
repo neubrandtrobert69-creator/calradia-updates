@@ -96,6 +96,41 @@
       <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="60" SuggestedHeight="22" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="116" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="18" Brush.FontColor="#C3CBD3FF" Brush.TextHorizontalAlignment="Center" Text="@SecondsText"/>
      </Children>
     </SoftShowWidget>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="620" SuggestedHeight="176" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="70" IsOpen="@IsAsked" Rise="-20" Seconds="0.3">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.55"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Top" PositionYOffset="-6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Bottom" PositionYOffset="6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="32" MarginTop="12" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="28" Brush.FontColor="#D8C49AFF" Brush.TextHorizontalAlignment="Center" Text="@AskTitle"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26" MarginTop="47" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="20" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Center" Text="@AskText"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26" MarginTop="73" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="20" Brush.FontColor="#C3CBD3FF" Brush.TextHorizontalAlignment="Center" Text="@AskMore"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="380" SuggestedHeight="40" IsVisible="@CanAnswer" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="103">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="190" SuggestedHeight="40" HorizontalAlignment="Left">
+         <Children>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-2" KeyID="@YesId"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="23" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Center" Text="Yes"/>
+           </Children>
+          </ListPanel>
+         </Children>
+        </Widget>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="190" SuggestedHeight="40" HorizontalAlignment="Right">
+         <Children>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-2" KeyID="@NoId"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="23" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Center" Text="No"/>
+           </Children>
+          </ListPanel>
+         </Children>
+        </Widget>
+       </Children>
+      </Widget>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="60" SuggestedHeight="22" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="147" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="18" Brush.FontColor="#C3CBD3FF" Brush.TextHorizontalAlignment="Center" Text="@SecondsText"/>
+     </Children>
+    </SoftShowWidget>
     <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsOpen="@IsGearOpen" Seconds="0.25">
      <Children>
       <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#05070AFF" AlphaFactor="0.45"/>

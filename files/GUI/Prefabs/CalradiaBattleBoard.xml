@@ -38,12 +38,6 @@
        <Children>
         <InputKeyVisualWidget DoNotAcceptEvents="true" DataSource="{BoardKey}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="36" SuggestedHeight="36" VerticalAlignment="Center" KeyID="@KeyID"/>
         <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="8" MarginRight="24" Brush="EncounterTextBrush" Brush.FontSize="19" Brush.FontColor="#B9B4AAFF" Brush.TextHorizontalAlignment="Left" Text="@BoardKeyText"/>
-        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" IsVisible="@CanHurry">
-         <Children>
-          <InputKeyVisualWidget DoNotAcceptEvents="true" DataSource="{HurryKey}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="36" SuggestedHeight="36" VerticalAlignment="Center" KeyID="@KeyID"/>
-          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="8" MarginRight="24" Brush="EncounterTextBrush" Brush.FontSize="19" Brush.FontColor="#B9B4AAFF" Brush.TextHorizontalAlignment="Left" Text="@HurryText"/>
-         </Children>
-        </ListPanel>
        </Children>
       </ListPanel>
      </Children>
@@ -291,15 +285,6 @@
         <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="200" SuggestedHeight="46" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="24" MarginBottom="10" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Left" Text="@TimeText"/>
         <ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="12" StackLayout.LayoutMethod="HorizontalLeftToRight">
          <Children>
-          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="200" SuggestedHeight="46" MarginLeft="8" MarginRight="8" DoNotPassEventsToChildren="true" Brush="Calradia.Soft.Button" Command.Click="ExecuteHurry" IsVisible="@CanHurry" UpdateChildrenStates="true" ButtonType="Toggle" IsSelected="@Hurries">
-           <Children>
-            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn" Color="#0B0E13FF" AlphaFactor="0.88"/>
-            <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn" Color="#B98F4FFF" Strength="0.5"/>
-            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn_line" Color="#B98F4FFF" AlphaFactor="0.85"/>
-            <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn_line" Color="#FFE9C4FF" Strength="1"/>
-            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="21" Brush.FontColor="#F0E6D2FF" Text="@HurryText"/>
-           </Children>
-          </ButtonWidget>
           <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="200" SuggestedHeight="46" MarginLeft="8" MarginRight="8" DoNotPassEventsToChildren="true" Brush="Calradia.Soft.Button" Command.Click="ExecuteQuit" IsVisible="@CanQuit" UpdateChildrenStates="true">
            <Children>
             <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn" Color="#0B0E13FF" AlphaFactor="0.88"/>
