@@ -1,0 +1,49 @@
+<Prefab>
+ <!-- Made by Design/style/quest.py: the first player beaten by another player in each round. -->
+ <Window>
+  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+   <Children>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="660" SuggestedHeight="84" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="94" IsOpen="@IsOpen">
+     <Children>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" HorizontalFlip="true" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#0B0E13E8"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#0B0E13E8"/>
+       </Children>
+      </ListPanel>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Top" Sprite="CalradiaSoft\line" Color="#A98D5CFF" AlphaFactor="1"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="CalradiaSoft\line" Color="#A98D5CFF" AlphaFactor="1"/>
+      <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="235" SuggestedHeight="78" HorizontalAlignment="Left" VerticalAlignment="Center" IsOpen="@IsOpen" Slide="-140" Seconds="0.5">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="88" SuggestedHeight="64" HorizontalAlignment="Right" VerticalAlignment="Center" MarginRight="8">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="@KillerColour"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" Sprite="BlankWhiteSquare_9" Color="#191D24FF"/>
+          <ImageIdentifierWidget DoNotAcceptEvents="true" DataSource="{KillerFace}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+         </Children>
+        </Widget>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginRight="106" Brush.TextVerticalAlignment="Center" Brush="GameMenu.Text" Brush.FontSize="21" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" Text="@KillerName"/>
+       </Children>
+      </SoftShowWidget>
+      <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="235" SuggestedHeight="78" HorizontalAlignment="Right" VerticalAlignment="Center" IsOpen="@IsOpen" Slide="140" Seconds="0.5">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="88" SuggestedHeight="64" HorizontalAlignment="Left" VerticalAlignment="Center" MarginLeft="8">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="@VictimColour"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" Sprite="BlankWhiteSquare_9" Color="#191D24FF"/>
+          <ImageIdentifierWidget DoNotAcceptEvents="true" DataSource="{VictimFace}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" IsVisible="@IsBeaten" Sprite="BlankWhiteSquare_9" Color="#0B0E13FF" AlphaFactor="0.55"/>
+          <SoftFlashWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#B0322BFF" Strength="0.9" Value="@Beat"/>
+         </Children>
+        </Widget>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="106" Brush.TextVerticalAlignment="Center" Brush="GameMenu.Text" Brush.FontSize="21" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Left" Text="@VictimName"/>
+       </Children>
+      </SoftShowWidget>
+      <SoftBeatWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="76" SuggestedHeight="76" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="CalradiaSoft\ring" Color="#B0322BFF" IsWave="true" Grow="2.4" Value="@Beat"/>
+      <SoftBeatWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="68" SuggestedHeight="51" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="CalradiaSoft\icon_skull" Color="#FFEFD0FF" Grow="2.2" Value="@Beat"/>
+     </Children>
+    </SoftShowWidget>
+   </Children>
+  </Widget>
+ </Window>
+</Prefab>

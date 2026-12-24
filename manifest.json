@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.12",
-  "released": "2026-12-24T19:11:47Z",
-  "notes": "The map shows which soldiers another player really has",
+  "version": "0.9.13",
+  "released": "2026-12-24T20:04:33Z",
+  "notes": "In battles: round markers above your own soldiers, the battle time and your ping in the upper corners. 6 minutes after a hero falls everybody goes back to the start and the hero stands up again. The first player beaten by another player in each round is shown below the score.",
   "server": "https://choosing-accountability-provincial-butter.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -25,8 +25,13 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleBoard.xml",
-      "size": 40603,
-      "sha256": "a8f2a15cabdc387c4a5e52a31fcafb1e7e2e6ed8700c3c75e91ede109d267393"
+      "size": 41137,
+      "sha256": "3eda530213267ef949a7f7a3a3dfd433f06d4f1ad444f0e5646c0317e041a779"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaBattleCorners.xml",
+      "size": 2622,
+      "sha256": "544cd72c384d1ab5ebd5252f94d32ddd0c718b5c966f22c81e4532d15c81a412"
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleIcons.xml",
@@ -72,6 +77,11 @@
       "path": "GUI/Prefabs/CalradiaClanPage.xml",
       "size": 7369,
       "sha256": "ee2d56220ce03225c65e719aa16b3b20db210a8eea473ed91bca727529a7c9c3"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaFirstKill.xml",
+      "size": 5688,
+      "sha256": "08a88918632a7ec05487f209114a292668fa56121b20410da61c8ddd14dc4fc6"
     },
     {
       "path": "GUI/Prefabs/CalradiaGroup.xml",
@@ -171,18 +181,18 @@
     {
       "path": "SubModule.xml",
       "size": 1325,
-      "sha256": "4f0f4c51a778766e8dabfd4295878314b8f56d01055cfe31ce4d65585acc7fab"
+      "sha256": "21416e9ea1dc6150527e5a4833f93bc236a7247db0b680b24710f1d0f886cba0"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 1006080,
-      "sha256": "24c7277f62769deda6fc78ed025789caca48d7812ad5925e0a7eea8fcb08306d"
+      "size": 1022464,
+      "sha256": "f92b82618b4ec94037c94b169b9a9d2767262ecb31f253739e23c7b4fb793f1b"
     }
   ],
   "launcher": {
     "version": "1.2.1",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 514560,
-    "sha256": "614949b589d840b7e7a54afb08f851a4c39ff466ccf5b61f2565ca83faf1d8b9"
+    "sha256": "e4fff953795cfb0a1d2ef104d7d3b65fe80cb5b605dc3ed143e2cc7b3fa57527"
   }
 }

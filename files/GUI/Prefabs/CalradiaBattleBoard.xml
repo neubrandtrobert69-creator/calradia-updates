@@ -82,6 +82,7 @@
                 <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="@Colour"/>
                 <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" Sprite="BlankWhiteSquare_9" Color="#191D24FF"/>
                 <ImageIdentifierWidget DoNotAcceptEvents="true" DataSource="{Visual}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" IsVisible="@IsDown" Sprite="BlankWhiteSquare_9" Color="#0B0E13FF" AlphaFactor="0.55"/>
                 <SoftFlashWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#B0322BFF" Strength="0.55" Value="@Men"/>
                 <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="36" SuggestedHeight="20" HorizontalAlignment="Right" MarginLeft="2" MarginRight="2" MarginTop="2" Sprite="BlankWhiteSquare_9" Color="#0B0E13D0" IsVisible="@ShowsMen">
                  <Children>
@@ -114,6 +115,7 @@
                 <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="@Colour"/>
                 <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" Sprite="BlankWhiteSquare_9" Color="#191D24FF"/>
                 <ImageIdentifierWidget DoNotAcceptEvents="true" DataSource="{Visual}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" IsVisible="@IsDown" Sprite="BlankWhiteSquare_9" Color="#0B0E13FF" AlphaFactor="0.55"/>
                 <SoftFlashWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#B0322BFF" Strength="0.55" Value="@Men"/>
                 <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="36" SuggestedHeight="20" HorizontalAlignment="Left" MarginLeft="2" MarginRight="2" MarginTop="2" Sprite="BlankWhiteSquare_9" Color="#0B0E13D0" IsVisible="@ShowsMen">
                  <Children>
