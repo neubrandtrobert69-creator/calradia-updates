@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.5",
-  "released": "2026-12-24T05:00:49Z",
-  "notes": "New menus in towns and villages: Enter town, Enter the village, Enter clan hall (opens later); no more shop, smithy and hostile action there",
+  "version": "0.9.6",
+  "released": "2026-12-24T05:33:59Z",
+  "notes": "Safe zones around towns, 30 seconds of cooldown after a battle, smaller window before a battle",
   "server": "https://favourite-issues-nashville-republic.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -40,8 +40,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleWait.xml",
-      "size": 14440,
-      "sha256": "5c91ef61862728cdaa139787a127d2a6b5c5017695e9728746a3ba3241bd0927"
+      "size": 14426,
+      "sha256": "de4ca5132d577a09d715a2696915e6120c6690fff2dbe536351b68dcfc153ed1"
     },
     {
       "path": "GUI/Prefabs/CalradiaCaptain.xml",
@@ -156,18 +156,18 @@
     {
       "path": "SubModule.xml",
       "size": 815,
-      "sha256": "56b7248f984b82dad3fb0a9427577e32f67c627e2f3d28a81a0bf7b2745a2761"
+      "sha256": "d4b0c32d381cdd1b57e54d236c47dc7eaacb042526b38126aeb8d63e087a7518"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 882176,
-      "sha256": "dc3054cf63cf1aaf04b3af8f17ccd2ed9631742f64c1fffd80ff949a8013a109"
+      "size": 885248,
+      "sha256": "11b0ee2c9f361ad9907bff2474e07c759f9ff6e1d1b914fcfa134824f719f65d"
     }
   ],
   "launcher": {
     "version": "1.2.1",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 514048,
-    "sha256": "7e8b7f4fbbc8f4e0a164147ebd40d17135a1f42a97f1a745634ab9d5c7e01875"
+    "sha256": "424e644a90897b09c9dd222d6a71945c8dc3f807b053a487cb016ec0218943b4"
   }
 }
