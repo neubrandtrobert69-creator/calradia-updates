@@ -1,0 +1,183 @@
+<Prefab>
+ <!-- Made by Design/style/furnish.py: furnishing the clan hall. -->
+ <Window>
+  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+   <Children>
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsOn">
+     <Children>
+      <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="8" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="CalradiaSoft\dot" Color="#000000FF" AlphaFactor="0.55"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="5" SuggestedHeight="5" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="CalradiaSoft\dot" Color="#FFFFFFFF" AlphaFactor="0.9"/>
+      <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="600" SuggestedHeight="34" HorizontalAlignment="Center" VerticalAlignment="Center" PositionYOffset="44" IsOpen="@HasPiece" Seconds="0.12">
+       <Children>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="25" Brush.FontColor="#D8C49AFF" Brush.TextHorizontalAlignment="Center" Text="@PieceName"/>
+       </Children>
+      </SoftShowWidget>
+      <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="764" SuggestedHeight="148" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="34" IsOpen="@HasBag" Seconds="0.2" Rise="12">
+       <Children>
+        <ListPanel DoNotAcceptEvents="true" DataSource="{Slots}" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" StackLayout.LayoutMethod="HorizontalLeftToRight">
+         <ItemTemplate>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="104" SuggestedHeight="148" MarginLeft="5" MarginRight="5">
+           <Children>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="104" SuggestedHeight="104" VerticalAlignment="Bottom">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.45"/>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsUsed">
+               <Children>
+                <ImageIdentifierWidget DataSource="{Picture}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="6" MarginRight="6" MarginTop="14" MarginBottom="14" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsBox" ClipContents="true">
+                 <Children>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="24" SuggestedHeight="24" HorizontalAlignment="Right" VerticalAlignment="Top" PositionXOffset="12" PositionYOffset="-12" PivotX="0.5" PivotY="0.5" Rotation="45" Sprite="BlankWhiteSquare_9" Color="#E08A2EFF"/>
+                 </Children>
+                </Widget>
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="60" SuggestedHeight="24" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginRight="8" MarginBottom="3" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="20" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Right" Text="@CountText"/>
+               </Children>
+              </Widget>
+              <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsOpen="@IsChosen" Seconds="0.12">
+               <Children>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#D8C49AFF" AlphaFactor="0.1"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" HorizontalAlignment="Right" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF"/>
+               </Children>
+              </SoftShowWidget>
+             </Children>
+            </Widget>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="420" SuggestedHeight="34" HorizontalAlignment="Center" VerticalAlignment="Top" IsVisible="@IsChosen">
+             <Children>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="25" Brush.FontColor="#D8C49AFF" Brush.TextHorizontalAlignment="Center" Text="@NameText"/>
+             </Children>
+            </Widget>
+           </Children>
+          </Widget>
+         </ItemTemplate>
+        </ListPanel>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="104" HorizontalAlignment="Left" VerticalAlignment="Bottom" IsVisible="@HasBefore" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="30" Brush.FontColor="#C3CBD3FF" Brush.TextHorizontalAlignment="Center" Text="&lt;"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="104" HorizontalAlignment="Right" VerticalAlignment="Bottom" IsVisible="@HasAfter" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="30" Brush.FontColor="#C3CBD3FF" Brush.TextHorizontalAlignment="Center" Text="&gt;"/>
+       </Children>
+      </SoftShowWidget>
+      <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="700" SuggestedHeight="40" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="70" IsOpen="@IsEmpty" Seconds="0.2">
+       <Children>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="24" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Center" Text="There is no furniture in your bag."/>
+       </Children>
+      </SoftShowWidget>
+      <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" SuggestedWidth="520" HeightSizePolicy="Fixed" SuggestedHeight="200" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="46" MarginBottom="250" IsOpen="@IsPlacing" Seconds="0.15">
+       <Children>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Bottom" StackLayout.LayoutMethod="VerticalTopToBottom">
+         <Children>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" IsVisible="@HasBag" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-6" KeyID="LeftMouseButton"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="6" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Left" Text="Place"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" IsVisible="@HasBag" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-6" KeyID="MiddleMouseButton"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="6" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Left" Text="Next piece"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" IsVisible="@CanTurn" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-6" KeyID="Q"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="6" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Left" Text="Rotate (with Alt the other way)"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-6" KeyID="RightMouseButton"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="6" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Left" Text="Switch to selection mode"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-6" KeyID="Escape"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="6" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Left" Text="Exit"/>
+           </Children>
+          </ListPanel>
+         </Children>
+        </ListPanel>
+       </Children>
+      </SoftShowWidget>
+      <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" SuggestedWidth="520" HeightSizePolicy="Fixed" SuggestedHeight="200" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="46" MarginBottom="250" IsOpen="@IsChoosing" Seconds="0.15">
+       <Children>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Bottom" StackLayout.LayoutMethod="VerticalTopToBottom">
+         <Children>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" IsVisible="@HasPiece" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-6" KeyID="LeftMouseButton"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="6" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Left" Text="Move this piece"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" IsVisible="@HasPiece" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-6" KeyID="T"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="6" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Left" Text="Take it back into the bag"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-6" KeyID="RightMouseButton"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="6" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Left" Text="Switch to placing mode"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-6" KeyID="Escape"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="6" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Left" Text="Exit"/>
+           </Children>
+          </ListPanel>
+         </Children>
+        </ListPanel>
+       </Children>
+      </SoftShowWidget>
+      <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" SuggestedWidth="520" HeightSizePolicy="Fixed" SuggestedHeight="200" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="46" MarginBottom="250" IsOpen="@IsMoving" Seconds="0.15">
+       <Children>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Bottom" StackLayout.LayoutMethod="VerticalTopToBottom">
+         <Children>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-6" KeyID="LeftMouseButton"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="6" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Left" Text="Put it here"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" IsVisible="@CanTurn" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-6" KeyID="Q"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="6" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Left" Text="Rotate (with Alt the other way)"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-6" KeyID="RightMouseButton"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="6" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Left" Text="Leave it where it was"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-6" KeyID="Escape"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="6" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Left" Text="Exit"/>
+           </Children>
+          </ListPanel>
+         </Children>
+        </ListPanel>
+       </Children>
+      </SoftShowWidget>
+     </Children>
+    </Widget>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="700" SuggestedHeight="64" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="96" IsOpen="@CanOpen" Seconds="0.15" Rise="4">
+     <Children>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="27" Brush.FontColor="#E8E8E8FF" Brush.TextHorizontalAlignment="Center" Text="@BoxName"/>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="34" HorizontalAlignment="Center" VerticalAlignment="Bottom" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="44" SuggestedHeight="44" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-2" KeyID="@KeyId"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#C9B286FF" Brush.TextHorizontalAlignment="Center" Text="Open"/>
+       </Children>
+      </ListPanel>
+     </Children>
+    </SoftShowWidget>
+   </Children>
+  </Widget>
+ </Window>
+</Prefab>

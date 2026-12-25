@@ -184,16 +184,16 @@
         </Widget>
         <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsRanksShown">
          <Children>
-          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="1220" StackLayout.LayoutMethod="VerticalTopToBottom" HorizontalAlignment="Center" VerticalAlignment="Center" MarginBottom="40">
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="1400" StackLayout.LayoutMethod="VerticalTopToBottom" HorizontalAlignment="Center" VerticalAlignment="Center" MarginBottom="40">
            <Children>
             <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="24" Brush.FontColor="#D8CFC0FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@RanksText"/>
             <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="4" MarginTop="10" MarginBottom="18" Sprite="Clan\divider_mid"/>
-            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="64" StackLayout.LayoutMethod="HorizontalLeftToRight">
+            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="78" StackLayout.LayoutMethod="HorizontalLeftToRight">
              <Children>
-              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="370"/>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="338"/>
               <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" DataSource="{RightNames}">
                <ItemTemplate>
-                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="210" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="22" Brush.FontColor="#E1BE8FFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@Text"/>
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="110" MarginLeft="3" MarginRight="3" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="18" Brush.FontColor="#E1BE8FFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@Text"/>
                </ItemTemplate>
               </ListPanel>
              </Children>
@@ -205,11 +205,11 @@
                 <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.22"/>
                 <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
                  <Children>
-                  <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="290" MarginLeft="30" Brush="Clan.TabControl.Text" Brush.FontSize="28" Brush.FontColor="#E1BE8FFF" Brush.TextHorizontalAlignment="Left" Text="@Name"/>
+                  <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="262" MarginLeft="26" Brush="Clan.TabControl.Text" Brush.FontSize="28" Brush.FontColor="#E1BE8FFF" Brush.TextHorizontalAlignment="Left" Text="@Name"/>
                   <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="50" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="24" Brush.FontColor="#9A9284FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@CountText"/>
                   <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" DataSource="{Boxes}">
                    <ItemTemplate>
-                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="210">
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="110" MarginLeft="3" MarginRight="3">
                      <Children>
                       <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center" VerticalAlignment="Center" DoNotPassEventsToChildren="true" Brush="SPOptions.Checkbox.Empty.Button" Command.Click="ExecuteToggle" IsEnabled="@CanChange">
                        <Children>

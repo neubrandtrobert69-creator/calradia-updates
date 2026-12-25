@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.13",
-  "released": "2026-12-24T20:04:33Z",
-  "notes": "In battles: round markers above your own soldiers, the battle time and your ping in the upper corners. 6 minutes after a hero falls everybody goes back to the start and the hero stands up again. The first player beaten by another player in each round is shown below the score.",
+  "version": "0.9.14",
+  "released": "2026-12-25T01:28:27Z",
+  "notes": "New in clan halls: steward, furniture, boxes, treasury, clan levels and clan banners (the halls open later). Encyclopedia without computer clans and heroes, banner preview, softer windows.",
   "server": "https://choosing-accountability-provincial-butter.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -22,6 +22,11 @@
       "path": "GUI/Brushes/CalradiaOnline.xml",
       "size": 7790,
       "sha256": "d2effd53577044ff27335f8c8fd467759ca93710e7caf5e9894bfe5774947bf2"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaBanner.xml",
+      "size": 45214,
+      "sha256": "fc80b8860f632921e7230d3bed765563250a3e686b00ee7aaf386fdca4be879c"
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleBoard.xml",
@@ -70,18 +75,23 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaClan.xml",
-      "size": 33226,
-      "sha256": "aba627991e9b5023d0afb4191c3eba9b0d44c124b329441147020bb28bfdc16a"
+      "size": 33288,
+      "sha256": "9ff6cd4a5b7ec64c21d010de2da6312561203cd1015319d866e9f74ed35cd1b9"
     },
     {
       "path": "GUI/Prefabs/CalradiaClanPage.xml",
-      "size": 7369,
-      "sha256": "ee2d56220ce03225c65e719aa16b3b20db210a8eea473ed91bca727529a7c9c3"
+      "size": 7683,
+      "sha256": "a7119375ea852566b672c38aae79bcda35872622d74befdc74061d27a624c14d"
     },
     {
       "path": "GUI/Prefabs/CalradiaFirstKill.xml",
       "size": 5688,
       "sha256": "08a88918632a7ec05487f209114a292668fa56121b20410da61c8ddd14dc4fc6"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaFurnish.xml",
+      "size": 20973,
+      "sha256": "f52f001c55a139539bddb7cb7a326fca7deb700060bb0f84b48f9f5c65baa16e"
     },
     {
       "path": "GUI/Prefabs/CalradiaGroup.xml",
@@ -105,8 +115,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaPlayerPage.xml",
-      "size": 5708,
-      "sha256": "8d47dbe545914c04dc4fe74ba8345f12bec9442dab62bd24bb336a3172a6cb94"
+      "size": 5161,
+      "sha256": "17a2ebb89b309ddf30e38afe37846a23ceae9b771cdf1c2d813ac8fe17973ee5"
     },
     {
       "path": "GUI/Prefabs/CalradiaPlayerRound.xml",
@@ -122,6 +132,11 @@
       "path": "GUI/Prefabs/CalradiaSidesBar.xml",
       "size": 12208,
       "sha256": "e2b362a519f4e9d4e5a91b2f84fdf8f37f62859be634334bad7810f760d4e7be"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaSteward.xml",
+      "size": 74028,
+      "sha256": "bc88431d0b94a08acb301e7a2997cbb6ac2689935af6acde289cd8a9975ddfe4"
     },
     {
       "path": "GUI/Prefabs/CalradiaTalk.xml",
@@ -160,13 +175,13 @@
     },
     {
       "path": "GUI/Soft/soft.png",
-      "size": 232842,
-      "sha256": "ddc1b2a3db55318f6c45c6f861ba8540f7f8bc84ec35708cd2923add6ab18ace"
+      "size": 255728,
+      "sha256": "41c9cf618f143ab88b00af49cd7f4565f5a1f8389b8b61427393adbd5539b259"
     },
     {
       "path": "GUI/Soft/soft.txt",
-      "size": 1458,
-      "sha256": "d09ee380c8d639bdb754b0574e2643524f0162f31557f6e98aba67d72db820d5"
+      "size": 1497,
+      "sha256": "d2ecc56afabb5461c3065e5fa8ec9ecb1ce4d3d17aa53530ac6030ba5b80e575"
     },
     {
       "path": "ModuleData/banner_parts.xml",
@@ -181,18 +196,18 @@
     {
       "path": "SubModule.xml",
       "size": 1325,
-      "sha256": "21416e9ea1dc6150527e5a4833f93bc236a7247db0b680b24710f1d0f886cba0"
+      "sha256": "5341732f01d08fd80a20f88eadb777c0ace37d2f32cbf838bf71283b2dfb1d7d"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 1022464,
-      "sha256": "f92b82618b4ec94037c94b169b9a9d2767262ecb31f253739e23c7b4fb793f1b"
+      "size": 1157632,
+      "sha256": "e97ca9733965f1d118c1e070e3cb3b429ec066016027d10b3f1fdcbdc0d51b33"
     }
   ],
   "launcher": {
     "version": "1.2.1",
     "path": "launcher/CalradiaOnlineLauncher.exe",
-    "size": 514560,
-    "sha256": "e4fff953795cfb0a1d2ef104d7d3b65fe80cb5b605dc3ed143e2cc7b3fa57527"
+    "size": 537088,
+    "sha256": "059e66fb8d1b25a010ac6dc94244384ae78495fa23d400da76495d395b03f42e"
   }
 }

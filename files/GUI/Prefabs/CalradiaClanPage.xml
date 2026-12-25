@@ -28,6 +28,7 @@
           <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" Id="List" MarginLeft="30" MarginRight="40">
            <Children>
             <EncyclopediaDivider Id="FactsLine" MarginTop="25" Parameter.Title="@InfoText" Parameter.ItemList="..\Facts"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginLeft="15" MarginRight="15" MarginTop="14" IsVisible="@HasDescription" Brush="Encyclopedia.SubPage.Info.Text" Text="@DescriptionText" Brush.TextHorizontalAlignment="Left" Brush.FontSize="24"/>
             <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" Id="Facts" DataSource="{Facts}" MarginTop="10">
              <ItemTemplate>
               <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="36">
