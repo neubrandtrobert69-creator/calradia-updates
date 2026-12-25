@@ -5,9 +5,13 @@
       <Children>
         <Widget DataSource="{Icons}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
           <ItemTemplate>
-            <MapEventVisualItemWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" Position="@Position" IsVisibleOnMap="@IsVisibleOnMap">
+            <MapEventVisualItemWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" Position="@Position" IsVisibleOnMap="@IsVisibleOnMap">
               <Children>
-                <MapEventVisualBrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="80" SuggestedHeight="59" HorizontalAlignment="Center" VerticalAlignment="Top" Brush="MapEvent.Visual.Brush" MapEventType="@EventType" />
+                <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="80" SuggestedHeight="59" HorizontalAlignment="Center" VerticalAlignment="Top" IsEnabled="@CanWatch" Command.Click="ExecuteWatch" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint">
+                  <Children>
+                    <MapEventVisualBrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="80" SuggestedHeight="59" HorizontalAlignment="Center" VerticalAlignment="Top" Brush="MapEvent.Visual.Brush" MapEventType="@EventType" />
+                  </Children>
+                </ButtonWidget>
               </Children>
             </MapEventVisualItemWidget>
           </ItemTemplate>

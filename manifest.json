@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.14",
-  "released": "2026-12-25T01:28:27Z",
-  "notes": "New in clan halls: steward, furniture, boxes, treasury, clan levels and clan banners (the halls open later). Encyclopedia without computer clans and heroes, banner preview, softer windows.",
+  "version": "0.9.15",
+  "released": "2026-12-25T03:51:37Z",
+  "notes": "Battles between players: javelins, shields, horses and soldiers now match much better on all screens, and a short loss of connection is handled better. New: click the crossed swords on the map to watch a battle (after the next restart of the world server).",
   "server": "https://choosing-accountability-provincial-butter.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -30,8 +30,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleBoard.xml",
-      "size": 41137,
-      "sha256": "3eda530213267ef949a7f7a3a3dfd433f06d4f1ad444f0e5646c0317e041a779"
+      "size": 41166,
+      "sha256": "7d4cdf67004b923ed2d71a67bf542fad27d34971eaa19e536a529c725cef356e"
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleCorners.xml",
@@ -40,8 +40,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleIcons.xml",
-      "size": 1017,
-      "sha256": "537d26e441d35c845525068559daea06ebd3d631b8cc06bbeb7e6a9ee88093fd"
+      "size": 1417,
+      "sha256": "6ef1f71d31f57e64f82f3d2d3738bb15b71db90da362a501ad9f49ec62a8897f"
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleNote.xml",
@@ -196,18 +196,18 @@
     {
       "path": "SubModule.xml",
       "size": 1325,
-      "sha256": "5341732f01d08fd80a20f88eadb777c0ace37d2f32cbf838bf71283b2dfb1d7d"
+      "sha256": "2e7813ab1d9446c780df792d871e29fb5895b08478bb583c394767ceb33e32dc"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 1157632,
-      "sha256": "e97ca9733965f1d118c1e070e3cb3b429ec066016027d10b3f1fdcbdc0d51b33"
+      "size": 1201664,
+      "sha256": "fab6f72b6ad59cad8323ddc8d048f71803cd794f85d9b71993f8a53f55a9b7f2"
     }
   ],
   "launcher": {
     "version": "1.2.1",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 537088,
-    "sha256": "059e66fb8d1b25a010ac6dc94244384ae78495fa23d400da76495d395b03f42e"
+    "sha256": "0555e15a52c4c705bc2b3cbf9aec9cec7d6610dbda58a01102004cb40b93c7af"
   }
 }

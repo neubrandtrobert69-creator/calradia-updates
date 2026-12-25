@@ -34,7 +34,7 @@
     </SoftShowWidget>
     <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="44" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="36" IsOpen="@ShowsKeys" Rise="20">
      <Children>
-      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" StackLayout.LayoutMethod="HorizontalLeftToRight">
        <Children>
         <InputKeyVisualWidget DoNotAcceptEvents="true" DataSource="{BoardKey}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="36" SuggestedHeight="36" VerticalAlignment="Center" KeyID="@KeyID"/>
         <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="8" MarginRight="24" Brush="EncounterTextBrush" Brush.FontSize="19" Brush.FontColor="#B9B4AAFF" Brush.TextHorizontalAlignment="Left" Text="@BoardKeyText"/>
