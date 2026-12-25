@@ -5,7 +5,7 @@
   "version": "0.9.16",
   "released": "2026-12-25T20:22:17Z",
   "notes": "Battles between players: orders now reach single groups of soldiers, and a line drawn with the mouse works at any distance. The launcher has a new choice: Battles Classic or New. New battles run on a server instead of a player's PC; until the world server switches them on, every battle is a classic one. Everybody in a battle needs this version.",
-  "server": "https://choosing-accountability-provincial-butter.trycloudflare.com",
+  "server": "https://phrase-workforce-era-chain.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
     "max": "v1.5.7"
