@@ -1,0 +1,37 @@
+<Prefab>
+ <!-- Made by Design/style/jobs.py: working in a village by hand. -->
+ <Window>
+  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+   <Children>
+    <SoftFloatWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="180" SuggestedHeight="62" HorizontalAlignment="Left" VerticalAlignment="Top" At="@Position" Light="@MarkLight">
+     <Children>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="24" Brush="Calradia.Town.Name" Brush.FontSize="21" Brush.FontColor="#F6EEDDFF" Brush.TextHorizontalAlignment="Center" Text="@MarkText"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="20" MarginTop="22" Brush="Calradia.Town.Name" Brush.FontSize="17" Brush.FontColor="#D8C39AFF" Brush.TextHorizontalAlignment="Center" Text="@FarText"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="12" SuggestedHeight="12" HorizontalAlignment="Center" VerticalAlignment="Bottom" Sprite="CalradiaSoft\dot" Color="#A98D5CFF"/>
+     </Children>
+    </SoftFloatWidget>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="420" SuggestedHeight="90" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="120" IsOpen="@HasHint" Seconds="0.12">
+     <Children>
+      <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="300" SuggestedHeight="64" HorizontalAlignment="Center" IsOpen="@IsBite" Seconds="0.12">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-24" MarginRight="-24" MarginTop="-20" MarginBottom="-20" Sprite="CalradiaSoft\big_glow" Color="#E4C893FF" AlphaFactor="0.55"/>
+       </Children>
+      </SoftShowWidget>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="50" HorizontalAlignment="Center" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <InputKeyVisualWidget DoNotAcceptEvents="true" IsVisible="@HasKey" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="50" SuggestedHeight="50" VerticalAlignment="Center" MarginLeft="-11" MarginRight="-3" KeyID="@KeyId" IconsPath="General\InputKeys"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="26" Brush.FontColor="#F3EAD6FF" Brush.TextHorizontalAlignment="Center" Text="@HintText"/>
+       </Children>
+      </ListPanel>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="220" SuggestedHeight="6" HorizontalAlignment="Center" MarginTop="58" IsVisible="@IsCutting">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.6"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@CutWidth" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF"/>
+       </Children>
+      </Widget>
+     </Children>
+    </SoftShowWidget>
+   </Children>
+  </Widget>
+ </Window>
+</Prefab>

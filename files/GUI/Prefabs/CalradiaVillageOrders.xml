@@ -1,0 +1,28 @@
+<Prefab>
+ <!-- Made by Design/style/jobs.py: the ten best orders on the page of a village. -->
+ <Window>
+  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+   <Children>
+    <SoftFloatWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="690" SuggestedHeight="410" HorizontalAlignment="Left" VerticalAlignment="Top" At="@Position" Light="@Light">
+     <Children>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" Brush="Encyclopedia.SubPage.Header.Text" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Brush.FontSize="28" Text="@TitleText"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" MarginTop="44" Sprite="BlankWhiteSquare_9" Color="#EED4A9FF" AlphaFactor="0.25"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" MarginTop="54" IsVisible="@IsEmpty" Brush="Encyclopedia.Stat.DefinitionText" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Brush.FontSize="21" Text="@EmptyText"/>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="54" StackLayout.LayoutMethod="VerticalTopToBottom" DataSource="{Best}">
+       <ItemTemplate>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="33">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="40" Brush="Encyclopedia.Stat.DefinitionText" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Brush.FontSize="21" Text="@Place"/>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="230" MarginLeft="44" Brush="Encyclopedia.Stat.DefinitionText" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Brush.FontSize="21" Text="@ItemText"/>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="200" MarginLeft="280" Brush="Encyclopedia.Stat.ValueText" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Brush.FontSize="21" Text="@PriceText"/>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="200" HorizontalAlignment="Right" Brush="Encyclopedia.Stat.ValueText" Brush.TextHorizontalAlignment="Right" Brush.TextVerticalAlignment="Center" Brush.FontSize="21" Text="@WantedText"/>
+         </Children>
+        </Widget>
+       </ItemTemplate>
+      </ListPanel>
+     </Children>
+    </SoftFloatWidget>
+   </Children>
+  </Widget>
+ </Window>
+</Prefab>
