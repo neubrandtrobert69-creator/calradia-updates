@@ -27,6 +27,29 @@
          <Children>
           <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" Id="List" MarginLeft="30" MarginRight="40">
            <Children>
+            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="HorizontalLeftToRight" HorizontalAlignment="Center" MarginTop="26" IsVisible="@HasChoices" DataSource="{Choices}">
+             <ItemTemplate>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" MarginLeft="3" MarginRight="3">
+               <Children>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="316" SuggestedHeight="54">
+                 <Children>
+                  <ButtonWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsKind" IsEnabled="@IsPossible" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Popup.Done.Button" Command.Click="ExecuteDo">
+                   <Children>
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Popup.Button.Text" Brush.FontSize="18" Text="@Name"/>
+                   </Children>
+                  </ButtonWidget>
+                  <ButtonWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsHostile" IsEnabled="@IsPossible" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Popup.Delete.Button" Command.Click="ExecuteDo">
+                   <Children>
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Popup.Button.Text" Brush.FontSize="18" Text="@Name"/>
+                   </Children>
+                  </ButtonWidget>
+                  <HintWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint" IsEnabled="false"/>
+                 </Children>
+                </Widget>
+               </Children>
+              </Widget>
+             </ItemTemplate>
+            </ListPanel>
             <EncyclopediaDivider Id="FactsLine" MarginTop="25" Parameter.Title="@InfoText" Parameter.ItemList="..\Facts"/>
             <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginLeft="15" MarginRight="15" MarginTop="14" IsVisible="@HasDescription" Brush="Encyclopedia.SubPage.Info.Text" Text="@DescriptionText" Brush.TextHorizontalAlignment="Left" Brush.FontSize="24"/>
             <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" Id="Facts" DataSource="{Facts}" MarginTop="10">

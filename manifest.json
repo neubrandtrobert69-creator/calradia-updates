@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.16",
-  "released": "2026-12-25T20:22:17Z",
-  "notes": "Battles between players: orders now reach single groups of soldiers, and a line drawn with the mouse works at any distance. The launcher has a new choice: Battles Classic or New. New battles run on a server instead of a player's PC; until the world server switches them on, every battle is a classic one. Everybody in a battle needs this version.",
+  "version": "0.9.17",
+  "released": "2026-12-26T00:28:44Z",
+  "notes": "",
   "server": "https://phrase-workforce-era-chain.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -20,8 +20,8 @@
     },
     {
       "path": "GUI/Brushes/CalradiaOnline.xml",
-      "size": 7790,
-      "sha256": "d2effd53577044ff27335f8c8fd467759ca93710e7caf5e9894bfe5774947bf2"
+      "size": 7075,
+      "sha256": "d73525a56bdebb3ef5deca8edcffca6f441787aef70ebbaceb83bae2047d031c"
     },
     {
       "path": "GUI/Prefabs/CalradiaBanner.xml",
@@ -70,18 +70,18 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaChat.xml",
-      "size": 15427,
-      "sha256": "6b72ed8206bf0fd85457b3f6ccf7e5a11bf15d0dbdaed087ac15d531a724ef56"
+      "size": 16777,
+      "sha256": "83ba12cd9248a6b033757bcf28fce59906e5469c2985cc2d9bec934e2835ab44"
     },
     {
       "path": "GUI/Prefabs/CalradiaClan.xml",
-      "size": 33288,
-      "sha256": "9ff6cd4a5b7ec64c21d010de2da6312561203cd1015319d866e9f74ed35cd1b9"
+      "size": 82238,
+      "sha256": "26fec918c063cec54b0ece79e197ed8aba7473a28ac54f441b3047a47683ddaa"
     },
     {
       "path": "GUI/Prefabs/CalradiaClanPage.xml",
-      "size": 7683,
-      "sha256": "a7119375ea852566b672c38aae79bcda35872622d74befdc74061d27a624c14d"
+      "size": 9742,
+      "sha256": "edc5539c1bf4b0c4cbca1f5c2379cb2531d715deab7bb6146d5333ba21d600f2"
     },
     {
       "path": "GUI/Prefabs/CalradiaFirstKill.xml",
@@ -135,8 +135,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaSteward.xml",
-      "size": 74028,
-      "sha256": "bc88431d0b94a08acb301e7a2997cbb6ac2689935af6acde289cd8a9975ddfe4"
+      "size": 81842,
+      "sha256": "3b082286ddef9d51778f85d2b34151a0e9351498e4e2a30c1a3aeec81968c90c"
     },
     {
       "path": "GUI/Prefabs/CalradiaTalk.xml",
@@ -196,18 +196,18 @@
     {
       "path": "SubModule.xml",
       "size": 1325,
-      "sha256": "fadef874317597dc73217519abe23bf14e939f0dd4c4bfdbab3cf465bc74fbef"
+      "sha256": "3ece5b48559b2965d59d54ef322757bb4b3242b52cbb9bda01472aad5a6634d3"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 1245696,
-      "sha256": "5d4a66e36208f954c147083cc0400afbbbd29142eb09402e97ce5d2258f9914d"
+      "size": 1273856,
+      "sha256": "97336a72c1c2aad9df0359744391e72a2fd26ac981c89a694c9adb02be8f00cb"
     }
   ],
   "launcher": {
     "version": "1.3.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 539648,
-    "sha256": "60ae412a7282167695b0f3f24a39caeca07667ef33954d421ce8e38862fe9dce"
+    "sha256": "e60499b4b12e10dd78ae19b90d5732ee3295682ec798bdd8046ebb6192ece8f4"
   }
 }

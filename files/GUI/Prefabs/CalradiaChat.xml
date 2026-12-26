@@ -107,7 +107,18 @@
           <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren">
            <Children>
             <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="2" Brush.GlobalAlphaFactor="@Alpha" IsVisible="@IsPlain" Brush="Calradia.Chat.Line" Brush.FontSize="21" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Left" Text="@Text"/>
-            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="0" Brush.GlobalAlphaFactor="@Alpha" IsVisible="@IsOnStrip" Brush="Calradia.Chat.Strip" Brush.FontSize="21" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Left" Text="@Text"/>
+            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" IsVisible="@IsDonation" StackLayout.LayoutMethod="HorizontalLeftToRight">
+             <Children>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" MarginTop="2" Brush.GlobalAlphaFactor="@Alpha" Brush="Calradia.Chat.Line" Brush.FontSize="21" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Left" Text="@Text"/>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="20" SuggestedHeight="24" VerticalAlignment="Center" MarginLeft="6" MarginRight="6">
+               <Children>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="26" SuggestedHeight="43" HorizontalAlignment="Center" VerticalAlignment="Center" IsVisible="@IsInfluence" AlphaFactor="@Alpha" Sprite="General\Icons\Influence@2x"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="24" SuggestedHeight="24" HorizontalAlignment="Center" VerticalAlignment="Center" IsVisible="@IsGold" AlphaFactor="@Alpha" Sprite="General\Icons\Coin@2x"/>
+               </Children>
+              </Widget>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" MarginTop="2" Brush.GlobalAlphaFactor="@Alpha" Brush="Calradia.Chat.Line" Brush.FontSize="21" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Left" Text="@AfterText"/>
+             </Children>
+            </ListPanel>
            </Children>
           </Widget>
          </ItemTemplate>

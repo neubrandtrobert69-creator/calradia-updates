@@ -88,11 +88,6 @@
   <Brush Name="Calradia.Chat.Line" Font="FiraSansExtraCondensed-Regular" FontSize="21" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
     <Styles><Style Name="Default" FontColor="#E8E8E8FF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" /></Styles>
   </Brush>
-  <!-- the same on a dark strip, for the chat over a window full of text -->
-  <Brush Name="Calradia.Chat.Strip" Font="FiraSansExtraCondensed-Regular" FontSize="21" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
-    <Layers><BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#000000FF" ExtendLeft="8" ExtendRight="8" /></Layers>
-    <Styles><Style Name="Default" FontColor="#E8E8E8FF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" /></Styles>
-  </Brush>
   <Brush Name="Calradia.Town.Clan" Font="Galahad" FontSize="15" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
     <Styles><Style Name="Default" FontColor="#D8C6A0FF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#120C08FF" TextOutlineAmount="0.18" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" /></Styles>
   </Brush>
