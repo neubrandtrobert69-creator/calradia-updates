@@ -24,7 +24,7 @@
             <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="372" DoNotAcceptEvents="true" ClipContents="true">
               <Children>
                 <CharacterTableauWidget DataSource="{Hero}" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="430" HorizontalAlignment="Right" VerticalAlignment="Bottom" BannerCodeText="@BannerCodeText" BodyProperties="@BodyProperties" CharStringId="@CharStringId" EquipmentCode="@EquipmentCode" IsFemale="@IsFemale" MountCreationKey="@MountCreationKey" StanceIndex="@StanceIndex" ArmorColor1="@ArmorColor1" ArmorColor2="@ArmorColor2" Race="@Race" IsEnabled="false" />
-                <ListPanel WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="420" HorizontalAlignment="Left" MarginLeft="30" MarginTop="25" StackLayout.LayoutMethod="VerticalTopToBottom" DoNotAcceptEvents="true">
+                <ListPanel WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="660" HorizontalAlignment="Left" MarginLeft="30" MarginTop="25" StackLayout.LayoutMethod="VerticalTopToBottom" DoNotAcceptEvents="true">
                   <Children>
                     <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Brush="Encyclopedia.SubPage.Header.Text" Brush.TextHorizontalAlignment="Left" Text="@AboutText" />
                     <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" MarginTop="8" MarginBottom="12" Sprite="BlankWhiteSquare_9" Color="#EED4A9FF" AlphaFactor="0.25" />
@@ -32,8 +32,19 @@
                       <ItemTemplate>
                         <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="38">
                           <Children>
-                            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="110" Brush="Encyclopedia.Stat.DefinitionText" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Brush.FontSize="24" Text="@Definition" />
-                            <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="115" Brush="Encyclopedia.Stat.ValueText" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Brush.FontSize="24" Text="@Value" />
+                            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="215" Brush="Encyclopedia.Stat.DefinitionText" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Brush.FontSize="24" Text="@Definition" />
+                            <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="220" Brush="Encyclopedia.Stat.ValueText" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Brush.FontSize="24" Text="@Value" IsVisible="@IsPlain" />
+                            <!-- the clan: its logo and its name lead to its page -->
+                            <ButtonWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="220" DoNotPassEventsToChildren="true" Command.Click="ExecuteLink" IsVisible="@HasLogo">
+                              <Children>
+                                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="27" SuggestedHeight="34" VerticalAlignment="Center">
+                                  <Children>
+                                    <MaskedTextureWidget DataSource="{Logo}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Flat.Tuple.Banner.Small.Hero" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" />
+                                  </Children>
+                                </Widget>
+                                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="37" Brush="Encyclopedia.Stat.ValueText" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Brush.FontColor="#E1BE8FFF" Brush.FontSize="24" Text="@Value" />
+                              </Children>
+                            </ButtonWidget>
                           </Children>
                         </Widget>
                       </ItemTemplate>
