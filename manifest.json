@@ -2,8 +2,8 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.21",
-  "released": "2026-12-26T08:49:58Z",
+  "version": "0.9.22",
+  "released": "2026-12-26T16:06:09Z",
   "notes": "",
   "server": "https://explosion-causes-writing-citation.trycloudflare.com",
   "game": {
@@ -24,14 +24,19 @@
       "sha256": "d73525a56bdebb3ef5deca8edcffca6f441787aef70ebbaceb83bae2047d031c"
     },
     {
+      "path": "GUI/Prefabs/CalradiaArmy.xml",
+      "size": 13906,
+      "sha256": "30c58277550358688df1d8a0ad433132c66f0f889f0fec86a32a4806df493de1"
+    },
+    {
       "path": "GUI/Prefabs/CalradiaBanner.xml",
       "size": 45214,
       "sha256": "fc80b8860f632921e7230d3bed765563250a3e686b00ee7aaf386fdca4be879c"
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleBoard.xml",
-      "size": 42875,
-      "sha256": "35720ce537f78980d5d6384c00d09ad48282fd4ba8eafe785fac0f7d0489c72a"
+      "size": 42859,
+      "sha256": "4b7b3d81001f3aa56b24105023ef20e5aa0a923f8520e1ea40c10291207c8a94"
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleCorners.xml",
@@ -45,13 +50,13 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleNote.xml",
-      "size": 2560,
-      "sha256": "fa3253045ddd7bb0ed9af3966dab33d73e93d233341adddae1cd50d7a8084b26"
+      "size": 3702,
+      "sha256": "320d299f8993a50675d96abbb3013e54f208a77c78a69e46d8302207cb92e8a6"
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleWait.xml",
-      "size": 14426,
-      "sha256": "de4ca5132d577a09d715a2696915e6120c6690fff2dbe536351b68dcfc153ed1"
+      "size": 18866,
+      "sha256": "7c8d69338b2eeda6fb20fdf35795b239f07d526ed1d8b8eb5506b321249b73fa"
     },
     {
       "path": "GUI/Prefabs/CalradiaCaptain.xml",
@@ -104,6 +109,11 @@
       "sha256": "f4bfb7184df79f08f1c82edcebbdea968ee48287df2b1a8ebf01f688d100a4d1"
     },
     {
+      "path": "GUI/Prefabs/CalradiaKingdom.xml",
+      "size": 27568,
+      "sha256": "cc9e3665ff3d46af42f605eccbe880051a56e36d3c30d2faff23384c30b96f0d"
+    },
+    {
       "path": "GUI/Prefabs/CalradiaMapTalk.xml",
       "size": 1085,
       "sha256": "81bcc3ea9e930982a0c4da628a334a4395df8560a6c84f6e7ac217efa1da24e6"
@@ -135,8 +145,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaSidesBar.xml",
-      "size": 12208,
-      "sha256": "e2b362a519f4e9d4e5a91b2f84fdf8f37f62859be634334bad7810f760d4e7be"
+      "size": 16058,
+      "sha256": "1e8abb014c6c53c28d9c713117ba7c29f5630cedd09c7a8771f710c6739b0ea5"
     },
     {
       "path": "GUI/Prefabs/CalradiaSteward.xml",
@@ -206,18 +216,18 @@
     {
       "path": "SubModule.xml",
       "size": 1325,
-      "sha256": "2afd08fa2b01a6e0b821d558f119202c3c3122442a19cadd206dad6ccdb887e8"
+      "sha256": "2f5a9e54d8cb91d74a892fa2cfabb0af12a045f44d7b8b9a227366bdb030052d"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 1432576,
-      "sha256": "703c6fe5637fad319fb5bad8305a320944264d59c8ead848478c42c7cbb171eb"
+      "size": 1562112,
+      "sha256": "f99ba305e98285a4ec7f8609f89fd306a7eda24f0aaef21b03eeac45c21c2346"
     }
   ],
   "launcher": {
     "version": "1.3.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 539648,
-    "sha256": "136ff73e91d6083209a12f0cf7a57934e75336132978802c2325d134a46df8db"
+    "sha256": "d934a755e56602a72d952209c0f34201760950df2e582542c337a19d0452bbce"
   }
 }

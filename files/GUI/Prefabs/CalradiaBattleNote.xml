@@ -25,6 +25,17 @@
       <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="22" Brush.FontColor="#FFEFD0FF" Brush.TextHorizontalAlignment="Center" Text="@NoteText"/>
      </Children>
     </SoftShowWidget>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="900" SuggestedHeight="62" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="56" IsOpen="@IsBig" Slide="0" Rise="-20">
+     <Children>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" HorizontalFlip="true" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#0B0E13E0"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#0B0E13E0"/>
+       </Children>
+      </ListPanel>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="36" Brush.FontColor="#FFEFD0FF" Brush.TextHorizontalAlignment="Center" Text="@NoteText"/>
+     </Children>
+    </SoftShowWidget>
    </Children>
   </Widget>
  </Window>

@@ -27,66 +27,104 @@
         <Widget DoNotAcceptEvents="true" Id="Spark" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="38" SuggestedHeight="38" VerticalAlignment="Center" Sprite="CalradiaSoft\spark" Color="#FFEFD0FF"/>
        </Children>
       </SoftBarWidget>
-      <ListPanel DoNotAcceptEvents="true" DataSource="{Ours}" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="104" HorizontalAlignment="Left" MarginLeft="10" MarginTop="8" StackLayout.LayoutMethod="HorizontalLeftToRight">
-       <ItemTemplate>
-        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@CardWidth" SuggestedHeight="96" Command.HoverBegin="ExecuteShowTooltip" Command.HoverEnd="ExecuteHideTooltip" DoNotPassEventsToChildren="true">
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="104" HorizontalAlignment="Left" MarginLeft="10" MarginTop="8" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="22" SuggestedHeight="104" IsVisible="@IsOursPaged">
          <Children>
-          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="78" SuggestedHeight="58" HorizontalAlignment="Center">
-           <Children>
-            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="@Colour"/>
-            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" Sprite="BlankWhiteSquare_9" Color="#191D24FF"/>
-            <ImageIdentifierWidget DoNotAcceptEvents="true" DataSource="{Visual}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
-            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="17" HorizontalAlignment="Right" MarginLeft="2" MarginRight="2" MarginTop="2" Sprite="BlankWhiteSquare_9" Color="#0B0E13D0" IsVisible="@ShowsMen">
-             <Children>
-              <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="EncounterTextBrush" Brush.FontSize="14" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Center" FlashColor="#EE8D83FF" Grow="0" Value="@Men"/>
-             </Children>
-            </Widget>
-           </Children>
-          </Widget>
-          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="27" SuggestedHeight="34" HorizontalAlignment="Center" PositionXOffset="-37" MarginTop="31">
-           <Children>
-            <MaskedTextureWidget DoNotAcceptEvents="true" DataSource="{Logo}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Flat.Tuple.Banner.Small.Hero" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
-           </Children>
-          </Widget>
-          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="18" MarginTop="62" Brush="EncounterTextBrush" Brush.FontSize="16" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Center" Text="@NameText"/>
-          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="15" MarginTop="79" Brush="EncounterTextBrush" Brush.FontSize="13" Brush.FontColor="#C9A66BFF" Brush.TextHorizontalAlignment="Center" Text="@TagText"/>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="20" SuggestedHeight="26" HorizontalAlignment="Center" MarginTop="16" DoNotPassEventsToChildren="true" Brush="ButtonRightArrowBrush1" Command.Click="ExecuteOursBack" IsVisible="@CanOursBack" UpdateChildrenStates="true"/>
          </Children>
         </Widget>
-       </ItemTemplate>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@OurWide" SuggestedHeight="104">
+         <Children>
+          <ListPanel DoNotAcceptEvents="true" DataSource="{Ours}" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="104" HorizontalAlignment="Left" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <ItemTemplate>
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@CardWidth" SuggestedHeight="96" Command.HoverBegin="ExecuteShowTooltip" Command.HoverEnd="ExecuteHideTooltip" DoNotPassEventsToChildren="true">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="78" SuggestedHeight="58" HorizontalAlignment="Center">
+               <Children>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="@Colour"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" Sprite="BlankWhiteSquare_9" Color="#191D24FF"/>
+                <ImageIdentifierWidget DoNotAcceptEvents="true" DataSource="{Visual}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="17" HorizontalAlignment="Right" MarginLeft="2" MarginRight="2" MarginTop="2" Sprite="BlankWhiteSquare_9" Color="#0B0E13D0" IsVisible="@ShowsMen">
+                 <Children>
+                  <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="EncounterTextBrush" Brush.FontSize="14" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Center" FlashColor="#EE8D83FF" Grow="0" Value="@Men"/>
+                 </Children>
+                </Widget>
+               </Children>
+              </Widget>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="27" SuggestedHeight="34" HorizontalAlignment="Center" PositionXOffset="-37" MarginTop="31">
+               <Children>
+                <MaskedTextureWidget DoNotAcceptEvents="true" DataSource="{Logo}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Flat.Tuple.Banner.Small.Hero" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+               </Children>
+              </Widget>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="18" MarginTop="62" Brush="EncounterTextBrush" Brush.FontSize="16" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Center" Text="@NameText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="15" MarginTop="79" Brush="EncounterTextBrush" Brush.FontSize="13" Brush.FontColor="#C9A66BFF" Brush.TextHorizontalAlignment="Center" Text="@TagText"/>
+             </Children>
+            </Widget>
+           </ItemTemplate>
+          </ListPanel>
+         </Children>
+        </Widget>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="22" SuggestedHeight="104" IsVisible="@IsOursPaged">
+         <Children>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="20" SuggestedHeight="26" HorizontalAlignment="Center" MarginTop="16" DoNotPassEventsToChildren="true" Brush="ButtonLeftArrowBrush1" Command.Click="ExecuteOursOn" IsVisible="@CanOursOn" UpdateChildrenStates="true"/>
+         </Children>
+        </Widget>
+       </Children>
       </ListPanel>
-      <ListPanel DoNotAcceptEvents="true" DataSource="{Theirs}" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="104" HorizontalAlignment="Right" MarginRight="10" MarginTop="8" StackLayout.LayoutMethod="HorizontalRightToLeft">
-       <ItemTemplate>
-        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@CardWidth" SuggestedHeight="96" Command.HoverBegin="ExecuteShowTooltip" Command.HoverEnd="ExecuteHideTooltip" DoNotPassEventsToChildren="true">
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="104" HorizontalAlignment="Right" MarginRight="10" MarginTop="8" StackLayout.LayoutMethod="HorizontalRightToLeft">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="22" SuggestedHeight="104" IsVisible="@IsTheirsPaged">
          <Children>
-          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="78" SuggestedHeight="58" HorizontalAlignment="Center">
-           <Children>
-            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="@Colour"/>
-            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" Sprite="BlankWhiteSquare_9" Color="#191D24FF"/>
-            <ImageIdentifierWidget DoNotAcceptEvents="true" DataSource="{Visual}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
-            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="17" HorizontalAlignment="Left" MarginLeft="2" MarginRight="2" MarginTop="2" Sprite="BlankWhiteSquare_9" Color="#0B0E13D0" IsVisible="@ShowsMen">
-             <Children>
-              <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="EncounterTextBrush" Brush.FontSize="14" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Center" FlashColor="#EE8D83FF" Grow="0" Value="@Men"/>
-             </Children>
-            </Widget>
-           </Children>
-          </Widget>
-          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="27" SuggestedHeight="34" HorizontalAlignment="Center" PositionXOffset="37" MarginTop="31">
-           <Children>
-            <MaskedTextureWidget DoNotAcceptEvents="true" DataSource="{Logo}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Flat.Tuple.Banner.Small.Hero" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
-           </Children>
-          </Widget>
-          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="18" MarginTop="62" Brush="EncounterTextBrush" Brush.FontSize="16" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Center" Text="@NameText"/>
-          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="15" MarginTop="79" Brush="EncounterTextBrush" Brush.FontSize="13" Brush.FontColor="#C9A66BFF" Brush.TextHorizontalAlignment="Center" Text="@TagText"/>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="20" SuggestedHeight="26" HorizontalAlignment="Center" MarginTop="16" DoNotPassEventsToChildren="true" Brush="ButtonLeftArrowBrush1" Command.Click="ExecuteTheirsBack" IsVisible="@CanTheirsBack" UpdateChildrenStates="true"/>
          </Children>
         </Widget>
-       </ItemTemplate>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@TheirWide" SuggestedHeight="104">
+         <Children>
+          <ListPanel DoNotAcceptEvents="true" DataSource="{Theirs}" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="104" HorizontalAlignment="Right" StackLayout.LayoutMethod="HorizontalRightToLeft">
+           <ItemTemplate>
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@CardWidth" SuggestedHeight="96" Command.HoverBegin="ExecuteShowTooltip" Command.HoverEnd="ExecuteHideTooltip" DoNotPassEventsToChildren="true">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="78" SuggestedHeight="58" HorizontalAlignment="Center">
+               <Children>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="@Colour"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" Sprite="BlankWhiteSquare_9" Color="#191D24FF"/>
+                <ImageIdentifierWidget DoNotAcceptEvents="true" DataSource="{Visual}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="30" SuggestedHeight="17" HorizontalAlignment="Left" MarginLeft="2" MarginRight="2" MarginTop="2" Sprite="BlankWhiteSquare_9" Color="#0B0E13D0" IsVisible="@ShowsMen">
+                 <Children>
+                  <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="EncounterTextBrush" Brush.FontSize="14" Brush.FontColor="#FFFFFFFF" Brush.TextHorizontalAlignment="Center" FlashColor="#EE8D83FF" Grow="0" Value="@Men"/>
+                 </Children>
+                </Widget>
+               </Children>
+              </Widget>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="27" SuggestedHeight="34" HorizontalAlignment="Center" PositionXOffset="37" MarginTop="31">
+               <Children>
+                <MaskedTextureWidget DoNotAcceptEvents="true" DataSource="{Logo}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Flat.Tuple.Banner.Small.Hero" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+               </Children>
+              </Widget>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="18" MarginTop="62" Brush="EncounterTextBrush" Brush.FontSize="16" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Center" Text="@NameText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="15" MarginTop="79" Brush="EncounterTextBrush" Brush.FontSize="13" Brush.FontColor="#C9A66BFF" Brush.TextHorizontalAlignment="Center" Text="@TagText"/>
+             </Children>
+            </Widget>
+           </ItemTemplate>
+          </ListPanel>
+         </Children>
+        </Widget>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="22" SuggestedHeight="104" IsVisible="@IsTheirsPaged">
+         <Children>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="20" SuggestedHeight="26" HorizontalAlignment="Center" MarginTop="16" DoNotPassEventsToChildren="true" Brush="ButtonRightArrowBrush1" Command.Click="ExecuteTheirsOn" IsVisible="@CanTheirsOn" UpdateChildrenStates="true"/>
+         </Children>
+        </Widget>
+       </Children>
       </ListPanel>
       <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="236" SuggestedHeight="102" HorizontalAlignment="Center" MarginTop="4">
        <Children>
         <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="76" SuggestedHeight="40" HorizontalAlignment="Left" MarginTop="22" Brush="GameMenu.Text" Brush.FontSize="32" TextColor="@OurNumber" Brush.TextHorizontalAlignment="Center" FlashColor="#FFFFFFFF" Grow="0.2" Value="@OurMen"/>
         <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="76" SuggestedHeight="18" HorizontalAlignment="Left" MarginTop="60" Brush="EncounterTextBrush" Brush.FontSize="14" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Center" Text="@MenText"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="76" SuggestedHeight="16" HorizontalAlignment="Left" MarginTop="78" Brush="EncounterTextBrush" Brush.FontSize="13" Brush.FontColor="#C9A66BFF" Brush.TextHorizontalAlignment="Center" Text="@OurPage"/>
         <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="76" SuggestedHeight="40" HorizontalAlignment="Right" MarginTop="22" Brush="GameMenu.Text" Brush.FontSize="32" TextColor="@TheirNumber" Brush.TextHorizontalAlignment="Center" FlashColor="#FFFFFFFF" Grow="0.2" Value="@TheirMen"/>
         <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="76" SuggestedHeight="18" HorizontalAlignment="Right" MarginTop="60" Brush="EncounterTextBrush" Brush.FontSize="14" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Center" Text="@MenText"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="76" SuggestedHeight="16" HorizontalAlignment="Right" MarginTop="78" Brush="EncounterTextBrush" Brush.FontSize="13" Brush.FontColor="#C9A66BFF" Brush.TextHorizontalAlignment="Center" Text="@TheirPage"/>
         <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="96" SuggestedHeight="96" HorizontalAlignment="Center" MarginTop="2">
          <Children>
           <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="76" SuggestedHeight="76" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="BlankWhiteCircle" Color="#12151BFF"/>
