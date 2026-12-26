@@ -2,8 +2,8 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.20",
-  "released": "2026-12-26T06:58:26Z",
+  "version": "0.9.21",
+  "released": "2026-12-26T08:49:58Z",
   "notes": "",
   "server": "https://explosion-causes-writing-citation.trycloudflare.com",
   "game": {
@@ -144,6 +144,11 @@
       "sha256": "3b082286ddef9d51778f85d2b34151a0e9351498e4e2a30c1a3aeec81968c90c"
     },
     {
+      "path": "GUI/Prefabs/CalradiaSurrender.xml",
+      "size": 4545,
+      "sha256": "1e14cd4ea49b69a73b596a4f4df76138af73f53dc9610225884cc1b062c7e252"
+    },
+    {
       "path": "GUI/Prefabs/CalradiaTalk.xml",
       "size": 11640,
       "sha256": "4e59f9b02a78f39b5937178f32a8832f87dfa34e7e177dd7a346672a7e020aa9"
@@ -201,18 +206,18 @@
     {
       "path": "SubModule.xml",
       "size": 1325,
-      "sha256": "463c479d73428719f6652cb13bcb0d4e6d68788e1cde93e25c90342c0a453132"
+      "sha256": "2afd08fa2b01a6e0b821d558f119202c3c3122442a19cadd206dad6ccdb887e8"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 1350144,
-      "sha256": "2f68f557a85c6f43771580d121238721813a5cf298c4957e72ac6f7e9ba29a9e"
+      "size": 1432576,
+      "sha256": "703c6fe5637fad319fb5bad8305a320944264d59c8ead848478c42c7cbb171eb"
     }
   ],
   "launcher": {
     "version": "1.3.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 539648,
-    "sha256": "612f276d7f00ee380c02f3ac4e310054013b4bc2c3c638a43e3c069386c3ddec"
+    "sha256": "136ff73e91d6083209a12f0cf7a57934e75336132978802c2325d134a46df8db"
   }
 }
