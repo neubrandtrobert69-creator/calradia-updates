@@ -1,0 +1,41 @@
+<Prefab>
+ <!-- Made by Design/style/market.py: the price of something that is put up for sale at a trader. -->
+ <Window>
+  <TextQueryParentWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" TextInputWidget="Box\Input\Price">
+   <Children>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.55"/>
+    <Widget DoNotAcceptEvents="true" Id="Box" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="512" SuggestedHeight="392" HorizontalAlignment="Center" VerticalAlignment="Center">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="512" SuggestedHeight="645" Sprite="StdAssets\Popup\canvas"/>
+       </Children>
+      </Widget>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="48" MarginTop="8" Brush="Popup.Title.Text" Text="@TitleText"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="23" MarginTop="54" Sprite="StdAssets\Popup\divider"/>
+      <ImageIdentifierWidget DataSource="{Picture}" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="156" SuggestedHeight="78" HorizontalAlignment="Center" MarginTop="84" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="32" MarginTop="170" MarginLeft="24" MarginRight="24" Brush.TextHorizontalAlignment="Center" Brush.FontSize="24" Brush="Popup.Description.Text" Text="@ItemText"/>
+      <Widget Id="Input" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="330" SuggestedHeight="64" HorizontalAlignment="Center" MarginTop="208" Sprite="General\CharacterCreation\name_input_area">
+       <Children>
+        <EditableTextWidget Id="Price" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="10" MarginRight="10" MarginTop="10" MarginBottom="10" Brush="Review.NameInput.Text" Text="@Typed" MaxLength="9"/>
+       </Children>
+      </Widget>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" MarginTop="278" MarginLeft="24" MarginRight="24" Brush.TextHorizontalAlignment="Center" Brush="Popup.Description.Text" Text="@HintText"/>
+      <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="236" SuggestedHeight="62" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="14" MarginRight="14" MarginBottom="12" Brush="Popup.Cancel.Button" Command.Click="ExecuteCancel" UpdateChildrenStates="true">
+       <Children>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="26" MarginRight="26" Brush="Popup.Button.Text" Text="Cancel"/>
+       </Children>
+      </ButtonWidget>
+      <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="236" SuggestedHeight="62" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginLeft="14" MarginRight="14" MarginBottom="12" Brush="Popup.Done.Button" Command.Click="ExecuteSell" UpdateChildrenStates="true" IsEnabled="@CanSell">
+       <Children>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="26" MarginRight="26" Brush="Popup.Button.Text" Text="Put up for sale"/>
+       </Children>
+      </ButtonWidget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="StdAssets\Popup\canvas_gradient" IsEnabled="false"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="frame_9" ExtendLeft="18" ExtendTop="18" ExtendRight="18" ExtendBottom="18" IsEnabled="false"/>
+     </Children>
+    </Widget>
+   </Children>
+  </TextQueryParentWidget>
+ </Window>
+</Prefab>

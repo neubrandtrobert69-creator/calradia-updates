@@ -2,7 +2,7 @@
 <Module>
   <Name value="Calradia Online"/>
   <Id value="CalradiaOnline"/>
-  <Version value="v0.9.18"/>
+  <Version value="v0.9.19"/>
   <SingleplayerModule value="true"/>
   <MultiplayerModule value="false"/>
   <DependedModules>
