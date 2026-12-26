@@ -1,6 +1,8 @@
 <Prefab>
  <!-- Made by Design/style/clan.py: the clan page (key L), out of the parts of the game's own windows. -->
  <Constants>
+  <Constant Name="Tuple.Width" BrushLayer="Default" BrushName="Clan.Item.Tuple" BrushValueType="Width"/>
+  <Constant Name="Tuple.Height" BrushLayer="Default" BrushName="Clan.Item.Tuple" BrushValueType="Height"/>
   <Constant Name="Tab.Left.Width" BrushLayer="Default" BrushName="Header.Tab.Left" BrushValueType="Width"/>
   <Constant Name="Tab.Left.Width.Scaled" MultiplyResult="0.78" Value="!Tab.Left.Width"/>
   <Constant Name="Tab.Left.Height" BrushLayer="Default" BrushName="Header.Tab.Left" BrushValueType="Height"/>
@@ -144,7 +146,28 @@
                  <Children>
                   <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" Id="Mates" DataSource="{Mates}">
                    <ItemTemplate>
-                    <ClanLordTuple/>
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren">
+                     <Children>
+                      <ClanLordTuple IsVisible="@IsPlayer"/>
+                      <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="!Tuple.Width" SuggestedHeight="56" IsVisible="@IsOther" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Clan.Item.Tuple" Command.Click="OnCharacterSelect" IsSelected="@IsSelected">
+                       <Children>
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="3" SuggestedHeight="56" HorizontalAlignment="Left" MarginLeft="44" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF" AlphaFactor="0.9"/>
+                        <ImageIdentifierWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="62" SuggestedHeight="46" DataSource="{Visual}" HorizontalAlignment="Left" VerticalAlignment="Center" MarginLeft="60" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+                        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="138" MarginRight="170" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="22" Brush.FontColor="#D8CFC0FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@Name"/>
+                        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginRight="16" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="20" Brush.FontColor="#9A9284FF" Brush.TextHorizontalAlignment="Right" Brush.TextVerticalAlignment="Center" Text="@CurrentActionText"/>
+                       </Children>
+                      </ButtonWidget>
+                      <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="58" SuggestedHeight="26" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginRight="12" MarginBottom="2" IsVisible="@CanFold" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Command.Click="ExecuteFold" Command.HoverBegin="ExecuteBeginFoldHint" Command.HoverEnd="ExecuteEndHint">
+                       <Children>
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.45"/>
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsOpen" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF" AlphaFactor="0.32"/>
+                        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginRight="24" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="20" Brush.FontColor="#E1BE8FFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@FoldText"/>
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="20" SuggestedHeight="20" HorizontalAlignment="Right" VerticalAlignment="Center" MarginRight="6" IsVisible="@IsClosed" Sprite="StdAssets\collapsed"/>
+                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="20" SuggestedHeight="20" HorizontalAlignment="Right" VerticalAlignment="Center" MarginRight="6" IsVisible="@IsOpen" Sprite="StdAssets\expanded"/>
+                       </Children>
+                      </ButtonWidget>
+                     </Children>
+                    </Widget>
                    </ItemTemplate>
                   </ListPanel>
                  </Children>
@@ -542,30 +565,6 @@
                   </ListPanel>
                  </ItemTemplate>
                 </ListPanel>
-                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="190" MarginLeft="150" MarginRight="150" MarginTop="8" IsVisible="@HasLog">
-                 <Children>
-                  <ScrollablePanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginRight="24" AutoHideScrollBars="true" ClipRect="Clip" InnerPanel="Clip\Log" VerticalScrollbar="..\LogBar\Scrollbar">
-                   <Children>
-                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Id="Clip" ClipContents="true">
-                     <Children>
-                      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" Id="Log" DataSource="{WarLog}">
-                       <ItemTemplate>
-                        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" MarginBottom="3">
-                         <Children>
-                          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.25"/>
-                          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="150" MarginLeft="14" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="19" Brush.FontColor="#9A9284FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@When"/>
-                          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="170" MarginRight="10" Brush="Clan.RightPanel.SubName.Text" Brush.FontSize="21" Brush.FontColor="#D8CFC0FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@Text"/>
-                         </Children>
-                        </Widget>
-                       </ItemTemplate>
-                      </ListPanel>
-                     </Children>
-                    </Widget>
-                   </Children>
-                  </ScrollablePanel>
-                  <Standard.VerticalScrollbar Id="LogBar" HeightSizePolicy="StretchToParent" HorizontalAlignment="Right" MarginLeft="2" MarginRight="2" MarginBottom="3"/>
-                 </Children>
-                </Widget>
                </Children>
               </ListPanel>
               <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="HorizontalLeftToRight" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="10" DataSource="{Choices}">

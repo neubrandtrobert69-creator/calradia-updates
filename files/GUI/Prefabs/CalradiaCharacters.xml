@@ -117,7 +117,7 @@
             <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Calradia.Soft.Line" Brush.FontSize="21" Brush.FontColor="#F3EAD6FF" Brush.TextHorizontalAlignment="Center" Text="Change looks"/>
            </Children>
           </ButtonWidget>
-          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="148" SuggestedHeight="52" DoNotPassEventsToChildren="true" Brush="Calradia.Soft.Button" Command.Click="ExecuteDelete" UpdateChildrenStates="true" IsEnabled="@CanDelete">
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="148" SuggestedHeight="52" DoNotPassEventsToChildren="true" Brush="Calradia.Soft.Button" Command.Click="ExecuteDelete" UpdateChildrenStates="true" IsVisible="@CanDelete">
            <Children>
             <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn" Color="#22384AF6" AlphaFactor="0.9"/>
             <SoftGlowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\btn" Color="#B09A7BFF" Strength="0.45"/>

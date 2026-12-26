@@ -2,8 +2,8 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.19",
-  "released": "2026-12-26T05:27:28Z",
+  "version": "0.9.20",
+  "released": "2026-12-26T06:58:26Z",
   "notes": "",
   "server": "https://explosion-causes-writing-citation.trycloudflare.com",
   "game": {
@@ -30,8 +30,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleBoard.xml",
-      "size": 41166,
-      "sha256": "7d4cdf67004b923ed2d71a67bf542fad27d34971eaa19e536a529c725cef356e"
+      "size": 42875,
+      "sha256": "35720ce537f78980d5d6384c00d09ad48282fd4ba8eafe785fac0f7d0489c72a"
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleCorners.xml",
@@ -61,12 +61,12 @@
     {
       "path": "GUI/Prefabs/CalradiaCharacterSelect.xml",
       "size": 20662,
-      "sha256": "9f287b9a2df3237e91a8ba0ddee62856ba67524d47ec329f28441460fbb96102"
+      "sha256": "9561246c6b5e92aed03f5b4a6e0a630df9782f3e3e8888b1463c772f98587ff2"
     },
     {
       "path": "GUI/Prefabs/CalradiaCharacters.xml",
       "size": 37434,
-      "sha256": "2e0bf34b3e51dcd96f2c76d6bb44f3dd19ad6d958cfc78dae02cec2725e7e031"
+      "sha256": "d3af6c0bcceb4a13533f972952d0c09f4569cc080ee4d44bfbfbdd135f7e6fa9"
     },
     {
       "path": "GUI/Prefabs/CalradiaChat.xml",
@@ -75,8 +75,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaClan.xml",
-      "size": 82238,
-      "sha256": "26fec918c063cec54b0ece79e197ed8aba7473a28ac54f441b3047a47683ddaa"
+      "size": 83681,
+      "sha256": "b42ca53570833334d0d7e0ff91f0cf7fa681fae4c1c48398ff8d929959421ca4"
     },
     {
       "path": "GUI/Prefabs/CalradiaClanPage.xml",
@@ -201,18 +201,18 @@
     {
       "path": "SubModule.xml",
       "size": 1325,
-      "sha256": "6400f2e92b3c749cea4062580119dcf07f7cdf1ff52fbf23d1118fc0bc560a6e"
+      "sha256": "463c479d73428719f6652cb13bcb0d4e6d68788e1cde93e25c90342c0a453132"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 1315328,
-      "sha256": "93893270cc8c5667b4a13eac4e97f3a73dc3245d3bc097a15107c5211ca40f96"
+      "size": 1350144,
+      "sha256": "2f68f557a85c6f43771580d121238721813a5cf298c4957e72ac6f7e9ba29a9e"
     }
   ],
   "launcher": {
     "version": "1.3.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 539648,
-    "sha256": "1ab57a55461674017f3e481af00b7376eac3d9f56d85bd6668cc159d8bc11afb"
+    "sha256": "612f276d7f00ee380c02f3ac4e310054013b4bc2c3c638a43e3c069386c3ddec"
   }
 }

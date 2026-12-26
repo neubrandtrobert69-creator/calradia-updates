@@ -186,7 +186,7 @@
                 <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Popup.Button.Text" Text="Customise looks" />
               </Children>
             </ButtonWidget>
-            <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="140" SuggestedHeight="60" VerticalAlignment="Center" MarginLeft="6" MarginRight="6" Brush="Popup.Cancel.Button.NineGrid" Command.Click="ExecuteDelete" IsEnabled="@CanDelete" UpdateChildrenStates="true">
+            <ButtonWidget DoNotPassEventsToChildren="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="140" SuggestedHeight="60" VerticalAlignment="Center" MarginLeft="6" MarginRight="6" Brush="Popup.Cancel.Button.NineGrid" Command.Click="ExecuteDelete" IsVisible="@CanDelete" UpdateChildrenStates="true">
               <Children>
                 <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Popup.Button.Text" Text="Delete" />
               </Children>

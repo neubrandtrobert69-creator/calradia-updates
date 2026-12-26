@@ -57,6 +57,11 @@
           <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="54" Brush.FontColor="#FF9C8EFF" Brush.TextHorizontalAlignment="Center" Text="@ResultText"/>
          </Children>
         </SoftShowWidget>
+        <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="70" MarginTop="-76" IsOpen="@IsDrawn" Rise="30" Delay="0.2" Seconds="0.6">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="54" Brush.FontColor="#E6DCC8FF" Brush.TextHorizontalAlignment="Center" Text="@ResultText"/>
+         </Children>
+        </SoftShowWidget>
         <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-28" MarginRight="-28" MarginTop="-28" MarginBottom="-28" Sprite="CalradiaSoft\shadow" Color="#000000FF" AlphaFactor="0.7"/>
         <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#0B0E13F2"/>
         <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
@@ -138,9 +143,9 @@
          </Children>
         </SoftShowWidget>
         <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="60" HorizontalAlignment="Center" PositionXOffset="-118" MarginTop="30" Brush="GameMenu.Text" Brush.FontSize="44" TextColor="@OurNumber" Brush.TextHorizontalAlignment="Center" FlashColor="#FF7A6CFF" Grow="0.3" Value="@OurMen"/>
-        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="22" HorizontalAlignment="Center" PositionXOffset="-118" MarginTop="90" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Center" Text="@MenText"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="22" HorizontalAlignment="Center" PositionXOffset="-118" MarginTop="90" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Center" Text="@OurMenText"/>
         <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="60" HorizontalAlignment="Center" PositionXOffset="118" MarginTop="30" Brush="GameMenu.Text" Brush.FontSize="44" TextColor="@TheirNumber" Brush.TextHorizontalAlignment="Center" FlashColor="#FFFFFFFF" Grow="0.3" Value="@TheirMen"/>
-        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="22" HorizontalAlignment="Center" PositionXOffset="118" MarginTop="90" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Center" Text="@MenText"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="22" HorizontalAlignment="Center" PositionXOffset="118" MarginTop="90" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Center" Text="@TheirMenText"/>
         <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="124" SuggestedHeight="124" HorizontalAlignment="Center" MarginTop="11">
          <Children>
           <SoftBeatWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="112" SuggestedHeight="112" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="CalradiaSoft\ring" Color="#FFEFD0FF" IsWave="true" Grow="1.7" Value="@Fallen"/>
@@ -165,6 +170,7 @@
             <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" HorizontalAlignment="Right" MarginRight="10">
              <Children>
               <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@LeftText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" IsVisible="@ShowsWaits" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@WaitsText"/>
               <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@KillsText"/>
               <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@LostText"/>
               <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@HurtText"/>
@@ -198,6 +204,7 @@
                   <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" HorizontalAlignment="Right" MarginRight="10">
                    <Children>
                     <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#FF7A6CFF" Grow="0" Value="@Left"/>
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" IsVisible="@ShowsWaits" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@WaitsText"/>
                     <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#F0C878FF" Grow="0" Value="@Kills"/>
                     <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#FF7A6CFF" Grow="0" Value="@Lost"/>
                     <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#FF7A6CFF" Grow="0" Value="@Hurt"/>
@@ -228,6 +235,7 @@
             <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" HorizontalAlignment="Right" MarginRight="10">
              <Children>
               <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@LeftText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" IsVisible="@ShowsWaits" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@WaitsText"/>
               <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@KillsText"/>
               <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@LostText"/>
               <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="17" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@HurtText"/>
@@ -261,6 +269,7 @@
                   <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" HorizontalAlignment="Right" MarginRight="10">
                    <Children>
                     <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#FF7A6CFF" Grow="0" Value="@Left"/>
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" IsVisible="@ShowsWaits" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#8E8B84FF" Brush.TextHorizontalAlignment="Right" Text="@WaitsText"/>
                     <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#F0C878FF" Grow="0" Value="@Kills"/>
                     <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#FF7A6CFF" Grow="0" Value="@Lost"/>
                     <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@ColWidth" Brush="EncounterTextBrush" Brush.FontSize="20" Brush.FontColor="#F2EEE6FF" Brush.TextHorizontalAlignment="Right" FlashColor="#FF7A6CFF" Grow="0" Value="@Hurt"/>
