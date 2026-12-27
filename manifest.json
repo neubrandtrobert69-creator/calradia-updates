@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.25",
-  "released": "2026-12-27T16:09:16Z",
-  "notes": "New in the launcher: when a test server is open, choose it in the row Server. You have a test hero there, your hero in the real world is not touched.",
+  "version": "0.9.26",
+  "released": "2026-12-27T19:34:34Z",
+  "notes": "Shields stop javelins and arrows now: what sticks in your shield costs you no health any more. Everybody in a battle needs this version.",
   "server": "https://wanting-crawford-recorded-strong.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -231,18 +231,18 @@
     {
       "path": "SubModule.xml",
       "size": 1325,
-      "sha256": "44139177d9056e6e2e401b651e5f28e3805658e88ea8cc0e661c9f5c20a13430"
+      "sha256": "1de053d51132fd57134d7ba0f2e9908040c27f3d25487ca0501a30ec1c6ba2fe"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 1636352,
-      "sha256": "1b95edf2e43a4daff017355a18df1ddcf0db0322813bd34c67940fd656b4333e"
+      "size": 1636864,
+      "sha256": "37272b1f97e1cb64a2d3534bdbd21d5c8ff6f2d3593e800b1454f5d9621b2745"
     }
   ],
   "launcher": {
     "version": "1.4.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 552448,
-    "sha256": "b0ad8c8a1cb69ebdb47cf1464d422e8336a3af0653483031d626ce2116c951f1"
+    "sha256": "4ee66b0f5d3768be65ea5077c8428ec6668fb1a0d8382bbb27c26556f91ae4cf"
   }
 }
