@@ -1,4 +1,4 @@
 {
-  "signed": "{\"servers\":[{\"id\":\"ali\",\"name\":\"Ali's test server\",\"url\":\"https://determination-measured-tips-previews.trycloudflare.com\",\"local\":\"http://127.0.0.1:5090\",\"needs\":\"0.9.25\"}]}",
-  "signature": "Y9Nv5nD5xeEf8VZLWHl47AAJCKLYJjMeWgRhvt4sBBD7tGaftn8KAvDveWmiOsQfETcKp07z89WjODMRGarVRLf7BvT1sFcwK4OA40Yq70cKkXAC1L/66dAMlHn+u5i9ceZMrQcD6QukJCpzZtGAfq2xg2rvBdsBg8+GJNOmcLxzPevwEmOnKmKxNc+9mUV1RKPui5k+7FQimRRVbEo74PsV1Tqe91t9Gv2RY9GXvJw38Hp3cGP/zRsK3nc7ozOaZ48ducjQ/jSHEC/IgFNaRjM9OUnxw6lGZGLuc8AtsAy11Q8eJq0gzx0NczGnvBldWgnsWYf2/qiHCjSpbZhxb6U71irvNhtYxpRqbdjnEzxUW/zztpC1xAe12gZfqrvR2SNBvOULldgBIvz35Dyu7qCLEdGN6xrke0hGF4G9n/PFVZC3buYPaErYctU0Api6aeDJLvSlaAy9aDD9xzQhxlJERvG3YOAfz6BRplY53SogovTHtg0YyyNuHObXsTUu"
+  "signed": "{\"servers\":[]}",
+  "signature": "q5ldE+cAnvbNscaXLSKhmFDf/onYht5yhaW8a7BEg3kDJkak3yj5DRXdW6mzubnt7Bh5oxWgefqRjxi3k4mUCGiU174V3hrn2WyIC02HsIV4nhQY4Kyt9PlotmMEgHYZ0WYq8V/KUf6CGKVDHM4GeJeBakEsTYxpZgaQvSyqHqYcWvDrGK4Cn96Z8WtUiiaewn4R5YJABmAMB41lxNoSle3uqYQdhg2PnUxiAQxuE32uCzD/HMl6xipbbrMtsFPrZsqpUAoYT6SdHw7rltBkXhtQhOuUD1Rmw6pgXSKpGJCARhD8dS+J6CtklLV/1G8P5dYTzTX5cD4DlUXcDf70nBhmtFqTB3B+z9WNt6S4KL6fZpDRblYSuW76Iqfy7eCMTpfEXeVPbtpbnqD3limU3bqsD4S8K3aDWZEnj5y6P23x7BfQNuI43Z7kuXLGdX8WFNK1CH78iUsIAwLU4y2ditImacvQyRRw78PI9eLa9xEC92SVVXhX3NmljvBk0z0n"
 }
