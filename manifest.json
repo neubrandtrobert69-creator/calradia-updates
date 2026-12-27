@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.24",
-  "released": "2026-12-27T13:41:49Z",
-  "notes": "Battles on the battle servers: other players' horses move smoothly, lances, guards and javelins look the same on both screens, the horse's quick stop is seen. The red wall at the edge no longer holds you. All food weighs 0.1. Everybody in a battle needs this version.",
+  "version": "0.9.25",
+  "released": "2026-12-27T16:09:16Z",
+  "notes": "New in the launcher: when a test server is open, choose it in the row Server. You have a test hero there, your hero in the real world is not touched.",
   "server": "https://wanting-crawford-recorded-strong.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -231,18 +231,18 @@
     {
       "path": "SubModule.xml",
       "size": 1325,
-      "sha256": "b27df33aa278e068c756b01faad542a7a807a8f591d3700174e60595ba26b017"
+      "sha256": "44139177d9056e6e2e401b651e5f28e3805658e88ea8cc0e661c9f5c20a13430"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 1635328,
-      "sha256": "0fbefe46fb57f7fae78844d41c56a4e265c09d64ee2becc0f30092284ddb070c"
+      "size": 1636352,
+      "sha256": "1b95edf2e43a4daff017355a18df1ddcf0db0322813bd34c67940fd656b4333e"
     }
   ],
   "launcher": {
-    "version": "1.3.0",
+    "version": "1.4.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
-    "size": 539648,
-    "sha256": "cc8ce78f4aa56b9e583da43c506a90a6d09ca9c4739bff4ab8ad5988eba91707"
+    "size": 552448,
+    "sha256": "b0ad8c8a1cb69ebdb47cf1464d422e8336a3af0653483031d626ce2116c951f1"
   }
 }
