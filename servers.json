@@ -1,4 +1,4 @@
 {
-  "signed": "{\"servers\":[{\"id\":\"ali\",\"name\":\"Ali's test server\",\"url\":\"https://district-steve-participating-ten.trycloudflare.com\",\"local\":\"http://127.0.0.1:5090\",\"needs\":\"0.9.25\"}]}",
-  "signature": "AgPmkx8hZCVoc9xPaBb4aFByp4Njdc3b7Njy4a/4GqXWLkM8EfeN7E1gMBl3MT2PVLlftV3DwqvUyG460ywg37nfo5qnyQgpMVz5sJZJGqtcryDz07kJEH8wPSdSmpXc3b1xwCpCeRziO45W6NQOnRK1CEBBrlcJAHQu/+y0K8uaKkBixCYw841+rQ1QFaxxArpx/pkR9tqObRCMv7J93PIlK//GASw4yEf7i0ZfivUx4mZb9Dfwj6NtbawYLxvPHz4GNAcmfCjYNvZ8S5CAc0wDwhQMh0LCUl+e3d9Qt/Jwv7di/nsJY7lna78HVd3d1SO2ok62s7gssyLwL+BeWwfeifLFlLefZJKS2ME+MRHrg8PmJ+/22yHiBcVf7/qRUIp1Lqjo7fOcx9QuPneORSqV1/zuj7ZzAeP3x95Ud+uDf1Q4nMsSrm+NAXGnZdAqozi6SSBa79lPXsA9nz8rKwfFN2br03KU5psjLbxqJs1mf2vGpcidvWHPn8f91xYK"
+  "signed": "{\"servers\":[]}",
+  "signature": "q5ldE+cAnvbNscaXLSKhmFDf/onYht5yhaW8a7BEg3kDJkak3yj5DRXdW6mzubnt7Bh5oxWgefqRjxi3k4mUCGiU174V3hrn2WyIC02HsIV4nhQY4Kyt9PlotmMEgHYZ0WYq8V/KUf6CGKVDHM4GeJeBakEsTYxpZgaQvSyqHqYcWvDrGK4Cn96Z8WtUiiaewn4R5YJABmAMB41lxNoSle3uqYQdhg2PnUxiAQxuE32uCzD/HMl6xipbbrMtsFPrZsqpUAoYT6SdHw7rltBkXhtQhOuUD1Rmw6pgXSKpGJCARhD8dS+J6CtklLV/1G8P5dYTzTX5cD4DlUXcDf70nBhmtFqTB3B+z9WNt6S4KL6fZpDRblYSuW76Iqfy7eCMTpfEXeVPbtpbnqD3limU3bqsD4S8K3aDWZEnj5y6P23x7BfQNuI43Z7kuXLGdX8WFNK1CH78iUsIAwLU4y2ditImacvQyRRw78PI9eLa9xEC92SVVXhX3NmljvBk0z0n"
 }
