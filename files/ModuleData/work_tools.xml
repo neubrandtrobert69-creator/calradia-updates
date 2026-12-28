@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tools for the work in the villages that the game has no weapon for. Lent at the work place (Module/World/JobDesk.cs, WorkWay.Tool), sold and dropped nowhere. -->
+<Items>
+  <Item id="co_work_shovel" name="{=!}Shovel" mesh="peasent_shovel" body_name="bo_push_fork" recalculate_body="true" subtype="two_handed_wpn" value="1" weight="2" difficulty="0" appearance="0.1" is_merchandise="false" Type="Polearm" item_holsters="polearm_back:polearm_back_2">
+    <ItemComponent>
+      <Weapon weapon_class="TwoHandedPolearm" weapon_balance="60" thrust_speed="88" speed_rating="88" physics_material="wood_weapon" weapon_length="95" swing_damage="26" thrust_damage="26" swing_damage_type="Blunt" thrust_damage_type="Blunt" item_usage="polearm_block_thrust">
+        <WeaponFlags MeleeWeapon="true" PenaltyWithShield="true" NotUsableWithOneHand="true" TwoHandIdleOnMount="true" WideGrip="true" />
+      </Weapon>
+    </ItemComponent>
+    <Flags WoodenParry="true" DropOnWeaponChange="false" DoNotScaleBodyAccordingToWeaponLength="true" QuickFadeOut="true" />
+  </Item>
+</Items>

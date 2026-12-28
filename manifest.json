@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.26",
-  "released": "2026-12-27T19:34:34Z",
-  "notes": "Shields stop javelins and arrows now: what sticks in your shield costs you no health any more. Everybody in a battle needs this version.",
+  "version": "0.9.27",
+  "released": "2026-12-28T17:16:05Z",
+  "notes": "Work in the villages with real tools: woodcutting, mining, fishing, farming and hunting. Villages have levels 1 to 3, there are five new skills, and ordered goods travel by caravan to your storage. Everybody needs this version.",
   "server": "https://wanting-crawford-recorded-strong.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -120,8 +120,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaOrders.xml",
-      "size": 17758,
-      "sha256": "e5ee82f82126e31ab28c022591bffdf6ccb8db950f5bc09ddcdfb63ffcdf1e56"
+      "size": 38317,
+      "sha256": "b03776339db3d531f8da86307e24961e97928b0a89a8e6b463990a36aa7b3691"
     },
     {
       "path": "GUI/Prefabs/CalradiaPlayerMenu.xml",
@@ -135,8 +135,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaPlayerRound.xml",
-      "size": 23899,
-      "sha256": "255481c23897886341997da5602019901d870855a63f8c61f914d05e2a81ab0c"
+      "size": 23900,
+      "sha256": "6b431e09dcdf88a2bd7b2e482fa84c19b3e522cf4e9bc0bbf3e3b4e4c890fc70"
     },
     {
       "path": "GUI/Prefabs/CalradiaPrice.xml",
@@ -157,6 +157,11 @@
       "path": "GUI/Prefabs/CalradiaSteward.xml",
       "size": 81842,
       "sha256": "3b082286ddef9d51778f85d2b34151a0e9351498e4e2a30c1a3aeec81968c90c"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaStore.xml",
+      "size": 34747,
+      "sha256": "d13fb1c48819e47042378aa4cf609885efa3feab1c035dcae20679fb110bbf0b"
     },
     {
       "path": "GUI/Prefabs/CalradiaSurrender.xml",
@@ -200,8 +205,18 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaWork.xml",
-      "size": 3548,
-      "sha256": "4cb14811ee02d67b83728eaaa149fa078dad5950796eb640959ff8457586def2"
+      "size": 22673,
+      "sha256": "489e1975333d1c1f16d09db242cb9aef243a3c2e017c3adb66beb83421309ddd"
+    },
+    {
+      "path": "GUI/Soft/colours.png",
+      "size": 954129,
+      "sha256": "270dcbcfbcebf18063e245258fa6167288a1585ab463a439cc19f83d34395513"
+    },
+    {
+      "path": "GUI/Soft/colours.txt",
+      "size": 618,
+      "sha256": "552c1d2323d4d781029df8038e5109e7376ecada7bb5d98d96fa9cbb92cf993f"
     },
     {
       "path": "GUI/Soft/fade.png",
@@ -210,13 +225,13 @@
     },
     {
       "path": "GUI/Soft/soft.png",
-      "size": 255728,
-      "sha256": "41c9cf618f143ab88b00af49cd7f4565f5a1f8389b8b61427393adbd5539b259"
+      "size": 258942,
+      "sha256": "8a8cde3de3d5e0dd299def86883d1c2fd5ec42df740c782f70fbc8928ba7c888"
     },
     {
       "path": "GUI/Soft/soft.txt",
-      "size": 1497,
-      "sha256": "d2ecc56afabb5461c3065e5fa8ec9ecb1ce4d3d17aa53530ac6030ba5b80e575"
+      "size": 1598,
+      "sha256": "e8557789bbdbde3dd55f81f7c0329ecaf30e1afe57def1d66bf964726621ed42"
     },
     {
       "path": "ModuleData/banner_parts.xml",
@@ -229,20 +244,150 @@
       "sha256": "c3d88d853cd3fb42f0066942f534317f75deacfbc9b707c58d58f916b2726c89"
     },
     {
+      "path": "ModuleData/module_sounds.xml",
+      "size": 2315,
+      "sha256": "cd34deda33a7b4c36409bf286247575d45a25106ec3377ad066e93b05d475932"
+    },
+    {
+      "path": "ModuleData/project.mbproj",
+      "size": 259,
+      "sha256": "263d98753cd71b1f92c8d2e36cbcd3b4b81885d5e3f6921fec4a65523deb30e1"
+    },
+    {
+      "path": "ModuleData/work_tools.xml",
+      "size": 1108,
+      "sha256": "09a231d3f61a8bc530d2548d57c99ce4a5fb69ff3dcea1a91d36140a81bc1f2f"
+    },
+    {
+      "path": "ModuleSounds/line_runs_1_a.wav",
+      "size": 45908,
+      "sha256": "68c7c9d6d16ea93847aaae55e78bb2dff147c703408ec63025ca188638e7db5d"
+    },
+    {
+      "path": "ModuleSounds/line_runs_1_b.wav",
+      "size": 45908,
+      "sha256": "3623870361d62423aaa2ec7a45db69277f5c1ec3b5461b5f5ce5b38325f490e2"
+    },
+    {
+      "path": "ModuleSounds/line_runs_1_c.wav",
+      "size": 45908,
+      "sha256": "7631b51959ff0fbd9c64f16c3cfe0bbede29c10ad65fa9ae63d6fee6d8d3e229"
+    },
+    {
+      "path": "ModuleSounds/line_runs_2_a.wav",
+      "size": 45908,
+      "sha256": "56986243f33fcde1b4ec94e511a32664d5332383efd91d0e96294e8b1056fbdf"
+    },
+    {
+      "path": "ModuleSounds/line_runs_2_b.wav",
+      "size": 45908,
+      "sha256": "db7ffaf41af810fb992d9e5b48270dcd1f1a7a30fdab7176349aad4af306367f"
+    },
+    {
+      "path": "ModuleSounds/line_runs_2_c.wav",
+      "size": 45908,
+      "sha256": "8fb4720d77fb02be40814d5e9ba3fc5c8e749dbf98dc18899c557966bfc4319b"
+    },
+    {
+      "path": "ModuleSounds/line_runs_3_a.wav",
+      "size": 45908,
+      "sha256": "0052d27c0d65fab05bea9c48ce667d49cf71e6a35554be1e4ae690c5887655e5"
+    },
+    {
+      "path": "ModuleSounds/line_runs_3_b.wav",
+      "size": 45908,
+      "sha256": "5fa505c06df972441c4976eee783fef043852b5ec115ee00dc26b7fccf729f2a"
+    },
+    {
+      "path": "ModuleSounds/line_runs_3_c.wav",
+      "size": 45908,
+      "sha256": "9310873614234c95178882ba3b0e24eab951f13bd009a1f32bd539a6c0dbbc3e"
+    },
+    {
+      "path": "ModuleSounds/line_snap_a.wav",
+      "size": 37088,
+      "sha256": "55162c90141cc2a826ea0aac4d656164a6266c487cc08d0582243d0e00a15e2f"
+    },
+    {
+      "path": "ModuleSounds/line_snap_b.wav",
+      "size": 37088,
+      "sha256": "e555ab7e8f62c30f51557f37d2d2f0883448eb090498fa4f1c5c315fdf93fa11"
+    },
+    {
+      "path": "ModuleSounds/line_strain_1_a.wav",
+      "size": 63548,
+      "sha256": "5cd7e617903cc770d4246f6cfd097b1cbde1f117594315e6de3a8e81f03d5933"
+    },
+    {
+      "path": "ModuleSounds/line_strain_1_b.wav",
+      "size": 63548,
+      "sha256": "542d76506a835323e0aaf96367cf86a098791a382e68ddb2a48032f84d0a3604"
+    },
+    {
+      "path": "ModuleSounds/line_strain_1_c.wav",
+      "size": 63548,
+      "sha256": "d59c15e80c2e66ec123e042441a9393af37517833b9c107f96f5edb338591d90"
+    },
+    {
+      "path": "ModuleSounds/line_strain_1_d.wav",
+      "size": 63548,
+      "sha256": "baab39d1ad703d40742419884abc89c62620f800273b191432925bc74aa58bb5"
+    },
+    {
+      "path": "ModuleSounds/line_strain_2_a.wav",
+      "size": 63548,
+      "sha256": "1a1645c0845e468804550b92f20faed79aa64a3bbb90128508be5d30c87b0d98"
+    },
+    {
+      "path": "ModuleSounds/line_strain_2_b.wav",
+      "size": 63548,
+      "sha256": "80a7677839337b3b03c642a652172c99bf1231b92edb56b3b19ef94ce8862c71"
+    },
+    {
+      "path": "ModuleSounds/line_strain_2_c.wav",
+      "size": 63548,
+      "sha256": "deac5db6fa43b497172b714535842e77a536b74041514290e5a748692aa62ecf"
+    },
+    {
+      "path": "ModuleSounds/line_strain_2_d.wav",
+      "size": 63548,
+      "sha256": "e384986d7e6a6d93863ae8bc4e80535067c02d35dd141bf42cad27e856deeefe"
+    },
+    {
+      "path": "ModuleSounds/line_strain_3_a.wav",
+      "size": 63548,
+      "sha256": "3035c390c487105c29394ea2ca6ef761103f0e67a2b8fd304f106a6509db4274"
+    },
+    {
+      "path": "ModuleSounds/line_strain_3_b.wav",
+      "size": 63548,
+      "sha256": "5d3542fab5085bbf7f55d3ae80e7ae2b0d86485181f3d6aa6e64ad7dfdc86f97"
+    },
+    {
+      "path": "ModuleSounds/line_strain_3_c.wav",
+      "size": 63548,
+      "sha256": "d8391792724cb0161f891ee7aa026b503b6abb1c7066c5d44003f5bef296c8d9"
+    },
+    {
+      "path": "ModuleSounds/line_strain_3_d.wav",
+      "size": 63548,
+      "sha256": "b8e2bbb8eb821db40be95d19b6506101d3319860293ebe393e3c1917f2b3a51c"
+    },
+    {
       "path": "SubModule.xml",
-      "size": 1325,
-      "sha256": "1de053d51132fd57134d7ba0f2e9908040c27f3d25487ca0501a30ec1c6ba2fe"
+      "size": 1575,
+      "sha256": "8cb3070222435826978e12959538cb0cd6bdd1d76a989262560b55c0b9724d77"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 1636864,
-      "sha256": "37272b1f97e1cb64a2d3534bdbd21d5c8ff6f2d3593e800b1454f5d9621b2745"
+      "size": 1816576,
+      "sha256": "310397a434c89cc013f8b0bc3eb9ea86b58a1ad2644a8576bbee0e36cef18bad"
     }
   ],
   "launcher": {
     "version": "1.4.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
-    "size": 552448,
-    "sha256": "4ee66b0f5d3768be65ea5077c8428ec6668fb1a0d8382bbb27c26556f91ae4cf"
+    "size": 556032,
+    "sha256": "2a649aa0a18499f0b9fa88b71006755ced21b04fe8536691a806326650beaa7e"
   }
 }

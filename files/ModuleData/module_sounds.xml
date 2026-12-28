@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by Design/style/sounds/make.py: change that, not this. -->
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="module_sound">
+	<module_sounds>
+		<module_sound name="calradia/line_strain_1" is_2d="true" sound_category="mission_foley">
+			<variation path="line_strain_1_a.wav" weight="1.0" />
+			<variation path="line_strain_1_b.wav" weight="1.0" />
+			<variation path="line_strain_1_c.wav" weight="1.0" />
+			<variation path="line_strain_1_d.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/line_runs_1" is_2d="true" sound_category="mission_foley">
+			<variation path="line_runs_1_a.wav" weight="1.0" />
+			<variation path="line_runs_1_b.wav" weight="1.0" />
+			<variation path="line_runs_1_c.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/line_strain_2" is_2d="true" sound_category="mission_foley">
+			<variation path="line_strain_2_a.wav" weight="1.0" />
+			<variation path="line_strain_2_b.wav" weight="1.0" />
+			<variation path="line_strain_2_c.wav" weight="1.0" />
+			<variation path="line_strain_2_d.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/line_runs_2" is_2d="true" sound_category="mission_foley">
+			<variation path="line_runs_2_a.wav" weight="1.0" />
+			<variation path="line_runs_2_b.wav" weight="1.0" />
+			<variation path="line_runs_2_c.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/line_strain_3" is_2d="true" sound_category="mission_foley">
+			<variation path="line_strain_3_a.wav" weight="1.0" />
+			<variation path="line_strain_3_b.wav" weight="1.0" />
+			<variation path="line_strain_3_c.wav" weight="1.0" />
+			<variation path="line_strain_3_d.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/line_runs_3" is_2d="true" sound_category="mission_foley">
+			<variation path="line_runs_3_a.wav" weight="1.0" />
+			<variation path="line_runs_3_b.wav" weight="1.0" />
+			<variation path="line_runs_3_c.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/line_snap" is_2d="true" sound_category="mission_foley">
+			<variation path="line_snap_a.wav" weight="1.0" />
+			<variation path="line_snap_b.wav" weight="1.0" />
+		</module_sound>
+	</module_sounds>
+</base>

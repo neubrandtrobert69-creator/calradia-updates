@@ -3,15 +3,38 @@
  <Window>
   <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
    <Children>
-    <SoftFloatWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="180" SuggestedHeight="62" HorizontalAlignment="Left" VerticalAlignment="Top" At="@Position" Light="@MarkLight">
+    <SoftFloatWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="300" SuggestedHeight="112" HorizontalAlignment="Left" VerticalAlignment="Top" At="@Position" Light="@MarkLight">
      <Children>
-      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="24" Brush="Calradia.Town.Name" Brush.FontSize="21" Brush.FontColor="#F6EEDDFF" Brush.TextHorizontalAlignment="Center" Text="@MarkText"/>
-      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="20" MarginTop="22" Brush="Calradia.Town.Name" Brush.FontSize="17" Brush.FontColor="#D8C39AFF" Brush.TextHorizontalAlignment="Center" Text="@FarText"/>
-      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="12" SuggestedHeight="12" HorizontalAlignment="Center" VerticalAlignment="Bottom" Sprite="CalradiaSoft\dot" Color="#A98D5CFF"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" Brush="Calradia.Town.Name" Brush.FontSize="27" Brush.FontColor="#F6EEDDFF" Brush.TextHorizontalAlignment="Center" Text="@MarkText"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="24" MarginTop="29" Brush="Calradia.Town.Name" Brush.FontSize="21" Brush.FontColor="#E4C893FF" Brush.TextHorizontalAlignment="Center" Text="@FarText"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="130" SuggestedHeight="9" HorizontalAlignment="Center" MarginTop="58" IsVisible="@HasLife">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#0B0E13FF" AlphaFactor="0.75"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@LifeWidth" HorizontalAlignment="Left" MarginLeft="2" MarginTop="2" MarginBottom="2" Sprite="BlankWhiteSquare_9" Color="#C8574AFF"/>
+       </Children>
+      </Widget>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="90" SuggestedHeight="30" HorizontalAlignment="Center" MarginLeft="236" MarginTop="@HitTop" IsVisible="@HasHit" Brush="Calradia.Town.Name" Brush.FontSize="28" Brush.FontColor="#FF9C86FF" Brush.TextHorizontalAlignment="Center" Text="@HitText"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="18" SuggestedHeight="18" HorizontalAlignment="Center" VerticalAlignment="Bottom" IsVisible="@IsDot">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\dot" Color="#0B0E13FF" AlphaFactor="0.7"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="3" MarginRight="3" MarginTop="3" MarginBottom="3" Sprite="CalradiaSoft\dot" Color="#E4C893FF"/>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="44" SuggestedHeight="44" HorizontalAlignment="Center" VerticalAlignment="Bottom" IsVisible="@IsArrow">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" PivotX="0.5" PivotY="0.5" Rotation="@Turn" Sprite="CalradiaSoft\way_arrow" Color="#E4C893FF"/>
+       </Children>
+      </Widget>
      </Children>
     </SoftFloatWidget>
-    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="420" SuggestedHeight="90" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="120" IsOpen="@HasHint" Seconds="0.12">
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1100" SuggestedHeight="90" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="120" IsOpen="@HasHint" Seconds="0.12">
      <Children>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@HintWidth" SuggestedHeight="50" HorizontalAlignment="Center" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" HorizontalFlip="true" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#0B0E13C0"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#0B0E13C0"/>
+       </Children>
+      </ListPanel>
       <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="300" SuggestedHeight="64" HorizontalAlignment="Center" IsOpen="@IsBite" Seconds="0.12">
        <Children>
         <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-24" MarginRight="-24" MarginTop="-20" MarginBottom="-20" Sprite="CalradiaSoft\big_glow" Color="#E4C893FF" AlphaFactor="0.55"/>
@@ -29,6 +52,145 @@
         <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@CutWidth" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF"/>
        </Children>
       </Widget>
+     </Children>
+    </SoftShowWidget>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="320" SuggestedHeight="64" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="46" IsOpen="@HasSkill" Seconds="0.25">
+     <Children>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" HorizontalFlip="true" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#0B0E13B0"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#0B0E13B0"/>
+       </Children>
+      </ListPanel>
+      <SkillIconVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="48" SuggestedHeight="48" VerticalAlignment="Center" MarginLeft="44" SkillId="@SkillId" UseSmallVariation="true"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" MarginLeft="104" MarginTop="8" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#F3EAD6FF" Brush.TextHorizontalAlignment="Left" Text="@SkillText"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="150" SuggestedHeight="6" MarginLeft="104" MarginTop="42">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.65"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@SkillWidth" HorizontalAlignment="Left" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF"/>
+       </Children>
+      </Widget>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="260" SuggestedHeight="30" HorizontalAlignment="Right" MarginRight="-214" MarginTop="@GainTop" IsVisible="@HasGain" Brush="Calradia.Town.Name" Brush.FontSize="24" Brush.FontColor="#E4C893FF" Brush.TextHorizontalAlignment="Left" Text="@GainText"/>
+     </Children>
+    </SoftShowWidget>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="700" SuggestedHeight="54" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="10" IsOpen="@HasHead" Seconds="0.25">
+     <Children>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="54" HorizontalAlignment="Center" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="54" SuggestedHeight="54" VerticalAlignment="Center" MarginRight="12" Sprite="@LevelSprite"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="14" Brush="Calradia.Town.Name" Brush.FontSize="30" Brush.FontColor="#F6EEDDFF" Brush.TextHorizontalAlignment="Center" Text="@HeadText"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush="Calradia.Town.Name" Brush.FontSize="30" Brush.FontColor="#FFC445FF" Brush.TextHorizontalAlignment="Center" Text="@LevelText"/>
+       </Children>
+      </ListPanel>
+     </Children>
+    </SoftShowWidget>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1100" SuggestedHeight="116" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="68" IsOpen="@IsPanel" Seconds="0.25" Rise="-12">
+     <Children>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="190" HorizontalFlip="true" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#0B0E13C8"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#0B0E13C8"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="190" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#0B0E13C8"/>
+       </Children>
+      </ListPanel>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@HasBag">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="300" SuggestedHeight="104" HorizontalAlignment="Left" VerticalAlignment="Center" MarginLeft="78">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="104" SuggestedHeight="78" VerticalAlignment="Center" MarginLeft="-20" MarginTop="6" Sprite="CalradiaSoft\icon_bag" Color="#E6DCC8FF"/>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26" MarginLeft="86" MarginTop="2" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#D6C9ADFF" Brush.TextHorizontalAlignment="Left" Text="@BagName"/>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="54" MarginLeft="86" MarginTop="25" Brush="Calradia.Town.Name" Brush.FontSize="46" Brush.FontColor="@BagColor" Brush.TextHorizontalAlignment="Left" Text="@BagText"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="204" SuggestedHeight="15" MarginLeft="86" MarginTop="80">
+           <Children>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.7"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@BagWidth" HorizontalAlignment="Left" MarginLeft="2" MarginTop="2" MarginBottom="2" Sprite="BlankWhiteSquare_9" Color="@BarColor"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="3" SuggestedHeight="15" MarginLeft="41" Sprite="BlankWhiteSquare_9" Color="#0B0E13FF"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="3" SuggestedHeight="15" MarginLeft="81" Sprite="BlankWhiteSquare_9" Color="#0B0E13FF"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="3" SuggestedHeight="15" MarginLeft="121" Sprite="BlankWhiteSquare_9" Color="#0B0E13FF"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="3" SuggestedHeight="15" MarginLeft="161" Sprite="BlankWhiteSquare_9" Color="#0B0E13FF"/>
+           </Children>
+          </Widget>
+         </Children>
+        </Widget>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="300" SuggestedHeight="104" HorizontalAlignment="Right" VerticalAlignment="Center" MarginRight="@CartRight">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="104" SuggestedHeight="78" VerticalAlignment="Center" MarginLeft="-20" MarginTop="6" Sprite="CalradiaSoft\icon_cart" Color="#E6DCC8FF"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26" MarginLeft="86" MarginTop="2" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="21" Brush.FontColor="#D6C9ADFF" Brush.TextHorizontalAlignment="Left" Text="@CartName"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="54" MarginLeft="86" MarginTop="25" Brush="Calradia.Town.Name" Brush.FontSize="46" Brush.FontColor="#F6EEDDFF" Brush.TextHorizontalAlignment="Left" Text="@CartText"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="204" SuggestedHeight="15" MarginLeft="86" MarginTop="80">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.7"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@CartWidth" HorizontalAlignment="Left" MarginLeft="2" MarginTop="2" MarginBottom="2" Sprite="BlankWhiteSquare_9" Color="#A98D5CFF"/>
+         </Children>
+        </Widget>
+       </Children>
+      </Widget>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="66" HorizontalAlignment="Center" MarginRight="@GoldRight" MarginTop="6" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="50" SuggestedHeight="50" VerticalAlignment="Center" MarginRight="10" Sprite="General\Icons\Coin@2x"/>
+        <SoftNumberWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush="Calradia.Town.Name" Brush.FontSize="56" Brush.FontColor="#FFD36AFF" Brush.TextHorizontalAlignment="Center" FlashColor="#FFFFFFFF" Grow="0.25" Value="@Gold"/>
+       </Children>
+      </ListPanel>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26" MarginRight="@GoldRight" MarginTop="74" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="20" Brush.FontColor="#D6C9ADFF" Brush.TextHorizontalAlignment="Center" Text="@GoldName"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="200" SuggestedHeight="44" HorizontalAlignment="Center" MarginLeft="@EarnedLeft" MarginTop="@EarnedTop" IsVisible="@HasEarned" Brush="Calradia.Town.Name" Brush.FontSize="36" Brush.FontColor="#FFE9A8FF" Brush.TextHorizontalAlignment="Center" Text="@EarnedText"/>
+     </Children>
+    </SoftShowWidget>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="760" SuggestedHeight="104" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="222" IsOpen="@IsFight" Seconds="0.18" Rise="10">
+     <Children>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="190" HorizontalFlip="true" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#0B0E13C8"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#0B0E13C8"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="190" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#0B0E13C8"/>
+       </Children>
+      </ListPanel>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="84" SuggestedHeight="84" HorizontalAlignment="Left" VerticalAlignment="Center">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" PivotX="0.5" PivotY="0.5" Rotation="-90" Sprite="CalradiaSoft\way_arrow" Color="#FFFFFFFF" AlphaFactor="0.18"/>
+        <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsOpen="@PullLeft" Seconds="0.1">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" PivotX="0.5" PivotY="0.5" Rotation="-90" Sprite="CalradiaSoft\way_arrow" Color="#FFC445FF"/>
+         </Children>
+        </SoftShowWidget>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="84" SuggestedHeight="84" HorizontalAlignment="Right" VerticalAlignment="Center">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" PivotX="0.5" PivotY="0.5" Rotation="90" Sprite="CalradiaSoft\way_arrow" Color="#FFFFFFFF" AlphaFactor="0.18"/>
+        <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsOpen="@PullRight" Seconds="0.1">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" PivotX="0.5" PivotY="0.5" Rotation="90" Sprite="CalradiaSoft\way_arrow" Color="#FFC445FF"/>
+         </Children>
+        </SoftShowWidget>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="520" SuggestedHeight="30" HorizontalAlignment="Center" MarginTop="8">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="520" SuggestedHeight="4" VerticalAlignment="Center">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#E6DCC8FF" AlphaFactor="0.35"/>
+         </Children>
+        </Widget>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="72" SuggestedHeight="54" VerticalAlignment="Center" MarginLeft="@FishLeft" Sprite="CalradiaSoft\icon_fish" Color="#F6EEDDFF"/>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="520" SuggestedHeight="20" HorizontalAlignment="Center" MarginTop="46">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.75"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@LineWidth" HorizontalAlignment="Left" MarginLeft="2" MarginTop="2" MarginBottom="2" Sprite="BlankWhiteSquare_9" Color="@LineColor"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" MarginLeft="260" Sprite="BlankWhiteSquare_9" Color="#FFFFFFFF" AlphaFactor="0.35"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" MarginLeft="364" Sprite="BlankWhiteSquare_9" Color="#FFFFFFFF" AlphaFactor="0.35"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="2" MarginLeft="442" Sprite="BlankWhiteSquare_9" Color="#FFFFFFFF" AlphaFactor="0.35"/>
+       </Children>
+      </Widget>
+      <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="560" SuggestedHeight="60" HorizontalAlignment="Center" MarginTop="26" IsOpen="@IsRed" Seconds="0.12">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\big_glow" Color="#FF3A2AFF" AlphaFactor="0.6"/>
+       </Children>
+      </SoftShowWidget>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26" MarginTop="72" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="20" Brush.FontColor="@LineColor" Brush.TextHorizontalAlignment="Center" Text="@LineText"/>
      </Children>
     </SoftShowWidget>
    </Children>

@@ -1,0 +1,22 @@
+sheet 1304 552
+workwoodcutting 4 4 256 256
+workwoodcutting_small 4 264 132 132
+workwoodcutting_tiny 4 400 48 48
+workmining 264 4 256 256
+workmining_small 264 264 132 132
+workmining_tiny 264 400 48 48
+workfarming 524 4 256 256
+workfarming_small 524 264 132 132
+workfarming_tiny 524 400 48 48
+workfishing 784 4 256 256
+workfishing_small 784 264 132 132
+workfishing_tiny 784 400 48 48
+workhunting 1044 4 256 256
+workhunting_small 1044 264 132 132
+workhunting_tiny 1044 400 48 48
+level1 4 452 96 96
+level1_small 108 452 48 48
+level2 164 452 96 96
+level2_small 268 452 48 48
+level3 324 452 96 96
+level3_small 428 452 48 48
