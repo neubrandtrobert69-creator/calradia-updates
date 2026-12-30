@@ -60,28 +60,7 @@
     </Styles>
   </Brush>
 
-  <!-- the talk screen: brown -->
-  <Brush Name="Calradia.Talk.Button">
-    <SoundProperties>
-      <EventSounds><EventSound EventName="Click" Audio="conversation" /></EventSounds>
-    </SoundProperties>
-  </Brush>
-  <Brush Name="Calradia.Talk.Line" BaseBrush="ConversationItem.Text" Font="Galahad" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
-    <Styles>
-      <Style Name="Default" FontColor="#F0E6D2FF" FontSize="19" TextGlowColor="#160C05FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" />
-      <Style Name="Hovered" FontColor="#FFF6E2FF" />
-      <Style Name="Pressed" FontColor="#FFF6E2FF" TextAlphaFactor="0.8" />
-    </Styles>
-  </Brush>
-  <Brush Name="Calradia.Talk.Name" Font="Galahad" FontSize="24" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
-    <Styles>
-      <Style Name="Default" FontColor="#F0D9A8FF" TextGlowColor="#160C05FF" />
-      <Style Name="Hovered" FontColor="#FFEBC2FF" TextGlowColor="#160C05FF" />
-    </Styles>
-  </Brush>
-  <Brush Name="Calradia.Talk.Text" BaseBrush="Calradia.Soft.Text" Font="Galahad" TextHorizontalAlignment="Left">
-    <Styles><Style Name="Default" FontColor="#F3EADAFF" FontSize="20" TextGlowColor="#160C05FF" TextGlowRadius="0" TextBlur="0" TextOutlineAmount="0" /></Styles>
-  </Brush>
+  <!-- names in towns, names of areas, the chat -->
   <Brush Name="Calradia.Town.Name" Font="Galahad" FontSize="21" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
     <Styles><Style Name="Default" FontColor="#F6EEDDFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#120C08FF" TextOutlineAmount="0.18" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" /></Styles>
   </Brush>

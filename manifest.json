@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.29",
-  "released": "2026-12-30T19:14:34Z",
-  "notes": "Fits the new Bannerlord v1.5.8, and still v1.5.7. Fights go on more reliably when somebody loses the connection, and nobody loses more soldiers than really fell. Everybody needs this version.",
+  "version": "0.9.30",
+  "released": "2026-12-30T23:20:16Z",
+  "notes": "Storage Keepers in every city: rent a storage for 50,000 gold a week, 1,000 things fit in, one for each city. The windows and menus look like the original game now, and the launcher too. Long talks on the map no longer crash the game. Everybody needs this version.",
   "server": "https://scheme-wagon-ballet-nerve.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -25,8 +25,8 @@
     },
     {
       "path": "GUI/Brushes/CalradiaOnline.xml",
-      "size": 10382,
-      "sha256": "dc401540f8021d40f0c3bbce258621046c04305f76752809486912253a8daa59"
+      "size": 9150,
+      "sha256": "3d85d1eee9f0da39121b02d54f4203ca5b83139b9ace60454b0f4905d368781e"
     },
     {
       "path": "GUI/Prefabs/CalradiaAreaNames.xml",
@@ -40,8 +40,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaBanner.xml",
-      "size": 45214,
-      "sha256": "fc80b8860f632921e7230d3bed765563250a3e686b00ee7aaf386fdca4be879c"
+      "size": 27721,
+      "sha256": "4be50e0880f61c47f51aec0739905998d5c0f84b3260f45cef4eb1f06a7e4401"
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleBoard.xml",
@@ -95,8 +95,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaCharacters.xml",
-      "size": 37434,
-      "sha256": "d3af6c0bcceb4a13533f972952d0c09f4569cc080ee4d44bfbfbdd135f7e6fa9"
+      "size": 22924,
+      "sha256": "ddc74bd6b93e4e06cf6e9f82ea24a2e9cd19cf68616a3869800397727d39b2dc"
     },
     {
       "path": "GUI/Prefabs/CalradiaChat.xml",
@@ -125,23 +125,18 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaGroup.xml",
-      "size": 4964,
-      "sha256": "6d698c32b0b3f9ae1bf2104719b2af564a64f6960d30cb2378ea38bfa6b37d50"
+      "size": 5171,
+      "sha256": "6f1d41c17ad932be0551dc8d860303e9c57b2ba59fbde6b1618b06a44bb4d298"
     },
     {
       "path": "GUI/Prefabs/CalradiaHall.xml",
-      "size": 30336,
-      "sha256": "f4bfb7184df79f08f1c82edcebbdea968ee48287df2b1a8ebf01f688d100a4d1"
+      "size": 14745,
+      "sha256": "adf4c4d0f655d8bc04fadee22d10a17f59f79753ac09210a41ff27ce87944e13"
     },
     {
       "path": "GUI/Prefabs/CalradiaKingdom.xml",
       "size": 27568,
       "sha256": "cc9e3665ff3d46af42f605eccbe880051a56e36d3c30d2faff23384c30b96f0d"
-    },
-    {
-      "path": "GUI/Prefabs/CalradiaMapTalk.xml",
-      "size": 1085,
-      "sha256": "81bcc3ea9e930982a0c4da628a334a4395df8560a6c84f6e7ac217efa1da24e6"
     },
     {
       "path": "GUI/Prefabs/CalradiaOath.xml",
@@ -170,13 +165,13 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaPrice.xml",
-      "size": 4363,
-      "sha256": "e5de63a4793f78b60be3db95a125f9d2bb06d57ed2c4256b38132a34f62fdb08"
+      "size": 5656,
+      "sha256": "35a56b52d75769086b66c497c23e5ff54fcd23fe23f111e013747ab6b4f23d76"
     },
     {
       "path": "GUI/Prefabs/CalradiaQuest.xml",
-      "size": 3299,
-      "sha256": "0f235e988d90c94386bf9a1ee16356e8ddf57f58e1dec4c046cf2be6cde9c382"
+      "size": 2542,
+      "sha256": "e1a2f74fb40ea9a5bf4aa10d2877c5ba6a3e690fb64a95ea8c822fbb625796b9"
     },
     {
       "path": "GUI/Prefabs/CalradiaSidesBar.xml",
@@ -190,38 +185,18 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaSteward.xml",
-      "size": 81842,
-      "sha256": "3b082286ddef9d51778f85d2b34151a0e9351498e4e2a30c1a3aeec81968c90c"
+      "size": 62109,
+      "sha256": "7e5e80167eaab3e7f6943b54fa68f1ddee57ec0b201abd30424a64200ddd09cc"
     },
     {
       "path": "GUI/Prefabs/CalradiaStore.xml",
-      "size": 26141,
-      "sha256": "b08e17316df5d017136f904755d4c0a6680f22aa970eb43781245c63bedec582"
+      "size": 26137,
+      "sha256": "ff9a18fd6c7ebe31a127d6bdf389007b1df793d11fed341554dee71708c9a1fc"
     },
     {
       "path": "GUI/Prefabs/CalradiaSurrender.xml",
       "size": 4545,
       "sha256": "1e14cd4ea49b69a73b596a4f4df76138af73f53dc9610225884cc1b062c7e252"
-    },
-    {
-      "path": "GUI/Prefabs/CalradiaTalk.xml",
-      "size": 11640,
-      "sha256": "4e59f9b02a78f39b5937178f32a8832f87dfa34e7e177dd7a346672a7e020aa9"
-    },
-    {
-      "path": "GUI/Prefabs/CalradiaTalkLine.xml",
-      "size": 9540,
-      "sha256": "fbea7180c54b475202c3e799f232e39fd518ae53d0ccd6b9684e3af1afae0fc3"
-    },
-    {
-      "path": "GUI/Prefabs/CalradiaTownMenu.xml",
-      "size": 13125,
-      "sha256": "41b00df6e6d0684907fe5cb8d45eedd7e865854f138d57b2e06c4753f14b415e"
-    },
-    {
-      "path": "GUI/Prefabs/CalradiaTownMenuLine.xml",
-      "size": 5115,
-      "sha256": "eceacf675d1b57e61507a9ded90369511b38c00dfacbbfa75ef9e566f256b000"
     },
     {
       "path": "GUI/Prefabs/CalradiaTownNames.xml",
@@ -252,11 +227,6 @@
       "path": "GUI/Soft/colours.txt",
       "size": 618,
       "sha256": "552c1d2323d4d781029df8038e5109e7376ecada7bb5d98d96fa9cbb92cf993f"
-    },
-    {
-      "path": "GUI/Soft/fade.png",
-      "size": 6397,
-      "sha256": "b1533cc6d5cd46423cb070194933d99988c0e148e926f6d9c78062412c2c806f"
     },
     {
       "path": "GUI/Soft/soft.png",
@@ -441,18 +411,18 @@
     {
       "path": "SubModule.xml",
       "size": 2591,
-      "sha256": "bc545b86cc1dc2b8ed26e7a08ba46a0048cbd5dc4d21936919bd0f52e37f2eb4"
+      "sha256": "9c882bc2c2c6dba24938e6e40539cf3d4eaba0d3d3012133c62aff7d4aefd45f"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 2191872,
-      "sha256": "e9d9f9f69aaa9500665a955b2a7362ce626ad6926bdb1f72c32d287f8897e2ef"
+      "size": 2202624,
+      "sha256": "831a53499a3435e507ce8b3088bc4f1148c9d9f7bc27611cb666e4e0b1cdb542"
     }
   ],
   "launcher": {
-    "version": "1.4.1",
+    "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
-    "size": 576000,
-    "sha256": "c9e30d8bd2dce12ff2888e5d39ffaa3c712761ff25f5e17272fef8ddcb0a1e27"
+    "size": 582144,
+    "sha256": "6a51c10cd6f925221364e3d30005157bb2816c710f032e6f1624573e6a9344e5"
   }
 }
