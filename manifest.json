@@ -2,13 +2,13 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.28",
-  "released": "2026-12-30T14:01:27Z",
-  "notes": "Bandit hideouts: follow the smoke, sneak in, beat the chief. Four bosses in the desert and in the North, with loot that is only safe in a city. Everybody needs this version.",
+  "version": "0.9.29",
+  "released": "2026-12-30T19:14:34Z",
+  "notes": "Fits the new Bannerlord v1.5.8, and still v1.5.7. Fights go on more reliably when somebody loses the connection, and nobody loses more soldiers than really fell. Everybody needs this version.",
   "server": "https://scheme-wagon-ballet-nerve.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
-    "max": "v1.5.7"
+    "max": "v1.5.8"
   },
   "moduleId": "CalradiaOnline",
   "modules": [],
@@ -441,18 +441,18 @@
     {
       "path": "SubModule.xml",
       "size": 2591,
-      "sha256": "8a2851c8237fe805b213af85c6fa8b3ff0d895aa1d88f797cdc7b33592528c16"
+      "sha256": "bc545b86cc1dc2b8ed26e7a08ba46a0048cbd5dc4d21936919bd0f52e37f2eb4"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 2189824,
-      "sha256": "f6a6290d38c703ee445a0c32ce7205928c1cc1736d3734911c2b814563a20047"
+      "size": 2191872,
+      "sha256": "e9d9f9f69aaa9500665a955b2a7362ce626ad6926bdb1f72c32d287f8897e2ef"
     }
   ],
   "launcher": {
     "version": "1.4.1",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 576000,
-    "sha256": "83053dab491cefee17f6c15f6634b2ea528dbf0698f39423a22ebe2ce8d0633b"
+    "sha256": "c9e30d8bd2dce12ff2888e5d39ffaa3c712761ff25f5e17272fef8ddcb0a1e27"
   }
 }
