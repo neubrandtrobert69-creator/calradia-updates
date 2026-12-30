@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What the bosses bring (docs/BOSSES.md). They come only from the server; their pictures are made by Module/Online/FurniturePictures.cs and TreasurePictures.cs out of the player's own game. -->
+<Items>
+  <Item id="co_old_coin" name="{=!}Old coin" mesh="merchandise_gold" value="1" weight="0.01" is_merchandise="false" Type="Book"><Flags /></Item>
+  <Item id="co_oath_ring" name="{=!}Oath ring" mesh="merchandise_gold" value="1" weight="0.1" is_merchandise="false" Type="Book"><Flags /></Item>
+  <Item id="co_hot_wine" name="{=!}Hot wine" mesh="bd_sturgia_horn_cup" value="1" weight="0.5" is_merchandise="false" Type="Book"><Flags /></Item>
+</Items>

@@ -1,0 +1,80 @@
+<Prefab>
+ <!-- Made by Design/style/boss.py: the Collector's table and the chests of the North, out of the parts of the game's own window with cards. -->
+ <Window>
+  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsShown">
+   <Children>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.6"/>
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@Wide" SuggestedHeight="770" HorizontalAlignment="Center" VerticalAlignment="Center">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="35" MarginBottom="40" MarginRight="35">
+       <Children>
+        <ImageWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="StdAssets\Popup\order_popup_canvas"/>
+        <ImageWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="StdAssets\Popup\canvas_gradient"/>
+        <ImageWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-20" MarginTop="-20" MarginRight="-20" MarginBottom="-20" Sprite="frame_9"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="45" MarginTop="10" Brush="InventoryHeaderFontBrush" Brush.FontSize="34" Brush.TextHorizontalAlignment="Center" Text="@TitleText"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" MarginTop="56" MarginLeft="40" MarginRight="40" Brush="ClanCardSelectionPopup.Property.Text" Brush.FontSize="22" Brush.FontColor="#C9BFA8FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@AboutText"/>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" HorizontalAlignment="Center" StackLayout.LayoutMethod="HorizontalLeftToRight" SuggestedHeight="480" MarginTop="98" DataSource="{Cards}">
+         <ItemTemplate>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="290" SuggestedHeight="480" MarginLeft="5" MarginRight="5">
+           <Children>
+            <BrushWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Crafting.Order.Card"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="250" VerticalAlignment="Bottom" MarginLeft="2" MarginRight="2" MarginBottom="2" Sprite="scrollable_field_gradient_9"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="62" MarginLeft="12" MarginRight="12" MarginTop="10" Brush="ClanCardSelectionPopup.ItemTitle.Text" Brush.FontSize="25" Brush.TextVerticalAlignment="Center" Text="@NameText"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="24" MarginTop="72" IsVisible="@IsLow" Brush="ClanCardSelectionPopup.Property.Text" Brush.FontSize="20" Brush.FontColor="#C9BFA8FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@RankText"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="24" MarginTop="72" IsVisible="@IsMiddle" Brush="ClanCardSelectionPopup.Property.Text" Brush.FontSize="20" Brush.FontColor="#7FB2E5FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@RankText"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="24" MarginTop="72" IsVisible="@IsHigh" Brush="ClanCardSelectionPopup.Property.Text" Brush.FontSize="20" Brush.FontColor="#E8B84AFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@RankText"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="24" MarginTop="72" IsVisible="@IsMaster" Brush="ClanCardSelectionPopup.Property.Text" Brush.FontSize="20" Brush.FontColor="#FF8A3CFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@RankText"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="236" SuggestedHeight="112" HorizontalAlignment="Center" MarginTop="102" IsVisible="@IsItem">
+             <Children>
+              <ImageIdentifierWidget DataSource="{Picture}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+             </Children>
+            </Widget>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="150" SuggestedHeight="112" HorizontalAlignment="Center" MarginTop="102" IsVisible="@IsTroop">
+             <Children>
+              <ImageIdentifierWidget DataSource="{Face}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+             </Children>
+            </Widget>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" MarginLeft="15" MarginRight="15" MarginTop="224" IsVisible="@HasFacts" Sprite="BlankWhiteSquare_9" Color="#F09A29FF"/>
+            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" MarginTop="234" MarginLeft="18" MarginRight="18" DataSource="{Facts}">
+             <ItemTemplate>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="27">
+               <Children>
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ClanCardSelectionPopup.Property.Text" Brush.FontSize="20" Brush.FontColor="#C9BFA8FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@Name"/>
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="ClanCardSelectionPopup.Property.Text" Brush.FontSize="20" Brush.FontColor="#F9E1C5FF" Brush.TextHorizontalAlignment="Right" Brush.TextVerticalAlignment="Center" Text="@Value"/>
+               </Children>
+              </Widget>
+             </ItemTemplate>
+            </ListPanel>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="60" MarginTop="250" MarginLeft="20" MarginRight="20" IsVisible="@HasNote" Brush="ClanCardSelectionPopup.Property.Text" Brush.FontSize="20" Brush.FontColor="#C9BFA8FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@NoteText"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="2" MarginRight="2" MarginTop="2" MarginBottom="2" IsVisible="@IsPassed" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.55"/>
+            <ButtonWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginBottom="100" IsVisible="@HasHint" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint"/>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="250" SuggestedHeight="42" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="58" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteFirst" IsVisible="@HasFirst" IsEnabled="@CanFirst">
+             <Children>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="@FirstText"/>
+             </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="250" SuggestedHeight="36" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="12" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteSecond" IsVisible="@HasSecond" IsEnabled="@CanSecond">
+             <Children>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="@SecondText"/>
+             </Children>
+            </ButtonWidget>
+           </Children>
+          </Widget>
+         </ItemTemplate>
+        </ListPanel>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" VerticalAlignment="Bottom" MarginBottom="66" MarginLeft="40" MarginRight="40" Brush="ClanCardSelectionPopup.Property.Text" Brush.FontSize="26" Brush.FontColor="#F9E1C5FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@PurseText"/>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="430" SuggestedHeight="40" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="22" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteSkip" IsVisible="@HasSkip" IsEnabled="@CanSkip">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="@SkipText"/>
+         </Children>
+        </ButtonWidget>
+       </Children>
+      </Widget>
+      <Standard.PopupCloseButton VerticalAlignment="Bottom" PositionYOffset="26" Parameter.ButtonAction="ExecuteClose" Parameter.ButtonText="@DoneText" Parameter.InputKeyDataSource="{DoneInputKey}"/>
+      <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="70" SuggestedHeight="70" HorizontalAlignment="Right" VerticalAlignment="Top" Brush="Popup.CloseButton" Command.Click="ExecuteClose"/>
+     </Children>
+    </Widget>
+   </Children>
+  </Widget>
+ </Window>
+</Prefab>

@@ -1,0 +1,48 @@
+<Prefab>
+ <!-- Made by Design/style/boss.py: on the map: the name of the region, what is not safe yet, a boss who comes back, and the plate at an oasis or a camp fire. -->
+ <Window>
+  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+   <Children>
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="900" SuggestedHeight="112" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="8" IsVisible="@HasRegion">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="720" SuggestedHeight="196" HorizontalAlignment="Center" MarginTop="-40" IsVisible="@IsFree" Sprite="CalradiaSoft\mist" Color="#0B1016FF" AlphaFactor="0.62"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="560" SuggestedHeight="120" HorizontalAlignment="Center" MarginTop="-40" IsVisible="@IsTame" Sprite="CalradiaSoft\mist" Color="#0B1016FF" AlphaFactor="0.5"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" Brush="Calradia.Town.Name" Brush.FontSize="30" Brush.FontColor="#F1E8D4FF" Brush.TextHorizontalAlignment="Center" Text="@RegionText"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="28" MarginTop="37" IsVisible="@IsFree" Brush="Calradia.Town.Name" Brush.FontSize="22" Brush.FontColor="#FF7A6AFF" Brush.TextHorizontalAlignment="Center" Text="@LandText"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="28" MarginTop="37" IsVisible="@IsTame" Brush="Calradia.Town.Name" Brush.FontSize="20" Brush.FontColor="#D8C6A0FF" Brush.TextHorizontalAlignment="Center" Text="@LandText"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26" MarginTop="66" IsVisible="@HasRisk" Brush="Calradia.Town.Name" Brush.FontSize="20" Brush.FontColor="#FFBE78FF" Brush.TextHorizontalAlignment="Center" Text="@RiskText"/>
+     </Children>
+    </Widget>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="560" SuggestedHeight="112" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="96" IsOpen="@IsShown" Rise="16" Seconds="0.35">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.72"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Top" PositionYOffset="-6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Bottom" PositionYOffset="6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" MarginTop="8" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="26" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Center" Text="@TitleText"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="26" MarginTop="40" Brush.TextVerticalAlignment="Center" Brush="AgentHUD.Interaction.Text" Brush.FontSize="19" Brush.FontColor="#D6CFC0FF" Brush.TextHorizontalAlignment="Center" Text="@BodyText"/>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" HorizontalAlignment="Center" StackLayout.LayoutMethod="HorizontalLeftToRight" SuggestedHeight="38" MarginTop="68">
+       <Children>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="210" SuggestedHeight="36" MarginLeft="5" MarginRight="5" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteFire" IsVisible="@HasFire">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="Recruit"/>
+         </Children>
+        </ButtonWidget>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="210" SuggestedHeight="36" MarginLeft="5" MarginRight="5" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteOath" IsVisible="@HasFire">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="Take the oath"/>
+         </Children>
+        </ButtonWidget>
+       </Children>
+      </ListPanel>
+     </Children>
+    </SoftShowWidget>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="900" SuggestedHeight="40" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="@NoticeTop" MarginLeft="@NoticeLeft" IsOpen="@IsNotice" Rise="-10" Seconds="0.35">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="-70" MarginRight="-70" MarginTop="-24" MarginBottom="-24" Sprite="CalradiaSoft\mist" Color="#0B1016FF" AlphaFactor="0.72"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Calradia.Town.Name" Brush.FontSize="22" Brush.FontColor="#FFBE78FF" Brush.TextHorizontalAlignment="Center" Text="@NoticeText"/>
+     </Children>
+    </SoftShowWidget>
+   </Children>
+  </Widget>
+ </Window>
+</Prefab>

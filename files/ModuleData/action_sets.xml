@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- How fighters hold a couched lance: exactly as in the game's version 1.2.12, which had one couch for everybody, on horses and camels (docs/OLD-COUCH.md). The movements: AssetPackages/calradia_couch.tpac. Module/Online/OldCouchLook.cs gives these sets to the fighters. -->
+<action_sets>
+	<action_set id="as_co_warrior" base_set="as_human_warrior">
+		<action type="act_lancer_ride_4" animation="co_couch" />
+		<action type="act_lancer_ride_4_shake" animation="co_couch_shake" />
+		<action type="act_lancer_ride_4_hand_shield" animation="co_couch" />
+		<action type="act_lancer_ride_4_hand_shield_shake" animation="co_couch_shake" />
+		<action type="act_lancer_ride_4_no_shield" animation="co_couch" />
+		<action type="act_lancer_ride_4_no_shield_shake" animation="co_couch_shake" />
+		<action type="act_camel_lancer_ride_4" animation="co_couch" />
+		<action type="act_camel_lancer_ride_4_shake" animation="co_couch_shake" />
+		<action type="act_camel_lancer_ride_4_hand_shield" animation="co_couch" />
+		<action type="act_camel_lancer_ride_4_hand_shield_shake" animation="co_couch_shake" />
+		<action type="act_camel_lancer_ride_4_no_shield" animation="co_couch" />
+		<action type="act_camel_lancer_ride_4_no_shield_shake" animation="co_couch_shake" />
+		<action type="act_camel_lancer_charge_parried" animation="lancer_charge_parried" />
+	</action_set>
+	<action_set id="as_co_female_warrior" base_set="as_human_female_warrior">
+		<action type="act_lancer_ride_4" animation="co_couch" />
+		<action type="act_lancer_ride_4_shake" animation="co_couch_shake" />
+		<action type="act_lancer_ride_4_hand_shield" animation="co_couch" />
+		<action type="act_lancer_ride_4_hand_shield_shake" animation="co_couch_shake" />
+		<action type="act_lancer_ride_4_no_shield" animation="co_couch" />
+		<action type="act_lancer_ride_4_no_shield_shake" animation="co_couch_shake" />
+		<action type="act_camel_lancer_ride_4" animation="co_couch" />
+		<action type="act_camel_lancer_ride_4_shake" animation="co_couch_shake" />
+		<action type="act_camel_lancer_ride_4_hand_shield" animation="co_couch" />
+		<action type="act_camel_lancer_ride_4_hand_shield_shake" animation="co_couch_shake" />
+		<action type="act_camel_lancer_ride_4_no_shield" animation="co_couch" />
+		<action type="act_camel_lancer_ride_4_no_shield_shake" animation="co_couch_shake" />
+		<action type="act_camel_lancer_charge_parried" animation="lancer_charge_parried" />
+	</action_set>
+</action_sets>

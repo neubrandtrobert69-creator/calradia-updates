@@ -1,0 +1,10 @@
+<Prefab>
+ <!-- Made by Design/style/boss.py: the oath, in the window of the game for upgrading troops. -->
+ <Window>
+  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+   <Children>
+    <PartyTroopManagerPopUp Parameter.PanelDataSource="{Oath}"/>
+   </Children>
+  </Widget>
+ </Window>
+</Prefab>

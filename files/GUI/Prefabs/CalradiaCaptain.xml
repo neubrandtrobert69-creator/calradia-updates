@@ -16,6 +16,28 @@
       </Widget>
      </Children>
     </SoftShowWidget>
+    <SoftShowWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="900" SuggestedHeight="46" HorizontalAlignment="Center" VerticalAlignment="Top" MarginTop="150" IsOpen="@HasLine" Slide="0" Rise="-16" Seconds="0.25">
+     <Children>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" HorizontalFlip="true" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#3A1410F0"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="General\InitialMenu\main_menu_gradient_left" Color="#3A1410F0"/>
+       </Children>
+      </ListPanel>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.Text" Brush.FontSize="26" Brush.FontColor="#FFD9A0FF" Brush.TextHorizontalAlignment="Center" Text="@LineText"/>
+     </Children>
+    </SoftShowWidget>
+    <SoftFloatWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="46" HorizontalAlignment="Left" VerticalAlignment="Top" At="@MarkAt" Light="@MarkAlpha">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="34" SuggestedHeight="34" HorizontalAlignment="Center">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\dot" Color="#B9861FF0"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\mark_ring" Color="#FFF0C8FF"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="16" SuggestedHeight="16" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="CalradiaSoft\dot" Color="#2A1A05FF"/>
+       </Children>
+      </Widget>
+     </Children>
+    </SoftFloatWidget>
     <SoftFloatWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="44" SuggestedHeight="52" HorizontalAlignment="Left" VerticalAlignment="Top" At="@Position" Light="@Alpha">
      <Children>
       <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Center">

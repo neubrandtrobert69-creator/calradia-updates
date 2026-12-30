@@ -1,0 +1,18 @@
+<Prefab>
+ <!-- Made by Design/style/boss.py: the names of the areas of the desert and the North, seen from far up. Code: Module/Screens/AreaNames.cs. -->
+ <Window>
+  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+   <Children>
+    <Widget DataSource="{Names}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+     <ItemTemplate>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="520" SuggestedHeight="60" IsVisible="@IsShown" PositionXOffset="@X" PositionYOffset="@Y">
+       <Children>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Calradia.Area.Name" Brush.FontSize="42" Brush.FontColor="#F6EBD2FF" Brush.TextHorizontalAlignment="Center" Brush.GlobalAlphaFactor="@Alpha" Text="@NameText"/>
+       </Children>
+      </Widget>
+     </ItemTemplate>
+    </Widget>
+   </Children>
+  </Widget>
+ </Window>
+</Prefab>

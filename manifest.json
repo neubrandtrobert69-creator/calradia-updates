@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.27",
-  "released": "2026-12-28T17:16:05Z",
-  "notes": "Work in the villages with real tools: woodcutting, mining, fishing, farming and hunting. Villages have levels 1 to 3, there are five new skills, and ordered goods travel by caravan to your storage. Everybody needs this version.",
+  "version": "0.9.28",
+  "released": "2026-12-30T14:01:27Z",
+  "notes": "Bandit hideouts: follow the smoke, sneak in, beat the chief. Four bosses in the desert and in the North, with loot that is only safe in a city. Everybody needs this version.",
   "server": "https://scheme-wagon-ballet-nerve.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -14,14 +14,24 @@
   "modules": [],
   "files": [
     {
+      "path": "AssetPackages/calradia_couch.tpac",
+      "size": 5603,
+      "sha256": "615a5aac3ba5fb74d6f12052a80350a6cfc0c1c8e918924edde012c28e0b0af9"
+    },
+    {
       "path": "GUI/Backgrounds/character_screen_v2.png",
       "size": 3445218,
       "sha256": "7cca6fe0262db6ab0112a8ac0c4da0ce51a6fb17f6e2bdb851a1b114a4125aaa"
     },
     {
       "path": "GUI/Brushes/CalradiaOnline.xml",
-      "size": 7075,
-      "sha256": "d73525a56bdebb3ef5deca8edcffca6f441787aef70ebbaceb83bae2047d031c"
+      "size": 10382,
+      "sha256": "dc401540f8021d40f0c3bbce258621046c04305f76752809486912253a8daa59"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaAreaNames.xml",
+      "size": 1041,
+      "sha256": "f29636e7ff61cf424c55cc6e565f2020c5b2945cd9a850478cbd786b43da4924"
     },
     {
       "path": "GUI/Prefabs/CalradiaArmy.xml",
@@ -59,9 +69,24 @@
       "sha256": "7c8d69338b2eeda6fb20fdf35795b239f07d526ed1d8b8eb5506b321249b73fa"
     },
     {
+      "path": "GUI/Prefabs/CalradiaBossPlate.xml",
+      "size": 5993,
+      "sha256": "754233112c948fb61c490b4508083bccce64387755a9e6fb71d8ec542060a20c"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaCamp.xml",
+      "size": 13263,
+      "sha256": "ae48f95a2efbc78cabc5249e69d464c3b009e12427de702367071719222a2361"
+    },
+    {
       "path": "GUI/Prefabs/CalradiaCaptain.xml",
-      "size": 2911,
-      "sha256": "75bd70f676f8e711f0ef3b9ddec2c94bfb10442a441887f55a904fbecb7f47cc"
+      "size": 5110,
+      "sha256": "f80f6ce06c1d2a495247566974ab788144544f9af37523d11495579a31c66b82"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaCards.xml",
+      "size": 10585,
+      "sha256": "fec0608943ca7ab6d0bee06f128bb4717aa86b681b66abfdbaa7dbf42740e841"
     },
     {
       "path": "GUI/Prefabs/CalradiaCharacterSelect.xml",
@@ -75,8 +100,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaChat.xml",
-      "size": 16777,
-      "sha256": "83ba12cd9248a6b033757bcf28fce59906e5469c2985cc2d9bec934e2835ab44"
+      "size": 17345,
+      "sha256": "71c9a5e33c4884ee741519cdf162a0ca85020ca74cae4b0967961fc963affa1f"
     },
     {
       "path": "GUI/Prefabs/CalradiaClan.xml",
@@ -119,9 +144,14 @@
       "sha256": "81bcc3ea9e930982a0c4da628a334a4395df8560a6c84f6e7ac217efa1da24e6"
     },
     {
+      "path": "GUI/Prefabs/CalradiaOath.xml",
+      "size": 349,
+      "sha256": "9ccc6528250727a40efa6fc75b36b6781cfe48aad2f8fe598ba8e40e9b8bf5cd"
+    },
+    {
       "path": "GUI/Prefabs/CalradiaOrders.xml",
-      "size": 38317,
-      "sha256": "b03776339db3d531f8da86307e24961e97928b0a89a8e6b463990a36aa7b3691"
+      "size": 30107,
+      "sha256": "f4443c77d1e24de18733fbfd186ac2ffcbefd76173bdbd06dd3f6998ff38c4ec"
     },
     {
       "path": "GUI/Prefabs/CalradiaPlayerMenu.xml",
@@ -154,14 +184,19 @@
       "sha256": "1e8abb014c6c53c28d9c713117ba7c29f5630cedd09c7a8771f710c6739b0ea5"
     },
     {
+      "path": "GUI/Prefabs/CalradiaSkill.xml",
+      "size": 2738,
+      "sha256": "9ada083823bb55e1f78a42d92ae87068663607e19d0eb8de2772ccfdbecec7ad"
+    },
+    {
       "path": "GUI/Prefabs/CalradiaSteward.xml",
       "size": 81842,
       "sha256": "3b082286ddef9d51778f85d2b34151a0e9351498e4e2a30c1a3aeec81968c90c"
     },
     {
       "path": "GUI/Prefabs/CalradiaStore.xml",
-      "size": 34747,
-      "sha256": "d13fb1c48819e47042378aa4cf609885efa3feab1c035dcae20679fb110bbf0b"
+      "size": 26141,
+      "sha256": "b08e17316df5d017136f904755d4c0a6680f22aa970eb43781245c63bedec582"
     },
     {
       "path": "GUI/Prefabs/CalradiaSurrender.xml",
@@ -225,18 +260,48 @@
     },
     {
       "path": "GUI/Soft/soft.png",
-      "size": 258942,
-      "sha256": "8a8cde3de3d5e0dd299def86883d1c2fd5ec42df740c782f70fbc8928ba7c888"
+      "size": 278768,
+      "sha256": "27fd48bbc5120b21d15cc2e0775242ad39baef7a793e5c55e966d2fe9932df31"
     },
     {
       "path": "GUI/Soft/soft.txt",
-      "size": 1598,
-      "sha256": "e8557789bbdbde3dd55f81f7c0329ecaf30e1afe57def1d66bf964726621ed42"
+      "size": 1718,
+      "sha256": "5ed226362224775a34251949974e1f34ce955ef76e5c5a23ef415356fd1920eb"
+    },
+    {
+      "path": "ModuleData/action_sets.xml",
+      "size": 2490,
+      "sha256": "625ed6011c49723a15c24142944a707e13bceb4a0c64d798472e58dc8c51a289"
     },
     {
       "path": "ModuleData/banner_parts.xml",
       "size": 80792,
       "sha256": "b11e9e07770f1556746df48129a6ea5886e21d9f8a919c9502798d48ebdfa832"
+    },
+    {
+      "path": "ModuleData/boss_gear.xml",
+      "size": 13647,
+      "sha256": "bf299d6b5f2a33292b8bb6793f00303759584ec563b83e9a2669869f7eb2ea59"
+    },
+    {
+      "path": "ModuleData/boss_items.xml",
+      "size": 691,
+      "sha256": "e6fe8709b333581fd4646e83d972a0450b59e6023eda9ca194d5bd5421d8c3f5"
+    },
+    {
+      "path": "ModuleData/boss_marks.xml",
+      "size": 398,
+      "sha256": "f19371e17da3e73a431c4c3355fa0776e153b4edc8375f14cc17b12aa01025fc"
+    },
+    {
+      "path": "ModuleData/boss_troops.xml",
+      "size": 35821,
+      "sha256": "3e75207fbe573f2385c71065af3ba9e05f92546e1bba6751dc66210b641511a7"
+    },
+    {
+      "path": "ModuleData/frostland.bin",
+      "size": 299195,
+      "sha256": "51553710b30cf94f507324112a9cf0fe53bf9f14e267b381ffd956e64e4a9d03"
     },
     {
       "path": "ModuleData/furniture.xml",
@@ -250,8 +315,8 @@
     },
     {
       "path": "ModuleData/project.mbproj",
-      "size": 259,
-      "sha256": "263d98753cd71b1f92c8d2e36cbcd3b4b81885d5e3f6921fec4a65523deb30e1"
+      "size": 344,
+      "sha256": "77064c3e6b0216496026966c3dcfb7c68145dad9a98965b405aafc1b74a57e95"
     },
     {
       "path": "ModuleData/work_tools.xml",
@@ -375,19 +440,19 @@
     },
     {
       "path": "SubModule.xml",
-      "size": 1575,
-      "sha256": "8cb3070222435826978e12959538cb0cd6bdd1d76a989262560b55c0b9724d77"
+      "size": 2591,
+      "sha256": "8a2851c8237fe805b213af85c6fa8b3ff0d895aa1d88f797cdc7b33592528c16"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 1816576,
-      "sha256": "310397a434c89cc013f8b0bc3eb9ea86b58a1ad2644a8576bbee0e36cef18bad"
+      "size": 2189824,
+      "sha256": "f6a6290d38c703ee445a0c32ce7205928c1cc1736d3734911c2b814563a20047"
     }
   ],
   "launcher": {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "path": "launcher/CalradiaOnlineLauncher.exe",
-    "size": 556032,
-    "sha256": "2a649aa0a18499f0b9fa88b71006755ced21b04fe8536691a806326650beaa7e"
+    "size": 576000,
+    "sha256": "83053dab491cefee17f6c15f6634b2ea528dbf0698f39423a22ebe2ce8d0633b"
   }
 }

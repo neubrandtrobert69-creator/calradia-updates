@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The mark of everything that was won in the desert or the North and was not in a city yet (BossGoods.AtRisk, docs/BOSSES.md). It changes nothing about the thing itself. -->
+<ItemModifiers>
+  <ItemModifier id="co_at_risk" name="{=!}{ITEMNAME} (at risk)" loot_drop_score="0" production_drop_score="0" price_factor="1.0" quality="common" />
+</ItemModifiers>

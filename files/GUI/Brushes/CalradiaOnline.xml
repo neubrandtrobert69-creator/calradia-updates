@@ -85,8 +85,26 @@
   <Brush Name="Calradia.Town.Name" Font="Galahad" FontSize="21" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
     <Styles><Style Name="Default" FontColor="#F6EEDDFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#120C08FF" TextOutlineAmount="0.18" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" /></Styles>
   </Brush>
+  <Brush Name="Calradia.Area.Name" Font="Galahad" FontSize="42" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles><Style Name="Default" FontColor="#F6EBD2FF" TextGlowColor="#120C08FF" TextGlowRadius="0.35" TextBlur="0.2" TextOutlineColor="#120C08FF" TextOutlineAmount="0.16" TextShadowOffset="2" TextShadowAngle="45" TextShadowColor="#000000FF" /></Styles>
+  </Brush>
   <Brush Name="Calradia.Chat.Line" Font="FiraSansExtraCondensed-Regular" FontSize="21" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
     <Styles><Style Name="Default" FontColor="#E8E8E8FF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" /></Styles>
+  </Brush>
+  <Brush Name="Calradia.Chat.Loot" Font="FiraSansExtraCondensed-Regular" FontSize="21" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles><Style Name="Default" FontColor="#E8E8E8FF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Head" FontColor="#FFC445FF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Safe" FontColor="#9BE07FFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Lost" FontColor="#FF6B5CFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Risk" FontColor="#FFA24DFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Dim" FontColor="#A9B0B6FF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Good" FontColor="#D3CCBCFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Great" FontColor="#7FBCF2FF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Best" FontColor="#F0C24EFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Master" FontColor="#FF8A3CFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" /></Styles>
+  </Brush>
+  <Brush Name="Calradia.Bag.Risk" Font="Galahad" FontSize="32" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles><Style Name="Default" FontColor="#FF5A3EFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.35" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" /></Styles>
   </Brush>
   <Brush Name="Calradia.Town.Clan" Font="Galahad" FontSize="15" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
     <Styles><Style Name="Default" FontColor="#D8C6A0FF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#120C08FF" TextOutlineAmount="0.18" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" /></Styles>
