@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.35",
-  "released": "2026-12-31T12:13:52Z",
-  "notes": "Smithing and crafting: turn ore into bars at the furnace of every city, and forge your own weapons and armour at the anvil. The better you work, the better the piece. Everybody needs this version.",
+  "version": "0.9.36",
+  "released": "2026-12-31T13:43:24Z",
+  "notes": "Smithing and crafting: your work now starts at zero and grows with every good blow, and each quality gets easier as you level up. Old gear gives only a little metal when you melt it down. Everybody needs this version.",
   "server": "https://scheme-wagon-ballet-nerve.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -120,8 +120,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaForge.xml",
-      "size": 74682,
-      "sha256": "c8a250ed2efadec72a7bb6af2013448714dd9a579b2d91d65bc8ddeb0a37343f"
+      "size": 78567,
+      "sha256": "6f4cf4833ef94bfb0e1f6925303be97e18a40131018bc511a7be8b1151b81edd"
     },
     {
       "path": "GUI/Prefabs/CalradiaFurnish.xml",
@@ -831,18 +831,18 @@
     {
       "path": "SubModule.xml",
       "size": 3102,
-      "sha256": "a4a3615b9421845b80143f40befaff49670775f754d7ad64aaaf9a3d18a18e47"
+      "sha256": "c4b6681c616815f06f1f01eaf3b8381bacf9d0b2a9e1d7b0c54912eab2e76713"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 2964992,
-      "sha256": "ce17ce96ba7ece1ca98e7b67cd6d3c03e7b2d9ab278286f5b5cefba9e07cff7e"
+      "size": 2969600,
+      "sha256": "f67ddefc0252fc02db363deee2fe5924d76114f62b5d60d432b99504414969a7"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 591360,
-    "sha256": "b3d789ed79b0d132a962747989e7003c09004290cf3abe828de92a3e7bbde2f1"
+    "sha256": "4a6f170e139e45ba89c7dabfbe3536c69989028db0d3f0f64d025cd4d582dd25"
   }
 }

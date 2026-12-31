@@ -377,6 +377,35 @@
     </Widget>
     <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsFire">
      <Children>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="250" SuggestedHeight="40" HorizontalAlignment="Left" MarginLeft="-4" MarginTop="52" Brush="InventoryDefaultFontBrush" Brush.FontSize="30" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="Your work"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="250" SuggestedHeight="48" HorizontalAlignment="Left" MarginLeft="-4" MarginTop="90" Brush="InventoryDefaultFontBrush" Brush.FontSize="42" Brush.FontColor="@WorthColor" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@WorthText"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="130" SuggestedHeight="608" HorizontalAlignment="Left" MarginLeft="56" MarginTop="144">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="Crafting\progress_bar_bed"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="540" HorizontalAlignment="Center" VerticalAlignment="Center">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="@CanHeight" VerticalAlignment="Bottom" MarginBottom="8" Sprite="BlankWhiteSquare_9" Color="#D9882CFF" AlphaFactor="0.2"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="@WorkHeight" VerticalAlignment="Bottom" MarginBottom="8" Sprite="BlankWhiteSquare_9" Color="#D9882CFF"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="3" VerticalAlignment="Bottom" MarginBottom="@CanAt" Sprite="BlankWhiteSquare_9" Color="#FFF1CCFF"/>
+         </Children>
+        </Widget>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="Crafting\progress_bar_frame"/>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="330" SuggestedHeight="540" HorizontalAlignment="Left" MarginLeft="98" MarginTop="178">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DataSource="{Marks}">
+         <ItemTemplate>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" VerticalAlignment="Bottom" MarginBottom="@At">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="92" Brush="InventoryDefaultFontBrush" Brush.FontSize="25" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@Text"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="76" SuggestedHeight="3" HorizontalAlignment="Left" VerticalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="@Color"/>
+           </Children>
+          </Widget>
+         </ItemTemplate>
+        </Widget>
+       </Children>
+      </Widget>
       <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="760" SuggestedHeight="150" HorizontalAlignment="Center" MarginTop="26">
        <Children>
         <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.72"/>
@@ -419,7 +448,7 @@
         <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="Crafting\progress_bar_bed"/>
         <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="540" HorizontalAlignment="Center" VerticalAlignment="Center">
          <Children>
-          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="@FillHeight" VerticalAlignment="Bottom" MarginBottom="0" Sprite="BlankWhiteSquare_9" Color="@FillColor"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="@FillHeight" VerticalAlignment="Bottom" MarginBottom="8" Sprite="BlankWhiteSquare_9" Color="@FillColor"/>
           <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="@GoodHeight" VerticalAlignment="Bottom" MarginBottom="@GoodAt" Sprite="BlankWhiteSquare_9" Color="#FFD782FF" AlphaFactor="0.34"/>
           <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="@PerfectHeight" VerticalAlignment="Bottom" MarginBottom="@PerfectAt" Sprite="BlankWhiteSquare_9" Color="#FFF4C8FF" AlphaFactor="0.62"/>
           <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="3" VerticalAlignment="Bottom" MarginBottom="@GoodAt" Sprite="BlankWhiteSquare_9" Color="#FFD782FF"/>
@@ -537,7 +566,9 @@
         <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="Crafting\progress_bar_bed"/>
         <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="540" HorizontalAlignment="Center" VerticalAlignment="Center">
          <Children>
-          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="@FillHeight" VerticalAlignment="Bottom" MarginBottom="0" Sprite="BlankWhiteSquare_9" Color="@FillColor"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="@CanHeight" VerticalAlignment="Bottom" MarginBottom="8" Sprite="BlankWhiteSquare_9" Color="#D9882CFF" AlphaFactor="0.2"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="@WorkHeight" VerticalAlignment="Bottom" MarginBottom="8" Sprite="BlankWhiteSquare_9" Color="#D9882CFF"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="3" VerticalAlignment="Bottom" MarginBottom="@CanAt" Sprite="BlankWhiteSquare_9" Color="#FFF1CCFF"/>
          </Children>
         </Widget>
         <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="Crafting\progress_bar_frame"/>
