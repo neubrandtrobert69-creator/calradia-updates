@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.31",
-  "released": "2026-12-31T00:26:27Z",
-  "notes": "Fair fights by hand: whoever hits first stops the other one's blow, as in the original game. A hit is shown only when it really counts. Everybody needs this version.",
+  "version": "0.9.32",
+  "released": "2026-12-31T04:45:13Z",
+  "notes": "Fair fights by hand, part two: after a hit both can strike again at the same moment, whatever the ping. In long battles no hit stays unseen any more. Everybody needs this version.",
   "server": "https://scheme-wagon-ballet-nerve.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -411,18 +411,18 @@
     {
       "path": "SubModule.xml",
       "size": 2591,
-      "sha256": "6a3690f4eadac867c5fccedb85f6383948a99f0b43b4c31cfd552da1e787f6e1"
+      "sha256": "44542f3b475ae37bdc64a15c466dc77f720f44afd29f948cb8327fe2fa6a5252"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 2217984,
-      "sha256": "769a5766308c388c27a9454166684080efa056c331c574d952c2df005f8856d6"
+      "size": 2218496,
+      "sha256": "a78ba22453648aeb80ae210085886c3894cd7ce4bf908d91961e337fcadeebc9"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 582144,
-    "sha256": "74fe9a0c693e80dfe04a7d1acc0b2473360ab473bcc17bca23349183db96605b"
+    "sha256": "30b4e7e5c2cfb15cb10d21b05e39684b8c7c9ccb16fbb6db832b765c38e2ef5e"
   }
 }
