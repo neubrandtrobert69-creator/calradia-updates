@@ -1,0 +1,68 @@
+<Prefab>
+ <!-- Made by Design/style/hall.py: buying a home, the window of the clan hall for choosing a room. -->
+ <Window>
+  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+   <Children>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsChoosing" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.6"/>
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1000" SuggestedHeight="860" HorizontalAlignment="Center" VerticalAlignment="Center" IsVisible="@IsChoosing">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="StdAssets\Popup\order_popup_canvas"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="StdAssets\Popup\canvas_gradient"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="48" MarginTop="12" MarginLeft="30" MarginRight="30" Brush="Popup.Title.Text" Brush.TextVerticalAlignment="Center" Text="@TitleText"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="700" SuggestedHeight="23" HorizontalAlignment="Center" MarginTop="58" Sprite="StdAssets\Popup\divider"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="36" MarginRight="36" MarginTop="88" MarginBottom="92">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="440">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#0B0906FF"/>
+          <SoftRoomWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="3" MarginRight="3" MarginTop="3" MarginBottom="3" Room="@Room"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsLoading">
+           <Children>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#0B0906FF"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Popup.Description.Text" Brush.FontSize="22" Brush.FontColor="#B3A892FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="One moment..."/>
+           </Children>
+          </Widget>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="frame_9" ExtendLeft="14" ExtendTop="14" ExtendRight="14" ExtendBottom="14"/>
+         </Children>
+        </Widget>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="62" HorizontalAlignment="Center" MarginTop="456" IsVisible="@HasRooms" StackLayout.LayoutMethod="HorizontalLeftToRight" DataSource="{Rooms}">
+         <ItemTemplate>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="300" SuggestedHeight="62" MarginLeft="8" MarginRight="8" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Crafting.Order.Card" Command.Click="ExecuteSelect" IsSelected="@IsSelected">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Popup.Title.Text" Brush.FontSize="25" Brush.FontColor="#E4C59BFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@NameText"/>
+           </Children>
+          </ButtonWidget>
+         </ItemTemplate>
+        </ListPanel>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="62" MarginTop="456" IsVisible="@HasOneRoom" Brush="Popup.Title.Text" Brush.FontSize="28" Brush.FontColor="#E4C59BFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@RoomText"/>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="40" HorizontalAlignment="Center" MarginTop="534" StackLayout.LayoutMethod="HorizontalLeftToRight">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="14" Brush="Popup.Description.Text" Brush.FontSize="24" Brush.FontColor="#B3A892FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="Price"/>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="Popup.Description.Text" Brush.FontSize="30" Brush.FontColor="#E4C59BFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@PriceText"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="26" SuggestedHeight="26" VerticalAlignment="Center" Sprite="General\Icons\Coin@2x"/>
+         </Children>
+        </ListPanel>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="84" MarginLeft="60" MarginRight="60" MarginTop="584" Brush="Popup.Description.Text" Brush.FontSize="22" Brush.FontColor="#F1E9DAFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@InfoText"/>
+       </Children>
+      </Widget>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="64" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="14" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="300" SuggestedHeight="64" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Popup.Cancel.Button.NineGrid" Command.Click="ExecuteClose">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="22" MarginRight="22" Brush="Popup.Button.Text" Brush.FontSize="24" Text="Close"/>
+         </Children>
+        </ButtonWidget>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="300" SuggestedHeight="64" MarginLeft="6" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Popup.Done.Button.NineGrid" Command.Click="ExecuteChoose" IsEnabled="@CanChoose">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="22" MarginRight="22" Brush="Popup.Button.Text" Brush.FontSize="24" Text="@ChooseButton"/>
+         </Children>
+        </ButtonWidget>
+       </Children>
+      </ListPanel>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="frame_9" ExtendLeft="18" ExtendTop="18" ExtendRight="18" ExtendBottom="18" IsEnabled="false"/>
+     </Children>
+    </Widget>
+   </Children>
+  </Widget>
+ </Window>
+</Prefab>

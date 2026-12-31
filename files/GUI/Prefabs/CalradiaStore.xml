@@ -201,7 +201,7 @@
       </ListPanel>
      </Children>
     </BrushWidget>
-    <BrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="578" HorizontalAlignment="Right" MarginTop="25" MarginBottom="70" Brush="Frame1.Broken.Right">
+    <BrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="578" HorizontalAlignment="Right" IsVisible="@HasBag" MarginTop="25" MarginBottom="70" Brush="Frame1.Broken.Right">
      <Children>
       <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom">
        <Children>

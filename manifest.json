@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.32",
-  "released": "2026-12-31T04:45:13Z",
-  "notes": "Fair fights by hand, part two: after a hit both can strike again at the same moment, whatever the ping. In long battles no hit stays unseen any more. Everybody needs this version.",
+  "version": "0.9.33",
+  "released": "2026-12-31T05:16:05Z",
+  "notes": "A home of your own: buy one in a city or village, choose the room, furnish it, and decide who may come in. Caravans can bring your goods to a home in a city. Everybody needs this version.",
   "server": "https://scheme-wagon-ballet-nerve.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -134,6 +134,11 @@
       "sha256": "adf4c4d0f655d8bc04fadee22d10a17f59f79753ac09210a41ff27ce87944e13"
     },
     {
+      "path": "GUI/Prefabs/CalradiaHome.xml",
+      "size": 7434,
+      "sha256": "9f2bf00a99d451fc95ef66f59da563b36316ea21eb3b08c890c117fd4dfc4f42"
+    },
+    {
       "path": "GUI/Prefabs/CalradiaKingdom.xml",
       "size": 27568,
       "sha256": "cc9e3665ff3d46af42f605eccbe880051a56e36d3c30d2faff23384c30b96f0d"
@@ -145,8 +150,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaOrders.xml",
-      "size": 30107,
-      "sha256": "f4443c77d1e24de18733fbfd186ac2ffcbefd76173bdbd06dd3f6998ff38c4ec"
+      "size": 30702,
+      "sha256": "5b6eea3dfd6752e4f959e868d054c5034998f5814d0c60e3cce638374f196e58"
     },
     {
       "path": "GUI/Prefabs/CalradiaPlayerMenu.xml",
@@ -190,8 +195,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaStore.xml",
-      "size": 26137,
-      "sha256": "ff9a18fd6c7ebe31a127d6bdf389007b1df793d11fed341554dee71708c9a1fc"
+      "size": 26157,
+      "sha256": "23baddb5de6da0c7ff826654590b2f14fd6055b17349d6bb402740632f4c65ed"
     },
     {
       "path": "GUI/Prefabs/CalradiaSurrender.xml",
@@ -411,18 +416,18 @@
     {
       "path": "SubModule.xml",
       "size": 2591,
-      "sha256": "44542f3b475ae37bdc64a15c466dc77f720f44afd29f948cb8327fe2fa6a5252"
+      "sha256": "8dd59047960962fe0825ae11cf8f8f32053ba53e1b7e80160163b0f4243d0152"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 2218496,
-      "sha256": "a78ba22453648aeb80ae210085886c3894cd7ce4bf908d91961e337fcadeebc9"
+      "size": 2244096,
+      "sha256": "6c7b583a1b9e968df4a61b168737a46124a9355c4f3ca709eb6955c74ec4f665"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 582144,
-    "sha256": "30b4e7e5c2cfb15cb10d21b05e39684b8c7c9ccb16fbb6db832b765c38e2ef5e"
+    "sha256": "4d2c1e1fdcd355166fad99383fd34e1c36f90892bba932b4a1a1d321d1d7047c"
   }
 }
