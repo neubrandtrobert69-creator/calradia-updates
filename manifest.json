@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.36",
-  "released": "2026-12-31T13:43:24Z",
-  "notes": "Smithing and crafting: your work now starts at zero and grows with every good blow, and each quality gets easier as you level up. Old gear gives only a little metal when you melt it down. Everybody needs this version.",
+  "version": "0.9.37",
+  "released": "2026-12-31T16:14:14Z",
+  "notes": "Skills now stop at 200 and focus points are gone. 24 new perks for Bow, Crossbow, Athletics, Leadership, Trade and Medicine unlock by themselves. A party holds 150 men at most: put extra soldiers into a city storage, those above your limit leave quickly. Trade grows when players buy your goods and when your caravans arrive. Everybody needs this version.",
   "server": "https://scheme-wagon-ballet-nerve.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -831,18 +831,18 @@
     {
       "path": "SubModule.xml",
       "size": 3102,
-      "sha256": "c4b6681c616815f06f1f01eaf3b8381bacf9d0b2a9e1d7b0c54912eab2e76713"
+      "sha256": "eae2cd83a60ce055814429642d2e74032b475ed8704665fc54372c0b8439fea0"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 2969600,
-      "sha256": "f67ddefc0252fc02db363deee2fe5924d76114f62b5d60d432b99504414969a7"
+      "size": 2993152,
+      "sha256": "028dbfdfa683e93cd91aea1fff8d183e0e2bcb80777de3d76a90a3a6cceb99ac"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 591360,
-    "sha256": "4a6f170e139e45ba89c7dabfbe3536c69989028db0d3f0f64d025cd4d582dd25"
+    "sha256": "4bbce1ec2beb555b0a79cc943b41e0866dc69793d837498e986af62e008971b3"
   }
 }
