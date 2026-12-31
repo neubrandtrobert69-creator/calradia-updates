@@ -5,7 +5,7 @@
   "version": "0.9.39",
   "released": "2026-12-31T18:40:56Z",
   "notes": "A day in the game now lasts one real hour, and wages are taken once an hour, also once after you leave. Soldiers eat 1 food an hour, riders 2. Healing takes about an hour on the map. Small, peaceful bands of looters and bandits near the main cities, bigger ones far away. Trade grows only by caravans. No prices beside items in the bag and storages.",
-  "server": "https://fans-outsourcing-nicole-rain.trycloudflare.com",
+  "server": "https://oasis-customized-started-terrorist.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
     "max": "v1.5.8"
