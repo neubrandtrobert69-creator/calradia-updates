@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.38",
-  "released": "2026-12-31T16:55:18Z",
-  "notes": "Leadership now grows when your soldiers bring down enemies, in every fight except on training grounds. Stronger enemies teach more. Upgrading soldiers and high morale no longer teach it.",
+  "version": "0.9.39",
+  "released": "2026-12-31T18:40:56Z",
+  "notes": "A day in the game now lasts one real hour, and wages are taken once an hour, also once after you leave. Soldiers eat 1 food an hour, riders 2. Healing takes about an hour on the map. Small, peaceful bands of looters and bandits near the main cities, bigger ones far away. Trade grows only by caravans. No prices beside items in the bag and storages.",
   "server": "https://scheme-wagon-ballet-nerve.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -831,18 +831,18 @@
     {
       "path": "SubModule.xml",
       "size": 3102,
-      "sha256": "3b4c04e865ef2b59c1bcb58fc2899392bbcc88d0d65c942fdd5ffa8d09e7a838"
+      "sha256": "4c67cad30b89c0b60ecf204b5c112e431a655a5ed8d4959df3129ade62609a76"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 2995712,
-      "sha256": "057627787bd6343b88c50acd28dc7be66719fb7880b07a2064fe82e347327286"
+      "size": 3015680,
+      "sha256": "cb05fde059715a21283dcea701cd7abf07e4f92e1c6c9a505cc66cbb32a2e373"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 591360,
-    "sha256": "c94ff4ee858224a96e3d1ee7c2fcf938b978912eb10c2002c9dcd5a5662ed782"
+    "sha256": "648b64549298244c9a99132384e7d69bcc7db75659b953c05c3fd4905538c7d5"
   }
 }
