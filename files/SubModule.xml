@@ -2,7 +2,7 @@
 <Module>
   <Name value="Calradia Online"/>
   <Id value="CalradiaOnline"/>
-  <Version value="v0.9.34"/>
+  <Version value="v0.9.35"/>
   <SingleplayerModule value="true"/>
   <MultiplayerModule value="false"/>
   <DependedModules>
@@ -50,6 +50,22 @@
     </XmlNode>
     <XmlNode>
       <XmlName id="ItemModifiers" path="boss_marks"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="ItemModifiers" path="forge_grades"/>
+      <IncludedGameTypes>
+        <GameType value="Campaign"/>
+        <GameType value="CampaignStoryMode"/>
+        <GameType value="CustomGame"/>
+      </IncludedGameTypes>
+    </XmlNode>
+    <XmlNode>
+      <XmlName id="Items" path="forge_items"/>
       <IncludedGameTypes>
         <GameType value="Campaign"/>
         <GameType value="CampaignStoryMode"/>

@@ -35,6 +35,137 @@
 			<variation path="line_runs_3_b.wav" weight="1.0" />
 			<variation path="line_runs_3_c.wav" weight="1.0" />
 		</module_sound>
+		<module_sound name="calradia/forge_hit_1" is_2d="true" sound_category="ui">
+			<variation path="forge_hit_1_a.wav" weight="1.0" />
+			<variation path="forge_hit_1_b.wav" weight="1.0" />
+			<variation path="forge_hit_1_c.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_hit_2" is_2d="true" sound_category="ui">
+			<variation path="forge_hit_2_a.wav" weight="1.0" />
+			<variation path="forge_hit_2_b.wav" weight="1.0" />
+			<variation path="forge_hit_2_c.wav" weight="1.0" />
+			<variation path="forge_hit_2_d.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_hit_3" is_2d="true" sound_category="ui">
+			<variation path="forge_hit_3_a.wav" weight="1.0" />
+			<variation path="forge_hit_3_b.wav" weight="1.0" />
+			<variation path="forge_hit_3_c.wav" weight="1.0" />
+			<variation path="forge_hit_3_d.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_rivet_1" is_2d="true" sound_category="ui">
+			<variation path="forge_rivet_1_a.wav" weight="1.0" />
+			<variation path="forge_rivet_1_b.wav" weight="1.0" />
+			<variation path="forge_rivet_1_c.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_rivet_2" is_2d="true" sound_category="ui">
+			<variation path="forge_rivet_2_a.wav" weight="1.0" />
+			<variation path="forge_rivet_2_b.wav" weight="1.0" />
+			<variation path="forge_rivet_2_c.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_rivet_3" is_2d="true" sound_category="ui">
+			<variation path="forge_rivet_3_a.wav" weight="1.0" />
+			<variation path="forge_rivet_3_b.wav" weight="1.0" />
+			<variation path="forge_rivet_3_c.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_nail_1" is_2d="true" sound_category="ui">
+			<variation path="forge_nail_1_a.wav" weight="1.0" />
+			<variation path="forge_nail_1_b.wav" weight="1.0" />
+			<variation path="forge_nail_1_c.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_nail_2" is_2d="true" sound_category="ui">
+			<variation path="forge_nail_2_a.wav" weight="1.0" />
+			<variation path="forge_nail_2_b.wav" weight="1.0" />
+			<variation path="forge_nail_2_c.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_nail_3" is_2d="true" sound_category="ui">
+			<variation path="forge_nail_3_a.wav" weight="1.0" />
+			<variation path="forge_nail_3_b.wav" weight="1.0" />
+			<variation path="forge_nail_3_c.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_bar_1" is_2d="true" sound_category="ui">
+			<variation path="forge_bar_1_a.wav" weight="1.0" />
+			<variation path="forge_bar_1_b.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_bar_2" is_2d="true" sound_category="ui">
+			<variation path="forge_bar_2_a.wav" weight="1.0" />
+			<variation path="forge_bar_2_b.wav" weight="1.0" />
+			<variation path="forge_bar_2_c.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_bar_3" is_2d="true" sound_category="ui">
+			<variation path="forge_bar_3_a.wav" weight="1.0" />
+			<variation path="forge_bar_3_b.wav" weight="1.0" />
+			<variation path="forge_bar_3_c.wav" weight="1.0" />
+			<variation path="forge_bar_3_d.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_stitch_1" is_2d="true" sound_category="ui">
+			<variation path="forge_stitch_1_a.wav" weight="1.0" />
+			<variation path="forge_stitch_1_b.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_stitch_2" is_2d="true" sound_category="ui">
+			<variation path="forge_stitch_2_a.wav" weight="1.0" />
+			<variation path="forge_stitch_2_b.wav" weight="1.0" />
+			<variation path="forge_stitch_2_c.wav" weight="1.0" />
+			<variation path="forge_stitch_2_d.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_saw" is_2d="true" sound_category="ui">
+			<variation path="forge_saw_a.wav" weight="1.0" />
+			<variation path="forge_saw_b.wav" weight="1.0" />
+			<variation path="forge_saw_c.wav" weight="1.0" />
+			<variation path="forge_saw_d.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_miss" is_2d="true" sound_category="ui">
+			<variation path="forge_miss_a.wav" weight="1.0" />
+			<variation path="forge_miss_b.wav" weight="1.0" />
+			<variation path="forge_miss_c.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_burnt" is_2d="true" sound_category="ui">
+			<variation path="forge_burnt_a.wav" weight="1.0" />
+			<variation path="forge_burnt_b.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_bellows" is_2d="true" sound_category="ui">
+			<variation path="forge_bellows_a.wav" weight="1.0" />
+			<variation path="forge_bellows_b.wav" weight="1.0" />
+			<variation path="forge_bellows_c.wav" weight="1.0" />
+			<variation path="forge_bellows_d.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_flare" is_2d="true" sound_category="ui">
+			<variation path="forge_flare_a.wav" weight="1.0" />
+			<variation path="forge_flare_b.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_quench" is_2d="true" sound_category="ui">
+			<variation path="forge_quench_a.wav" weight="1.0" />
+			<variation path="forge_quench_b.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_whet" is_2d="true" sound_category="ui">
+			<variation path="forge_whet_a.wav" weight="1.0" />
+			<variation path="forge_whet_b.wav" weight="1.0" />
+			<variation path="forge_whet_c.wav" weight="1.0" />
+			<variation path="forge_whet_d.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_polish" is_2d="true" sound_category="ui">
+			<variation path="forge_polish_a.wav" weight="1.0" />
+			<variation path="forge_polish_b.wav" weight="1.0" />
+			<variation path="forge_polish_c.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_carve" is_2d="true" sound_category="ui">
+			<variation path="forge_carve_a.wav" weight="1.0" />
+			<variation path="forge_carve_b.wav" weight="1.0" />
+			<variation path="forge_carve_c.wav" weight="1.0" />
+			<variation path="forge_carve_d.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_cut" is_2d="true" sound_category="ui">
+			<variation path="forge_cut_a.wav" weight="1.0" />
+			<variation path="forge_cut_b.wav" weight="1.0" />
+			<variation path="forge_cut_c.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_bend" is_2d="true" sound_category="ui">
+			<variation path="forge_bend_a.wav" weight="1.0" />
+			<variation path="forge_bend_b.wav" weight="1.0" />
+		</module_sound>
+		<module_sound name="calradia/forge_slip" is_2d="true" sound_category="ui">
+			<variation path="forge_slip_a.wav" weight="1.0" />
+			<variation path="forge_slip_b.wav" weight="1.0" />
+		</module_sound>
 		<module_sound name="calradia/line_snap" is_2d="true" sound_category="mission_foley">
 			<variation path="line_snap_a.wav" weight="1.0" />
 			<variation path="line_snap_b.wav" weight="1.0" />

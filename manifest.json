@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.34",
-  "released": "2026-12-31T06:58:48Z",
-  "notes": "Training grounds: six circles of flags on the map. Inside, everybody can attack everybody, on a random battlefield, and nobody loses anything. Groups fight together. Everybody needs this version.",
+  "version": "0.9.35",
+  "released": "2026-12-31T12:13:52Z",
+  "notes": "Smithing and crafting: turn ore into bars at the furnace of every city, and forge your own weapons and armour at the anvil. The better you work, the better the piece. Everybody needs this version.",
   "server": "https://scheme-wagon-ballet-nerve.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -119,6 +119,11 @@
       "sha256": "08a88918632a7ec05487f209114a292668fa56121b20410da61c8ddd14dc4fc6"
     },
     {
+      "path": "GUI/Prefabs/CalradiaForge.xml",
+      "size": 74682,
+      "sha256": "c8a250ed2efadec72a7bb6af2013448714dd9a579b2d91d65bc8ddeb0a37343f"
+    },
+    {
       "path": "GUI/Prefabs/CalradiaFurnish.xml",
       "size": 20973,
       "sha256": "f52f001c55a139539bddb7cb7a326fca7deb700060bb0f84b48f9f5c65baa16e"
@@ -225,23 +230,23 @@
     },
     {
       "path": "GUI/Soft/colours.png",
-      "size": 954129,
-      "sha256": "270dcbcfbcebf18063e245258fa6167288a1585ab463a439cc19f83d34395513"
+      "size": 1122193,
+      "sha256": "8a0d1f0d2b467dfd04c6678ee8daf873816ccef4e91cc7027567aeec7e37743e"
     },
     {
       "path": "GUI/Soft/colours.txt",
-      "size": 618,
-      "sha256": "552c1d2323d4d781029df8038e5109e7376ecada7bb5d98d96fa9cbb92cf993f"
+      "size": 715,
+      "sha256": "700593de83f7d4c86c759564347b44f8fb1aa5213abcef35b8e6200cd0fbf3c6"
     },
     {
       "path": "GUI/Soft/soft.png",
-      "size": 278768,
-      "sha256": "27fd48bbc5120b21d15cc2e0775242ad39baef7a793e5c55e966d2fe9932df31"
+      "size": 287650,
+      "sha256": "b0f2f81cc6a6e5816dd63b97e0a867215c2c65ea5d8293a97d4fc8a5c84ecb48"
     },
     {
       "path": "GUI/Soft/soft.txt",
-      "size": 1718,
-      "sha256": "5ed226362224775a34251949974e1f34ce955ef76e5c5a23ef415356fd1920eb"
+      "size": 1859,
+      "sha256": "34747641dd4649374d9b4dd60ec3faa9ceedf03a2769ee2c311e85aef42c8383"
     },
     {
       "path": "ModuleData/action_sets.xml",
@@ -274,6 +279,21 @@
       "sha256": "3e75207fbe573f2385c71065af3ba9e05f92546e1bba6751dc66210b641511a7"
     },
     {
+      "path": "ModuleData/forge-shapes.txt",
+      "size": 510285,
+      "sha256": "b321d7d8c5f4e906741201c0a50accaef98419287489add3f857086b1df5f5ec"
+    },
+    {
+      "path": "ModuleData/forge_grades.xml",
+      "size": 18558,
+      "sha256": "88a7293652460d4a3a2b4a0209992898bd5d22577ebd38bd2894d7f74db5fdba"
+    },
+    {
+      "path": "ModuleData/forge_items.xml",
+      "size": 534,
+      "sha256": "86461ca7849e4a3c64c10392fd6a76dabf03572139e431c3350ee78a0c9db9cf"
+    },
+    {
       "path": "ModuleData/frostland.bin",
       "size": 299195,
       "sha256": "51553710b30cf94f507324112a9cf0fe53bf9f14e267b381ffd956e64e4a9d03"
@@ -285,8 +305,8 @@
     },
     {
       "path": "ModuleData/module_sounds.xml",
-      "size": 2315,
-      "sha256": "cd34deda33a7b4c36409bf286247575d45a25106ec3377ad066e93b05d475932"
+      "size": 9200,
+      "sha256": "eb420357008d7456abce14db7f9b8ada43c12e77ce5880616ea57f07750a0ef4"
     },
     {
       "path": "ModuleData/project.mbproj",
@@ -297,6 +317,401 @@
       "path": "ModuleData/work_tools.xml",
       "size": 1108,
       "sha256": "09a231d3f61a8bc530d2548d57c99ce4a5fb69ff3dcea1a91d36140a81bc1f2f"
+    },
+    {
+      "path": "ModuleSounds/forge_bar_1_a.wav",
+      "size": 33560,
+      "sha256": "5dfb18c3ef1d68039fae3260e4e7a67743b5d9a0fe0e078054e2a58686781b5a"
+    },
+    {
+      "path": "ModuleSounds/forge_bar_1_b.wav",
+      "size": 33560,
+      "sha256": "6d5c2e5e30d37bf9aa53084b3fbb6c8bf0adcd693833b373178b22b8d07902bd"
+    },
+    {
+      "path": "ModuleSounds/forge_bar_2_a.wav",
+      "size": 63548,
+      "sha256": "2e852c6e6efda066d5860ca927cbf728ad70b18294f9560fe2b580f2853b643e"
+    },
+    {
+      "path": "ModuleSounds/forge_bar_2_b.wav",
+      "size": 63548,
+      "sha256": "76d071f2ef830a10e2696c41e850bd5da59aa0f5c322315db1359aa14c0fc459"
+    },
+    {
+      "path": "ModuleSounds/forge_bar_2_c.wav",
+      "size": 63548,
+      "sha256": "6f26d715cb95cf02dcdcc845aba5f160967dbf7f7162af2ea45d06599bff7bb1"
+    },
+    {
+      "path": "ModuleSounds/forge_bar_3_a.wav",
+      "size": 92654,
+      "sha256": "392d4f0b3c66ab7410cbdf129fdcb8389f53f243c52ab01f88833ed524350473"
+    },
+    {
+      "path": "ModuleSounds/forge_bar_3_b.wav",
+      "size": 92654,
+      "sha256": "786030f6c7c8914d08c458b4a3bd33d0a1b6619c93a91885a20862662b52a1e7"
+    },
+    {
+      "path": "ModuleSounds/forge_bar_3_c.wav",
+      "size": 92654,
+      "sha256": "aacee9852897a3ab77a17757bcd5b76c90d39e321c051398e6422239621f72c3"
+    },
+    {
+      "path": "ModuleSounds/forge_bar_3_d.wav",
+      "size": 92654,
+      "sha256": "aec37c5351dc34a19b98b54aedb4388951b904d6ea695c3356d352e4cce6b81c"
+    },
+    {
+      "path": "ModuleSounds/forge_bellows_a.wav",
+      "size": 58256,
+      "sha256": "bcd33131ffbac045b178132b8a7a2130668465aec1f28fb11205df995dbc4ea9"
+    },
+    {
+      "path": "ModuleSounds/forge_bellows_b.wav",
+      "size": 58256,
+      "sha256": "2743e8cbb70065894c74eee9fcce501676e6ef586aed7c2ee0baebffa0face35"
+    },
+    {
+      "path": "ModuleSounds/forge_bellows_c.wav",
+      "size": 58256,
+      "sha256": "b9323e1ac465dc8c1a194355260919c69b332f8768ac3680b72a2c49122313f1"
+    },
+    {
+      "path": "ModuleSounds/forge_bellows_d.wav",
+      "size": 58256,
+      "sha256": "f952f146d34f186d197c4d4589c6700d1a3898790dcc3344b3ee2c6f306f263f"
+    },
+    {
+      "path": "ModuleSounds/forge_bend_a.wav",
+      "size": 88244,
+      "sha256": "c282ef33d377d90c7000d16239b3982cb466d7d8fe080d55ad366742533962dc"
+    },
+    {
+      "path": "ModuleSounds/forge_bend_b.wav",
+      "size": 88244,
+      "sha256": "7718089036e5b576a96a331f4b0887b63df3c804e2a46026aacc985635d8771f"
+    },
+    {
+      "path": "ModuleSounds/forge_burnt_a.wav",
+      "size": 101472,
+      "sha256": "8f55e7f5d188b43187e69e0657838a4895bb1e90f0203e028cc1cc0bcbe111cf"
+    },
+    {
+      "path": "ModuleSounds/forge_burnt_b.wav",
+      "size": 101472,
+      "sha256": "100c9febf0057abf771c4a09ff5c6c069ad9f5f9564a3a93927abcabb47462ee"
+    },
+    {
+      "path": "ModuleSounds/forge_carve_a.wav",
+      "size": 35324,
+      "sha256": "ce95c2ef5b597baaeb5628994878299b54fe41e14d7217c22702a52b75914f4c"
+    },
+    {
+      "path": "ModuleSounds/forge_carve_b.wav",
+      "size": 35324,
+      "sha256": "e59ed648155e0049b604f37251348f5b006ab2141b6ef66e498e9e78d5cc7224"
+    },
+    {
+      "path": "ModuleSounds/forge_carve_c.wav",
+      "size": 35324,
+      "sha256": "0f4ef939633ffe04a8b37cb6d4bf91f3df80be1b340f8157772b6dd96eec8a14"
+    },
+    {
+      "path": "ModuleSounds/forge_carve_d.wav",
+      "size": 35324,
+      "sha256": "6f57db885a3521c335b3fe6a3c6e0d1778671740840959d87cb8125f678dcf53"
+    },
+    {
+      "path": "ModuleSounds/forge_cut_a.wav",
+      "size": 33560,
+      "sha256": "eb493b21689e4f1b6892479989933c5a27a12115c3fded116317f85b186dc7d2"
+    },
+    {
+      "path": "ModuleSounds/forge_cut_b.wav",
+      "size": 33560,
+      "sha256": "35d572ce1d2002a61cb4ba5a4bfb5cda0d606ad718544c7f3cac8eba7242c201"
+    },
+    {
+      "path": "ModuleSounds/forge_cut_c.wav",
+      "size": 33560,
+      "sha256": "7cc635cbc12859a44dab51913bc5aee85a83a52bf32e440e5426f3161fb7660b"
+    },
+    {
+      "path": "ModuleSounds/forge_flare_a.wav",
+      "size": 83834,
+      "sha256": "1d55c67c892ad6463fe61043e3e2475bb2ebd3d19b768228b3744b6ffb77b223"
+    },
+    {
+      "path": "ModuleSounds/forge_flare_b.wav",
+      "size": 83834,
+      "sha256": "901c558323b0d97569590e2258109b6d77f9e3de7fbc4b670289f5432fbc89bc"
+    },
+    {
+      "path": "ModuleSounds/forge_hit_1_a.wav",
+      "size": 70604,
+      "sha256": "54e0f5fe1df4055d71d9df90990ceebd725dab9fe664ceb3f019aea3e4ef83d8"
+    },
+    {
+      "path": "ModuleSounds/forge_hit_1_b.wav",
+      "size": 70604,
+      "sha256": "c8076261dfb074b005527763897e74845a695338a819b163ce99e716c36c72d1"
+    },
+    {
+      "path": "ModuleSounds/forge_hit_1_c.wav",
+      "size": 70604,
+      "sha256": "30480ae0c2e0c32577abd4a170133306461c9f194d60a65e8ef60347f469b114"
+    },
+    {
+      "path": "ModuleSounds/forge_hit_2_a.wav",
+      "size": 70604,
+      "sha256": "5310164c4a86c380d6274397a7fd64c2a14b13198f84d42dc75761440c64993d"
+    },
+    {
+      "path": "ModuleSounds/forge_hit_2_b.wav",
+      "size": 70604,
+      "sha256": "94c365a7095d5f2963ed9bdddc16adbdb0e245b28e78103f6c69a43e90bfc94f"
+    },
+    {
+      "path": "ModuleSounds/forge_hit_2_c.wav",
+      "size": 70604,
+      "sha256": "544fbc00c8ceca9e1b8a8c1b7047bf378a93c636033618ed00060f65fc9e013b"
+    },
+    {
+      "path": "ModuleSounds/forge_hit_2_d.wav",
+      "size": 70604,
+      "sha256": "b32e243d58e6e726a76922dfab3898a433ec1bd0d27c08ab8a5c434278c2438f"
+    },
+    {
+      "path": "ModuleSounds/forge_hit_3_a.wav",
+      "size": 70604,
+      "sha256": "164d659b34e49801431a9801d28a3164a2cea7d7db196c5c40a78cb81828110c"
+    },
+    {
+      "path": "ModuleSounds/forge_hit_3_b.wav",
+      "size": 70604,
+      "sha256": "403e4ff9ed9b74f051e0f598d3235b10e82903cd946e389c444a1c3febd0dd6d"
+    },
+    {
+      "path": "ModuleSounds/forge_hit_3_c.wav",
+      "size": 70604,
+      "sha256": "d3289970cbe4222a4a7c37727c4a9d8d4ba8f6b366b86198c07740f369c0a221"
+    },
+    {
+      "path": "ModuleSounds/forge_hit_3_d.wav",
+      "size": 70604,
+      "sha256": "ca3ffcf3496fa239acdd050c7c19e39b441ad816511215a38e61133e3be643d9"
+    },
+    {
+      "path": "ModuleSounds/forge_miss_a.wav",
+      "size": 35324,
+      "sha256": "c91c9ccf3f3c8e62d0a9ea8196d9b6989a404e4806f4ce6ec063a2d106e06234"
+    },
+    {
+      "path": "ModuleSounds/forge_miss_b.wav",
+      "size": 35324,
+      "sha256": "5097563864ab1a6a9e96448557338ab157f96fb220c1ca44b1ff7207c355cd42"
+    },
+    {
+      "path": "ModuleSounds/forge_miss_c.wav",
+      "size": 35324,
+      "sha256": "6bd7d85a667fc791ca69a0c7fae8d0140a9096dc721b39a154b1b917d125635d"
+    },
+    {
+      "path": "ModuleSounds/forge_nail_1_a.wav",
+      "size": 37088,
+      "sha256": "4df14319b4915204ab9190b9ceeaf7edd0657f09369de787c465466cfdc97956"
+    },
+    {
+      "path": "ModuleSounds/forge_nail_1_b.wav",
+      "size": 37088,
+      "sha256": "1fa60d05b0cc50837bc4ebb6ed74333d20dda66a1a0b9a733920112901b4e914"
+    },
+    {
+      "path": "ModuleSounds/forge_nail_1_c.wav",
+      "size": 37088,
+      "sha256": "f1e3650bfba6f271b97b8602fddb90baae78d4869fd81f6215892f949d310248"
+    },
+    {
+      "path": "ModuleSounds/forge_nail_2_a.wav",
+      "size": 37088,
+      "sha256": "c57265e8c970c3d439aa09c3b9cffcf9b48ceade9c24382cf48fe2a3f19c5617"
+    },
+    {
+      "path": "ModuleSounds/forge_nail_2_b.wav",
+      "size": 37088,
+      "sha256": "f9de9cebc2ada85ddbc51c5c16250fd98aafc715095cfedba1adeb864151a57f"
+    },
+    {
+      "path": "ModuleSounds/forge_nail_2_c.wav",
+      "size": 37088,
+      "sha256": "d7b8a3f90cf0efa40b9e2b662b0dc4a6f51fd1e480e9f436386ea09eba3892e8"
+    },
+    {
+      "path": "ModuleSounds/forge_nail_3_a.wav",
+      "size": 37088,
+      "sha256": "3849ac61f149c1c89d0834285b6d9b43243d854d022274b4c7965600fd0e3d14"
+    },
+    {
+      "path": "ModuleSounds/forge_nail_3_b.wav",
+      "size": 37088,
+      "sha256": "760e89c22f71f105e63031cd729cc5ec242c5f6c3d33ba227120aa9c8568f238"
+    },
+    {
+      "path": "ModuleSounds/forge_nail_3_c.wav",
+      "size": 37088,
+      "sha256": "95a216ce3251134b27dfee8bbf773359a06445c4932ba4e9c97670e66dacf4d7"
+    },
+    {
+      "path": "ModuleSounds/forge_polish_a.wav",
+      "size": 35324,
+      "sha256": "55f36e3e21ca09400895c23d5d6d89262269f75d7f453f89fe966a5cb355e098"
+    },
+    {
+      "path": "ModuleSounds/forge_polish_b.wav",
+      "size": 35324,
+      "sha256": "da5505bc06dbbd766f367a63b3ed7bea7fab3f563eda00a4f1690e7a406795c5"
+    },
+    {
+      "path": "ModuleSounds/forge_polish_c.wav",
+      "size": 35324,
+      "sha256": "2cf8d0423ea65d6f746fabe78b4baa1b659da104b84b9c3e1253177b70022ad0"
+    },
+    {
+      "path": "ModuleSounds/forge_quench_a.wav",
+      "size": 136754,
+      "sha256": "630051eb74effc1239c97394ab0e3f196a847f474cdb7a5597a39205dc176430"
+    },
+    {
+      "path": "ModuleSounds/forge_quench_b.wav",
+      "size": 136754,
+      "sha256": "b2d8af76199ad837de9b91f5bd33acae9395a785cd75180ac34cf6cd743467f6"
+    },
+    {
+      "path": "ModuleSounds/forge_rivet_1_a.wav",
+      "size": 44144,
+      "sha256": "ee9aeaaf01fb03cbd048b05c85523edf19c553c2b2d1eeaeeda2ff034cb137de"
+    },
+    {
+      "path": "ModuleSounds/forge_rivet_1_b.wav",
+      "size": 44144,
+      "sha256": "5fc70be0b37487cf15e84a83c7b2b0088cebb7b4874341441adecd5464100d43"
+    },
+    {
+      "path": "ModuleSounds/forge_rivet_1_c.wav",
+      "size": 44144,
+      "sha256": "364c34f77e68f0fc9d7855f750a1fdb576a6bf66d76912fed33ef74b8395fb49"
+    },
+    {
+      "path": "ModuleSounds/forge_rivet_2_a.wav",
+      "size": 44144,
+      "sha256": "c67b1ffa8f061be932c14f7f059e4d40ecc3af356e534029ab30994513c8cc2d"
+    },
+    {
+      "path": "ModuleSounds/forge_rivet_2_b.wav",
+      "size": 44144,
+      "sha256": "ac83787105ab5c48f56e02d30c43dacbfdd300bb32aa872e1b399b8b41dc6df1"
+    },
+    {
+      "path": "ModuleSounds/forge_rivet_2_c.wav",
+      "size": 44144,
+      "sha256": "2d090a277b9da8d3c89e331186a75fd6991ab58b765aea2476a73d359ce4b2e8"
+    },
+    {
+      "path": "ModuleSounds/forge_rivet_3_a.wav",
+      "size": 44144,
+      "sha256": "caef9beed3e2d41d2bcea8bf9396e238ab67444510212bc2d605a600af320ad5"
+    },
+    {
+      "path": "ModuleSounds/forge_rivet_3_b.wav",
+      "size": 44144,
+      "sha256": "eac3d0ed1dac68220d16cf67403431c5d8ec39ef293441559c7778ac7398b23d"
+    },
+    {
+      "path": "ModuleSounds/forge_rivet_3_c.wav",
+      "size": 44144,
+      "sha256": "728390eaa0cd96886692de9d75e8e293c4063cffe448ef5d35a410c30d56b48d"
+    },
+    {
+      "path": "ModuleSounds/forge_saw_a.wav",
+      "size": 30032,
+      "sha256": "2d2d277c661b9bd3508c2de10eabb6d0b01aa36dc20e35513b82d5580caf8830"
+    },
+    {
+      "path": "ModuleSounds/forge_saw_b.wav",
+      "size": 30032,
+      "sha256": "3ac95333d4c822976f6517387f238bff24690d73bdbab3aea45b26db8ed1eb85"
+    },
+    {
+      "path": "ModuleSounds/forge_saw_c.wav",
+      "size": 30032,
+      "sha256": "492b6129841c4628bf08c359caa43249324d1af61fad6067320fd877f7c29c85"
+    },
+    {
+      "path": "ModuleSounds/forge_saw_d.wav",
+      "size": 30032,
+      "sha256": "218d989ceed7c61ec9e21132363bd7495ce556312b0f474da1d6a3fd74e8528d"
+    },
+    {
+      "path": "ModuleSounds/forge_slip_a.wav",
+      "size": 21212,
+      "sha256": "a8b01fc4689c22d4666d4c72650a6c5df561017cda3a61b3d2fe12e965038636"
+    },
+    {
+      "path": "ModuleSounds/forge_slip_b.wav",
+      "size": 21212,
+      "sha256": "1eb620f7ecf12abc88acdb1bfafd1d874148923c8a3c77191491c65bd904aae3"
+    },
+    {
+      "path": "ModuleSounds/forge_stitch_1_a.wav",
+      "size": 35324,
+      "sha256": "c83f9260325ab70bdf52739cc1c76d6d6a970bfcde7f22e134bd358e70f6198a"
+    },
+    {
+      "path": "ModuleSounds/forge_stitch_1_b.wav",
+      "size": 35324,
+      "sha256": "4415a061d5dcf159498e2ed8da0f32a414631e7bd6561d31b5816c383e08b451"
+    },
+    {
+      "path": "ModuleSounds/forge_stitch_2_a.wav",
+      "size": 35324,
+      "sha256": "3baf820fcfbaf3f340c23690a20d386f4739c0f88a03d3d085a95c9433fc325a"
+    },
+    {
+      "path": "ModuleSounds/forge_stitch_2_b.wav",
+      "size": 35324,
+      "sha256": "008c65f1c2f1af7e702addd7e1024d94a23faac53933fcb223ae24dc43e6b26c"
+    },
+    {
+      "path": "ModuleSounds/forge_stitch_2_c.wav",
+      "size": 35324,
+      "sha256": "5b4fdae3bfe13f8ba4b0b5847af02c888da618f58f0dfac4cfd2077e51e44fc6"
+    },
+    {
+      "path": "ModuleSounds/forge_stitch_2_d.wav",
+      "size": 35324,
+      "sha256": "b2e244ef830b177aeef38c08037f9b17ff7839d297d11666c6ea22288d1ae6e8"
+    },
+    {
+      "path": "ModuleSounds/forge_whet_a.wav",
+      "size": 38852,
+      "sha256": "87585a80c9584fd35bcc9de5b60132b89d8f832b7bf5d8c5ff5d9a3562f226ca"
+    },
+    {
+      "path": "ModuleSounds/forge_whet_b.wav",
+      "size": 38852,
+      "sha256": "33290b5613eb94d21b4de5a0accaeff78b8922455e892c5a40112d6646894fa4"
+    },
+    {
+      "path": "ModuleSounds/forge_whet_c.wav",
+      "size": 38852,
+      "sha256": "e18521128662d78697924b66c60d155b39e9c41b71b5e403e75a6c4a95de83a2"
+    },
+    {
+      "path": "ModuleSounds/forge_whet_d.wav",
+      "size": 38852,
+      "sha256": "21d20771e5a8ee3c8631efa872555b7309f7f3816e86e8dd650196bdc614e235"
     },
     {
       "path": "ModuleSounds/line_runs_1_a.wav",
@@ -415,19 +830,19 @@
     },
     {
       "path": "SubModule.xml",
-      "size": 2591,
-      "sha256": "54bd30110def1eb8b007bb124b67f774ec8616cf4b6bc6d97ee84a527f1d9e69"
+      "size": 3102,
+      "sha256": "a4a3615b9421845b80143f40befaff49670775f754d7ad64aaaf9a3d18a18e47"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 2250752,
-      "sha256": "5b485a906d10e67463192662c3de0a136ee2287808f05fbe947506fd855e05f7"
+      "size": 2964992,
+      "sha256": "ce17ce96ba7ece1ca98e7b67cd6d3c03e7b2d9ab278286f5b5cefba9e07cff7e"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
-    "size": 582144,
-    "sha256": "9da29c438fbe97b0ffc045d46737faf358b646e15a15ecd63a0c6bebc258cd02"
+    "size": 591360,
+    "sha256": "b3d789ed79b0d132a962747989e7003c09004290cf3abe828de92a3e7bbde2f1"
   }
 }

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by Design/style/forge/pieces.py. The grades of what players make themselves (Shared/Forge.cs): by them the game and the server can tell a crafted piece from a looted one. -->
+<ItemModifiers>
+  <ItemModifier id="co_f_axe_0" name="{=!}Rusty {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="-4" price_factor="0.3" quality="poor" />
+  <ItemModifier id="co_f_axe_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_axe_2" name="{=!}Good {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="1" price_factor="1.1" quality="common" />
+  <ItemModifier id="co_f_axe_3" name="{=!}Fine {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="3" speed="1" price_factor="1.2" quality="fine" />
+  <ItemModifier id="co_f_axe_4" name="{=!}Tempered {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="4" speed="1" price_factor="1.35" quality="fine" />
+  <ItemModifier id="co_f_axe_5" name="{=!}Masterwork {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="5" speed="2" price_factor="1.5" quality="masterwork" />
+  <ItemModifier id="co_f_axe_6" name="{=!}Legendary {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="7" speed="3" price_factor="1.8" quality="legendary" />
+  <ItemModifier id="co_f_axe_throwing_0" name="{=!}Rusty {ITEMNAME}" loot_drop_score="0" production_drop_score="0" missile_speed="-6" price_factor="0.3" quality="poor" />
+  <ItemModifier id="co_f_axe_throwing_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_axe_throwing_2" name="{=!}Good {ITEMNAME}" loot_drop_score="0" production_drop_score="0" missile_speed="1" stack_count="1" price_factor="1.1" quality="common" />
+  <ItemModifier id="co_f_axe_throwing_3" name="{=!}Fine {ITEMNAME}" loot_drop_score="0" production_drop_score="0" missile_speed="1" stack_count="2" price_factor="1.2" quality="fine" />
+  <ItemModifier id="co_f_axe_throwing_4" name="{=!}Tempered {ITEMNAME}" loot_drop_score="0" production_drop_score="0" missile_speed="2" stack_count="2" price_factor="1.35" quality="fine" />
+  <ItemModifier id="co_f_axe_throwing_5" name="{=!}Masterwork {ITEMNAME}" loot_drop_score="0" production_drop_score="0" missile_speed="2" stack_count="3" price_factor="1.5" quality="masterwork" />
+  <ItemModifier id="co_f_axe_throwing_6" name="{=!}Legendary {ITEMNAME}" loot_drop_score="0" production_drop_score="0" missile_speed="3" stack_count="4" price_factor="1.8" quality="legendary" />
+  <ItemModifier id="co_f_bow_0" name="{=!}Botched {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="-15" speed="-2" price_factor="0.3" quality="poor" />
+  <ItemModifier id="co_f_bow_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_bow_2" name="{=!}Good {ITEMNAME}" loot_drop_score="0" production_drop_score="0" speed="1" missile_speed="1" price_factor="1.1" quality="common" />
+  <ItemModifier id="co_f_bow_3" name="{=!}Fine {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="1" speed="2" missile_speed="2" price_factor="1.2" quality="fine" />
+  <ItemModifier id="co_f_bow_4" name="{=!}Tempered {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="3" speed="2" missile_speed="2" price_factor="1.35" quality="fine" />
+  <ItemModifier id="co_f_bow_5" name="{=!}Masterwork {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="5" speed="3" missile_speed="3" price_factor="1.5" quality="masterwork" />
+  <ItemModifier id="co_f_bow_6" name="{=!}Legendary {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="7" speed="4" missile_speed="4" price_factor="1.8" quality="legendary" />
+  <ItemModifier id="co_f_chain_0" name="{=!}Rusty {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="-8" price_factor="0.3" quality="poor" />
+  <ItemModifier id="co_f_chain_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_chain_2" name="{=!}Good {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="1" price_factor="1.1" quality="common" />
+  <ItemModifier id="co_f_chain_3" name="{=!}Fine {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="3" price_factor="1.2" quality="fine" />
+  <ItemModifier id="co_f_chain_4" name="{=!}Tempered {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="4" price_factor="1.35" quality="fine" />
+  <ItemModifier id="co_f_chain_5" name="{=!}Masterwork {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="6" price_factor="1.5" quality="masterwork" />
+  <ItemModifier id="co_f_chain_6" name="{=!}Legendary {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="9" price_factor="1.8" quality="legendary" />
+  <ItemModifier id="co_f_cloth_0" name="{=!}Botched {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="-2" price_factor="0.3" quality="poor" />
+  <ItemModifier id="co_f_cloth_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_cloth_2" name="{=!}Good {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="1" price_factor="1.1" quality="common" />
+  <ItemModifier id="co_f_cloth_3" name="{=!}Fine {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="2" price_factor="1.2" quality="fine" />
+  <ItemModifier id="co_f_cloth_4" name="{=!}Tempered {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="3" price_factor="1.35" quality="fine" />
+  <ItemModifier id="co_f_cloth_5" name="{=!}Masterwork {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="4" price_factor="1.5" quality="masterwork" />
+  <ItemModifier id="co_f_cloth_6" name="{=!}Legendary {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="5" price_factor="1.8" quality="legendary" />
+  <ItemModifier id="co_f_crossbow_0" name="{=!}Botched {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="-10" speed="-2" missile_speed="-6" price_factor="0.3" quality="poor" />
+  <ItemModifier id="co_f_crossbow_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_crossbow_2" name="{=!}Good {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="1" speed="1" missile_speed="3" price_factor="1.1" quality="common" />
+  <ItemModifier id="co_f_crossbow_3" name="{=!}Fine {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="2" speed="2" missile_speed="6" price_factor="1.2" quality="fine" />
+  <ItemModifier id="co_f_crossbow_4" name="{=!}Tempered {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="2" speed="2" missile_speed="9" price_factor="1.35" quality="fine" />
+  <ItemModifier id="co_f_crossbow_5" name="{=!}Masterwork {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="3" speed="3" missile_speed="12" price_factor="1.5" quality="masterwork" />
+  <ItemModifier id="co_f_crossbow_6" name="{=!}Legendary {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="4" speed="4" missile_speed="15" price_factor="1.8" quality="legendary" />
+  <ItemModifier id="co_f_knife_throwing_0" name="{=!}Rusty {ITEMNAME}" loot_drop_score="0" production_drop_score="0" missile_speed="-2" price_factor="0.3" quality="poor" />
+  <ItemModifier id="co_f_knife_throwing_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_knife_throwing_2" name="{=!}Good {ITEMNAME}" loot_drop_score="0" production_drop_score="0" missile_speed="2" stack_count="1" price_factor="1.1" quality="common" />
+  <ItemModifier id="co_f_knife_throwing_3" name="{=!}Fine {ITEMNAME}" loot_drop_score="0" production_drop_score="0" missile_speed="3" stack_count="2" price_factor="1.2" quality="fine" />
+  <ItemModifier id="co_f_knife_throwing_4" name="{=!}Tempered {ITEMNAME}" loot_drop_score="0" production_drop_score="0" missile_speed="5" stack_count="2" price_factor="1.35" quality="fine" />
+  <ItemModifier id="co_f_knife_throwing_5" name="{=!}Masterwork {ITEMNAME}" loot_drop_score="0" production_drop_score="0" missile_speed="6" stack_count="3" price_factor="1.5" quality="masterwork" />
+  <ItemModifier id="co_f_knife_throwing_6" name="{=!}Legendary {ITEMNAME}" loot_drop_score="0" production_drop_score="0" missile_speed="8" stack_count="4" price_factor="1.8" quality="legendary" />
+  <ItemModifier id="co_f_leather_0" name="{=!}Botched {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="-3" price_factor="0.3" quality="poor" />
+  <ItemModifier id="co_f_leather_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_leather_2" name="{=!}Good {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="1" price_factor="1.1" quality="common" />
+  <ItemModifier id="co_f_leather_3" name="{=!}Fine {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="3" price_factor="1.2" quality="fine" />
+  <ItemModifier id="co_f_leather_4" name="{=!}Tempered {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="4" price_factor="1.35" quality="fine" />
+  <ItemModifier id="co_f_leather_5" name="{=!}Masterwork {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="5" price_factor="1.5" quality="masterwork" />
+  <ItemModifier id="co_f_leather_6" name="{=!}Legendary {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="7" price_factor="1.8" quality="legendary" />
+  <ItemModifier id="co_f_mace_0" name="{=!}Rusty {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="-4" speed="-2" price_factor="0.3" quality="poor" />
+  <ItemModifier id="co_f_mace_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_mace_2" name="{=!}Good {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="1" price_factor="1.1" quality="common" />
+  <ItemModifier id="co_f_mace_3" name="{=!}Fine {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="3" speed="1" price_factor="1.2" quality="fine" />
+  <ItemModifier id="co_f_mace_4" name="{=!}Tempered {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="4" speed="1" price_factor="1.35" quality="fine" />
+  <ItemModifier id="co_f_mace_5" name="{=!}Masterwork {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="5" speed="2" price_factor="1.5" quality="masterwork" />
+  <ItemModifier id="co_f_mace_6" name="{=!}Legendary {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="7" speed="3" price_factor="1.8" quality="legendary" />
+  <ItemModifier id="co_f_plate_0" name="{=!}Rusty {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="-6" price_factor="0.3" quality="poor" />
+  <ItemModifier id="co_f_plate_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_plate_2" name="{=!}Good {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="2" price_factor="1.1" quality="common" />
+  <ItemModifier id="co_f_plate_3" name="{=!}Fine {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="4" price_factor="1.2" quality="fine" />
+  <ItemModifier id="co_f_plate_4" name="{=!}Tempered {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="6" price_factor="1.35" quality="fine" />
+  <ItemModifier id="co_f_plate_5" name="{=!}Masterwork {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="8" price_factor="1.5" quality="masterwork" />
+  <ItemModifier id="co_f_plate_6" name="{=!}Legendary {ITEMNAME}" loot_drop_score="0" production_drop_score="0" armor="12" price_factor="1.8" quality="legendary" />
+  <ItemModifier id="co_f_polearm_0" name="{=!}Rusty {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="-6" speed="-3" price_factor="0.3" quality="poor" />
+  <ItemModifier id="co_f_polearm_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_polearm_2" name="{=!}Good {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="1" price_factor="1.1" quality="common" />
+  <ItemModifier id="co_f_polearm_3" name="{=!}Fine {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="3" speed="1" price_factor="1.2" quality="fine" />
+  <ItemModifier id="co_f_polearm_4" name="{=!}Tempered {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="4" speed="1" price_factor="1.35" quality="fine" />
+  <ItemModifier id="co_f_polearm_5" name="{=!}Masterwork {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="5" speed="2" price_factor="1.5" quality="masterwork" />
+  <ItemModifier id="co_f_polearm_6" name="{=!}Legendary {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="7" speed="3" price_factor="1.8" quality="legendary" />
+  <ItemModifier id="co_f_shield_0" name="{=!}Botched {ITEMNAME}" loot_drop_score="0" production_drop_score="0" speed="-1" hit_points="-110" armor="-4" price_factor="0.3" quality="poor" />
+  <ItemModifier id="co_f_shield_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_shield_2" name="{=!}Good {ITEMNAME}" loot_drop_score="0" production_drop_score="0" hit_points="20" armor="1" price_factor="1.1" quality="common" />
+  <ItemModifier id="co_f_shield_3" name="{=!}Fine {ITEMNAME}" loot_drop_score="0" production_drop_score="0" hit_points="40" armor="3" price_factor="1.2" quality="fine" />
+  <ItemModifier id="co_f_shield_4" name="{=!}Tempered {ITEMNAME}" loot_drop_score="0" production_drop_score="0" hit_points="85" armor="4" price_factor="1.35" quality="fine" />
+  <ItemModifier id="co_f_shield_5" name="{=!}Masterwork {ITEMNAME}" loot_drop_score="0" production_drop_score="0" hit_points="130" armor="5" price_factor="1.5" quality="masterwork" />
+  <ItemModifier id="co_f_shield_6" name="{=!}Legendary {ITEMNAME}" loot_drop_score="0" production_drop_score="0" hit_points="210" armor="8" price_factor="1.8" quality="legendary" />
+  <ItemModifier id="co_f_sling_0" name="{=!}Botched {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="-10" speed="-2" price_factor="0.3" quality="poor" />
+  <ItemModifier id="co_f_sling_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_sling_2" name="{=!}Good {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="1" speed="1" missile_speed="1" price_factor="1.1" quality="common" />
+  <ItemModifier id="co_f_sling_3" name="{=!}Fine {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="2" speed="1" missile_speed="1" price_factor="1.2" quality="fine" />
+  <ItemModifier id="co_f_sling_4" name="{=!}Tempered {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="2" speed="2" missile_speed="2" price_factor="1.35" quality="fine" />
+  <ItemModifier id="co_f_sling_5" name="{=!}Masterwork {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="3" speed="2" missile_speed="2" price_factor="1.5" quality="masterwork" />
+  <ItemModifier id="co_f_sling_6" name="{=!}Legendary {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="4" speed="3" missile_speed="3" price_factor="1.8" quality="legendary" />
+  <ItemModifier id="co_f_spear_dart_throwing_0" name="{=!}Rusty {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="-5" missile_speed="-2" price_factor="0.3" quality="poor" />
+  <ItemModifier id="co_f_spear_dart_throwing_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_spear_dart_throwing_2" name="{=!}Good {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="1" missile_speed="1" price_factor="1.1" quality="common" />
+  <ItemModifier id="co_f_spear_dart_throwing_3" name="{=!}Fine {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="1" speed="1" missile_speed="2" price_factor="1.2" quality="fine" />
+  <ItemModifier id="co_f_spear_dart_throwing_4" name="{=!}Tempered {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="2" speed="1" missile_speed="4" price_factor="1.35" quality="fine" />
+  <ItemModifier id="co_f_spear_dart_throwing_5" name="{=!}Masterwork {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="2" speed="2" missile_speed="5" price_factor="1.5" quality="masterwork" />
+  <ItemModifier id="co_f_spear_dart_throwing_6" name="{=!}Legendary {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="3" speed="2" missile_speed="6" price_factor="1.8" quality="legendary" />
+  <ItemModifier id="co_f_sword_0" name="{=!}Rusty {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="-15" speed="-5" price_factor="0.3" quality="poor" />
+  <ItemModifier id="co_f_sword_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_sword_2" name="{=!}Good {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="1" price_factor="1.1" quality="common" />
+  <ItemModifier id="co_f_sword_3" name="{=!}Fine {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="3" speed="1" price_factor="1.2" quality="fine" />
+  <ItemModifier id="co_f_sword_4" name="{=!}Tempered {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="4" speed="1" price_factor="1.35" quality="fine" />
+  <ItemModifier id="co_f_sword_5" name="{=!}Masterwork {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="5" speed="2" price_factor="1.5" quality="masterwork" />
+  <ItemModifier id="co_f_sword_6" name="{=!}Legendary {ITEMNAME}" loot_drop_score="0" production_drop_score="0" damage="7" speed="3" price_factor="1.8" quality="legendary" />
+  <ItemModifier id="co_f_arrow_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_bolt_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+  <ItemModifier id="co_f_sling_stones_1" name="{=!}{ITEMNAME}" loot_drop_score="0" production_drop_score="0" price_factor="1" quality="common" />
+</ItemModifiers>

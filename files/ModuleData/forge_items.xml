@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What the furnace makes and the game has no item for (Shared/Forge.cs). In no shop, dropped nowhere. -->
+<Items>
+  <Item id="co_silver_bar" name="{=!}Silver Bar" mesh="steel" item_category="silver" value="250" weight="0.5" is_merchandise="false" Type="Goods">
+    <Flags Civilian="true" />
+  </Item>
+  <Item id="co_crucible" name="{=!}Crucible" mesh="pot_b" item_category="pottery" value="100" weight="2" is_merchandise="false" Type="Goods">
+    <Flags Civilian="true" />
+  </Item>
+</Items>

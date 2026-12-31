@@ -1,0 +1,629 @@
+<Prefab>
+ <!-- Made by Design/style/forge.py: the smithy, out of the parts of the game's own smithing window. -->
+ <Constants><Constant Name="Popup.CloseButton.Width" BrushLayer="Default" BrushName="Popup.CloseButton" BrushValueType="Width"/><Constant Name="Popup.CloseButton.Height" BrushLayer="Default" BrushName="Popup.CloseButton" BrushValueType="Height"/></Constants>
+ <Window>
+  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsShown">
+   <Children>
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@SeesStage">
+     <Children>
+      <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF"/>
+      <SoftForgeWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsWindow" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.12"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@StageComes" Brush="InventoryHeaderFontBrush" Brush.FontSize="34" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="One moment, please."/>
+     </Children>
+    </Widget>
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsWindow">
+     <Children>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1140" SuggestedHeight="140" HorizontalAlignment="Center" VerticalAlignment="Top" MarginRight="650" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="380" SuggestedHeight="136" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Crafting.SmeltingTab.Button" Command.Click="ExecuteSmelt" IsSelected="@IsSmelt">
+         <Children>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom" VerticalAlignment="Center" MarginTop="7" UpdateChildrenStates="true" IsVisible="@NotSmelt">
+           <Children>
+            <BrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="33" SuggestedHeight="29" HorizontalAlignment="Center" Brush="Crafting.Smelt.Icon"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="100" MarginRight="100" MarginBottom="60" Brush="Crafting.Tabs.Text" Text="Smelt"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom" VerticalAlignment="Center" MarginTop="7" UpdateChildrenStates="true" IsVisible="@IsSmelt">
+           <Children>
+            <BrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="45" SuggestedHeight="40" HorizontalAlignment="Center" Brush="Crafting.Smelt.Icon"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="100" MarginRight="100" MarginBottom="45" Brush="Crafting.Tabs.Text.Large" Text="Smelt"/>
+           </Children>
+          </ListPanel>
+         </Children>
+        </ButtonWidget>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="380" SuggestedHeight="136" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Crafting.CraftingTab.Button" Command.Click="ExecuteForge" IsSelected="@IsForge">
+         <Children>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom" VerticalAlignment="Center" MarginTop="7" UpdateChildrenStates="true" IsVisible="@NotForge">
+           <Children>
+            <BrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="33" SuggestedHeight="29" HorizontalAlignment="Center" Brush="Crafting.Craft.Icon"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="100" MarginRight="100" MarginBottom="60" Brush="Crafting.Tabs.Text" Text="Forge"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom" VerticalAlignment="Center" MarginTop="7" UpdateChildrenStates="true" IsVisible="@IsForge">
+           <Children>
+            <BrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="45" SuggestedHeight="40" HorizontalAlignment="Center" Brush="Crafting.Craft.Icon"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="100" MarginRight="100" MarginBottom="45" Brush="Crafting.Tabs.Text.Large" Text="Forge"/>
+           </Children>
+          </ListPanel>
+         </Children>
+        </ButtonWidget>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="380" SuggestedHeight="136" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Crafting.RefinementTab.Button" Command.Click="ExecuteRefine" IsSelected="@IsRefine">
+         <Children>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom" VerticalAlignment="Center" MarginTop="7" UpdateChildrenStates="true" IsVisible="@NotRefine">
+           <Children>
+            <BrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="33" SuggestedHeight="29" HorizontalAlignment="Center" Brush="Crafting.Refine.Icon"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="100" MarginRight="100" MarginBottom="60" Brush="Crafting.Tabs.Text" Text="Refine"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom" VerticalAlignment="Center" MarginTop="7" UpdateChildrenStates="true" IsVisible="@IsRefine">
+           <Children>
+            <BrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="45" SuggestedHeight="40" HorizontalAlignment="Center" Brush="Crafting.Refine.Icon"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="100" MarginRight="100" MarginBottom="45" Brush="Crafting.Tabs.Text.Large" Text="Refine"/>
+           </Children>
+          </ListPanel>
+         </Children>
+        </ButtonWidget>
+       </Children>
+      </ListPanel>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1053" SuggestedHeight="378" MarginLeft="112" MarginTop="226">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="4" Sprite="Crafting\left_field_frame"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="4" MarginBottom="4" Sprite="Crafting\left_field_canvas" Color="#000000FF"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="4" VerticalAlignment="Bottom" Sprite="Crafting\left_field_frame" VerticalFlip="true"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@HasChosen">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="410" SuggestedHeight="310" MarginLeft="24" MarginTop="30">
+           <Children>
+            <CraftingMaterialVisualBrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="410" SuggestedHeight="249" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Crafting.Material.Brush" IsBig="true" MaterialType="@Material" IsVisible="@HasMaterial"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@NoMaterial">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+               <Children>
+                <ImageIdentifierWidget DataSource="{Picture}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+               </Children>
+              </Widget>
+             </Children>
+            </Widget>
+           </Children>
+          </Widget>
+          <SoftGradeWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="170" SuggestedHeight="44" MarginLeft="34" MarginTop="30" Pip="30" Grade="@Grade"/>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="570" SuggestedHeight="56" MarginLeft="468" MarginTop="14" Brush="InventoryHeaderFontBrush" Brush.FontSize="40" Brush.FontColor="#F6E3BCFF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@NameText"/>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="Fixed" SuggestedWidth="570" HeightSizePolicy="Fixed" SuggestedHeight="40" MarginLeft="468" MarginTop="72" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="InventoryDefaultFontBrush" Brush.FontSize="27" Brush.FontColor="#C9BFA8FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@KindText"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="InventoryDefaultFontBrush" Brush.FontSize="30" Brush.FontColor="@FromColor" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@FromText"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="InventoryDefaultFontBrush" Brush.FontSize="30" Brush.FontColor="#C9BFA8FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@ArrowText"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="InventoryDefaultFontBrush" Brush.FontSize="30" Brush.FontColor="@ToColor" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@ToText"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="Fixed" SuggestedWidth="570" HeightSizePolicy="Fixed" SuggestedHeight="38" MarginLeft="468" MarginTop="112" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" DataSource="{TakesHigh}">
+             <ItemTemplate>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="InventoryDefaultFontBrush" Brush.FontSize="27" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@Text"/>
+             </ItemTemplate>
+            </ListPanel>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="InventoryDefaultFontBrush" Brush.FontSize="27" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@StatText"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="Fixed" SuggestedWidth="570" HeightSizePolicy="Fixed" SuggestedHeight="38" MarginLeft="468" MarginTop="150" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" DataSource="{TakesLow}">
+             <ItemTemplate>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="InventoryDefaultFontBrush" Brush.FontSize="27" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@Text"/>
+             </ItemTemplate>
+            </ListPanel>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="InventoryDefaultFontBrush" Brush.FontSize="27" Brush.FontColor="@TakesColor" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@TakesText"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="Fixed" SuggestedWidth="570" HeightSizePolicy="Fixed" SuggestedHeight="38" MarginLeft="468" MarginTop="190" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="InventoryDefaultFontBrush" Brush.FontSize="27" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@HardLabel"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="InventoryDefaultFontBrush" Brush.FontSize="27" Brush.FontColor="@HardColor" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@HardText"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="InventoryDefaultFontBrush" Brush.FontSize="24" Brush.FontColor="#C9BFA8FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@NeedText"/>
+           </Children>
+          </ListPanel>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="Fixed" SuggestedWidth="570" HeightSizePolicy="Fixed" SuggestedHeight="38" MarginLeft="468" MarginTop="228" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="InventoryDefaultFontBrush" Brush.FontSize="27" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@BestLabel"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="InventoryDefaultFontBrush" Brush.FontSize="27" Brush.FontColor="@BestColor" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@BestText"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginRight="8" Brush="InventoryDefaultFontBrush" Brush.FontSize="24" Brush.FontColor="#C9BFA8FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@NextText"/>
+           </Children>
+          </ListPanel>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="570" SuggestedHeight="92" MarginLeft="468" MarginTop="272" Brush="InventoryDefaultFontBrush" Brush.FontSize="27" Brush.FontColor="#E39A80FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Top" Text="@WhyText"/>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="46" MarginLeft="468" MarginTop="272" IsVisible="@HasAmount" StackLayout.LayoutMethod="HorizontalLeftToRight">
+           <Children>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="62" SuggestedHeight="44" VerticalAlignment="Center" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteLess" IsEnabled="@CanLess">
+             <Children>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="-"/>
+             </Children>
+            </ButtonWidget>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="120" SuggestedHeight="46" Brush="InventoryDefaultFontBrush" Brush.FontSize="36" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@AmountText"/>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="62" SuggestedHeight="44" VerticalAlignment="Center" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteMore" IsEnabled="@CanMore">
+             <Children>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="+"/>
+             </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="44" VerticalAlignment="Center" MarginLeft="12" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteMost" IsEnabled="@CanMore">
+             <Children>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="Most"/>
+             </Children>
+            </ButtonWidget>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="200" SuggestedHeight="56" MarginLeft="14" VerticalAlignment="Center" Brush="InventoryDefaultFontBrush" Brush.FontSize="22" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@MoreText"/>
+           </Children>
+          </ListPanel>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="330" SuggestedHeight="46" MarginLeft="468" MarginTop="272" IsVisible="@HasPlain">
+           <Children>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="330" SuggestedHeight="46" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecutePlain" IsEnabled="@CanPlain">
+             <Children>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="Make without playing"/>
+             </Children>
+            </ButtonWidget>
+           </Children>
+          </Widget>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="570" SuggestedHeight="34" MarginLeft="468" MarginTop="324" Brush="InventoryDefaultFontBrush" Brush.FontSize="23" Brush.FontColor="#C9BFA8FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@NoteText"/>
+         </Children>
+        </Widget>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@HasNone" Brush="InventoryHeaderFontBrush" Brush.FontSize="36" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@NoneText"/>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1053" SuggestedHeight="74" MarginLeft="112" MarginTop="622" IsVisible="@Rests">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.75"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Top" PositionYOffset="-6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Bottom" PositionYOffset="6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="24" MarginRight="420" Brush="InventoryDefaultFontBrush" Brush.FontSize="26" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@RestsText"/>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="180" SuggestedHeight="46" HorizontalAlignment="Right" VerticalAlignment="Center" MarginRight="20" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteResume" IsEnabled="@CanAct">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="Go on"/>
+         </Children>
+        </ButtonWidget>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="180" SuggestedHeight="46" HorizontalAlignment="Right" VerticalAlignment="Center" MarginRight="212" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteDrop" IsEnabled="@CanAct">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="Take it off"/>
+         </Children>
+        </ButtonWidget>
+       </Children>
+      </Widget>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1053" SuggestedHeight="40" MarginLeft="112" MarginTop="704" Brush="InventoryDefaultFontBrush" Brush.FontSize="26" Brush.FontColor="#FFD782FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@SaidText"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1053" SuggestedHeight="40" MarginLeft="112" MarginTop="704" Brush="InventoryDefaultFontBrush" Brush.FontSize="26" Brush.FontColor="#E39A80FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@ProblemText"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="420" SuggestedHeight="72" MarginLeft="44" MarginTop="752" IsVisible="@HasSkill">
+       <Children>
+        <SkillIconVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="60" SuggestedHeight="60" VerticalAlignment="Center" SkillId="@SkillId" UseSmallVariation="true"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="340" SuggestedHeight="38" MarginLeft="76" MarginTop="2" Brush="InventoryHeaderFontBrush" Brush.FontSize="30" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@SkillText"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="264" SuggestedHeight="14" MarginLeft="78" MarginTop="46">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#120C08FF"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@SkillWidth" HorizontalAlignment="Left" MarginTop="2" MarginBottom="2" MarginLeft="2" Sprite="BlankWhiteSquare_9" Color="#E0912CFF"/>
+         </Children>
+        </Widget>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1160" SuggestedHeight="194" MarginLeft="36" MarginTop="880">
+       <Children>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1140" SuggestedHeight="36" Brush="InventoryDefaultFontBrush" Brush.FontSize="25" Brush.FontColor="#C9BFA8FF" Brush.TextHorizontalAlignment="Right" Brush.TextVerticalAlignment="Center" Text="@StoreText"/>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="122" MarginTop="40" StackLayout.LayoutMethod="HorizontalLeftToRight" DataSource="{Stock}">
+         <ItemTemplate>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="88" SuggestedHeight="122">
+           <Children>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="86" SuggestedHeight="120" MarginLeft="1" MarginTop="0" IsVisible="@Lacks" Sprite="BlankWhiteSquare_9" Color="#C8301EFF" AlphaFactor="0.26"/>
+            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="86" SuggestedHeight="56" HorizontalAlignment="Center">
+               <Children>
+                <CraftingMaterialVisualBrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="86" SuggestedHeight="52" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Crafting.Material.Brush" IsBig="true" MaterialType="@Material" IsVisible="@HasMaterial"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@NoMaterial">
+                 <Children>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+                   <Children>
+                    <ImageIdentifierWidget DataSource="{Picture}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+                   </Children>
+                  </Widget>
+                 </Children>
+                </Widget>
+               </Children>
+              </Widget>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="84" SuggestedHeight="24" HorizontalAlignment="Center" Sprite="Crafting\number_background" Color="@PlateColor">
+               <Children>
+                <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="InventoryDefaultFontBrush" Brush.FontSize="22" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@CountText"/>
+               </Children>
+              </Widget>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="88" SuggestedHeight="34" Brush="InventoryDefaultFontBrush" Brush.FontSize="28" Brush.FontColor="@ChangeColor" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@ChangeText"/>
+             </Children>
+            </ListPanel>
+            <HintWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DataSource="{Hint}" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint"/>
+           </Children>
+          </Widget>
+         </ItemTemplate>
+        </ListPanel>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="694" SuggestedHeight="1080" HorizontalAlignment="Right" Sprite="Crafting\right_panel_crafting">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@HasHeads">
+         <Children>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="274" SuggestedHeight="41" MarginLeft="78" MarginTop="104" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Crafting.Order.CraftingModeButton" Command.Click="ExecuteHead1" DominantSelectedState="true" IsSelected="@IsHead1">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="4" Brush="Crafting.Mode.Selection.Text" Brush.FontSize="23" Text="@Head1"/>
+           </Children>
+          </ButtonWidget>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="274" SuggestedHeight="41" MarginLeft="366" MarginTop="104" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Crafting.Order.CraftingModeButton" Command.Click="ExecuteHead2" DominantSelectedState="true" IsSelected="@IsHead2">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="4" Brush="Crafting.Mode.Selection.Text" Brush.FontSize="23" Text="@Head2"/>
+           </Children>
+          </ButtonWidget>
+         </Children>
+        </Widget>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="585" SuggestedHeight="48" MarginLeft="68" MarginTop="100" IsVisible="@IsRefine" Brush="InventoryHeaderFontBrush" Brush.FontSize="34" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="Better bars from bars"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@HasKinds">
+         <Children>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="34" SuggestedHeight="48" MarginLeft="74" MarginTop="160" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonRightArrowBrush1" Command.Click="ExecuteKindBack" IsEnabled="true"/>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="230" SuggestedHeight="44" MarginLeft="112" MarginTop="162" Brush="InventoryHeaderFontBrush" Brush.FontSize="25" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@KindName"/>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="34" SuggestedHeight="48" MarginLeft="346" MarginTop="160" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonLeftArrowBrush1" Command.Click="ExecuteKindNext" IsEnabled="true"/>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" MarginLeft="396" MarginTop="164" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Crafting.Checkbox.Empty.Button" Command.Click="ExecuteMine">
+           <Children>
+            <ImageWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Crafting.Checkbox.Full.Button" IsVisible="@OnlyMine"/>
+           </Children>
+          </ButtonWidget>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="210" SuggestedHeight="40" MarginLeft="442" MarginTop="164" Brush="InventoryDefaultFontBrush" Brush.FontSize="21" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="What I can make"/>
+         </Children>
+        </Widget>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="585" SuggestedHeight="44" MarginLeft="68" MarginTop="160" Brush="InventoryDefaultFontBrush" Brush.FontSize="22" Brush.FontColor="#C9BFA8FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@HintText"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="585" SuggestedHeight="760" MarginLeft="68" MarginTop="166" IsVisible="@HasBars">
+         <Children>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom" DataSource="{Bars}">
+           <ItemTemplate>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="575" SuggestedHeight="120" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Refinement.Tuple" Command.Click="ExecuteChoose" IsSelected="@IsSelected">
+             <Children>
+              <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="270" SuggestedHeight="100" MarginLeft="16" VerticalAlignment="Center" StackLayout.LayoutMethod="HorizontalLeftToRight" DataSource="{In}">
+               <ItemTemplate>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="84" SuggestedHeight="88">
+                 <Children>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="84" SuggestedHeight="58" HorizontalAlignment="Center">
+                   <Children>
+                    <CraftingMaterialVisualBrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="84" SuggestedHeight="51" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Crafting.Material.Brush" IsBig="true" MaterialType="@Material" IsVisible="@HasMaterial"/>
+                    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@NoMaterial">
+                     <Children>
+                      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+                       <Children>
+                        <ImageIdentifierWidget DataSource="{Picture}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+                       </Children>
+                      </Widget>
+                     </Children>
+                    </Widget>
+                   </Children>
+                  </Widget>
+                  <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" VerticalAlignment="Bottom" Brush="InventoryDefaultFontBrush" Brush.FontSize="24" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@CountText"/>
+                 </Children>
+                </Widget>
+               </ItemTemplate>
+              </ListPanel>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="57" SuggestedHeight="17" HorizontalAlignment="Left" VerticalAlignment="Center" MarginLeft="290" Sprite="Crafting\arrow"/>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="104" SuggestedHeight="72" HorizontalAlignment="Left" VerticalAlignment="Center" MarginLeft="352">
+               <Children>
+                <CraftingMaterialVisualBrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="104" SuggestedHeight="63" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Crafting.Material.Brush" IsBig="true" MaterialType="@Material" IsVisible="@HasMaterial"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@NoMaterial">
+                 <Children>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+                   <Children>
+                    <ImageIdentifierWidget DataSource="{Out}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+                   </Children>
+                  </Widget>
+                 </Children>
+                </Widget>
+               </Children>
+              </Widget>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="100" SuggestedHeight="28" HorizontalAlignment="Right" MarginRight="8" MarginTop="12" Brush="InventoryDefaultFontBrush" Brush.FontSize="20" Brush.FontColor="@LevelColor" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="Level"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="100" SuggestedHeight="36" HorizontalAlignment="Right" MarginRight="8" MarginTop="36" Brush="InventoryDefaultFontBrush" Brush.FontSize="30" Brush.FontColor="@LevelColor" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@LevelText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="100" SuggestedHeight="30" HorizontalAlignment="Right" MarginRight="8" MarginTop="74" Brush="InventoryDefaultFontBrush" Brush.FontSize="22" Brush.FontColor="@HardColor" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@HardText"/>
+             </Children>
+            </ButtonWidget>
+           </ItemTemplate>
+          </ListPanel>
+         </Children>
+        </Widget>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="585" SuggestedHeight="690" MarginLeft="68" MarginTop="222" IsVisible="@HasCards">
+         <Children>
+          <GridWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DataSource="{Cards}" ColumnCount="2" RowCount="4" DefaultCellWidth="290" DefaultCellHeight="171">
+           <ItemTemplate>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="282" SuggestedHeight="166" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Crafting.Order.Card" Command.Click="ExecuteChoose" IsSelected="@IsSelected">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="50" VerticalAlignment="Bottom" MarginLeft="2" MarginRight="2" MarginBottom="2" Sprite="scrollable_field_gradient_9"/>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="172" SuggestedHeight="104" MarginLeft="8" MarginTop="8">
+               <Children>
+                <ImageIdentifierWidget DataSource="{Picture}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+               </Children>
+              </Widget>
+              <SoftGradeWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="110" SuggestedHeight="24" MarginLeft="12" MarginTop="8" Pip="16" Grade="@Grade"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="92" SuggestedHeight="26" MarginLeft="184" MarginTop="8" Brush="InventoryDefaultFontBrush" Brush.FontSize="19" Brush.FontColor="@LevelColor" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@SmallText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="92" SuggestedHeight="34" MarginLeft="184" MarginTop="32" Brush="InventoryDefaultFontBrush" Brush.FontSize="28" Brush.FontColor="@LevelColor" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@LevelText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="92" SuggestedHeight="28" MarginLeft="184" MarginTop="72" Brush="InventoryDefaultFontBrush" Brush.FontSize="21" Brush.FontColor="@HardColor" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@HardText"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="50" VerticalAlignment="Bottom" MarginLeft="8" MarginRight="8" Brush="InventoryDefaultFontBrush" Brush.FontSize="21" Brush.FontColor="@NameColor" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@NameText"/>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsPicked" Sprite="BlankWhiteSquare_9" Color="#FFD782FF" AlphaFactor="0.16"/>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="36" SuggestedHeight="36" HorizontalAlignment="Right" VerticalAlignment="Top" MarginTop="34" MarginRight="36" IsVisible="@IsPicked" Sprite="Crafting\checkbox_full"/>
+             </Children>
+            </ButtonWidget>
+           </ItemTemplate>
+          </GridWidget>
+         </Children>
+        </Widget>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="540" SuggestedHeight="90" MarginLeft="90" MarginTop="460" Brush="InventoryDefaultFontBrush" Brush.FontSize="26" Brush.FontColor="#C9BFA8FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@EmptyText"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="585" SuggestedHeight="52" MarginLeft="68" MarginTop="914" IsVisible="@HasPages">
+         <Children>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="34" SuggestedHeight="48" MarginLeft="180" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonRightArrowBrush1" Command.Click="ExecuteBackPage" IsEnabled="@CanBack"/>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="150" SuggestedHeight="48" HorizontalAlignment="Center" Brush="InventoryDefaultFontBrush" Brush.FontSize="25" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@PageText"/>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="34" SuggestedHeight="48" HorizontalAlignment="Right" MarginRight="180" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonLeftArrowBrush1" Command.Click="ExecuteNextPage" IsEnabled="@CanNext"/>
+         </Children>
+        </Widget>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Right" VerticalAlignment="Bottom" StackLayout.LayoutMethod="HorizontalLeftToRight">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="355" SuggestedHeight="50" VerticalAlignment="Bottom">
+           <Children>
+            <ButtonWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Crafting.MainAction.Button" Command.Click="ExecuteMain" IsEnabled="@CanMain">
+             <Children>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" MarginTop="15" Brush="Crafting.MainAction.Text" Text="@MainText"/>
+             </Children>
+            </ButtonWidget>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="365" SuggestedHeight="60" HorizontalAlignment="Right" VerticalAlignment="Bottom" PositionXOffset="8" Sprite="Crafting\bottom_crafting"/>
+           </Children>
+          </Widget>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="136" SuggestedHeight="69" VerticalAlignment="Bottom" MarginLeft="10" Brush="Crafting.Leave.Button" Command.Click="ExecuteClose"/>
+         </Children>
+        </ListPanel>
+       </Children>
+      </Widget>
+     </Children>
+    </Widget>
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsFire">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="760" SuggestedHeight="150" HorizontalAlignment="Center" MarginTop="26">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.72"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Top" PositionYOffset="-6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Bottom" PositionYOffset="6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="48" MarginTop="10" Brush="InventoryHeaderFontBrush" Brush.FontSize="34" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@WorkName"/>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="64" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="12" StackLayout.LayoutMethod="HorizontalLeftToRight" DataSource="{Made}">
+         <ItemTemplate>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="66" SuggestedHeight="62">
+           <Children>
+            <SoftPaleWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Strength="@Strength">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="64" SuggestedHeight="44" HorizontalAlignment="Center" MarginTop="8">
+               <Children>
+                <CraftingMaterialVisualBrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="64" SuggestedHeight="39" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Crafting.Material.Brush" IsBig="true" MaterialType="@Material" IsVisible="@HasMaterial"/>
+                <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@NoMaterial">
+                 <Children>
+                  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+                   <Children>
+                    <ImageIdentifierWidget DataSource="{Picture}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+                   </Children>
+                  </Widget>
+                 </Children>
+                </Widget>
+               </Children>
+              </Widget>
+             </Children>
+            </SoftPaleWidget>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsBurnt" Brush="InventoryDefaultFontBrush" Brush.FontSize="19" Brush.FontColor="#FF8F70FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="burnt"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="26" SuggestedHeight="26" HorizontalAlignment="Right" VerticalAlignment="Bottom" IsVisible="@IsStar" Sprite="CalradiaSoft\forge_star" Color="#FFD782FF"/>
+           </Children>
+          </Widget>
+         </ItemTemplate>
+        </ListPanel>
+       </Children>
+      </Widget>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="290" SuggestedHeight="44" HorizontalAlignment="Right" MarginRight="36" MarginTop="190" Brush="InventoryDefaultFontBrush" Brush.FontSize="32" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="Heat"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="130" SuggestedHeight="608" HorizontalAlignment="Right" MarginRight="116" MarginTop="236">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="Crafting\progress_bar_bed"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="540" HorizontalAlignment="Center" VerticalAlignment="Center">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="@FillHeight" VerticalAlignment="Bottom" MarginBottom="0" Sprite="BlankWhiteSquare_9" Color="@FillColor"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="@GoodHeight" VerticalAlignment="Bottom" MarginBottom="@GoodAt" Sprite="BlankWhiteSquare_9" Color="#FFD782FF" AlphaFactor="0.34"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="@PerfectHeight" VerticalAlignment="Bottom" MarginBottom="@PerfectAt" Sprite="BlankWhiteSquare_9" Color="#FFF4C8FF" AlphaFactor="0.62"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="3" VerticalAlignment="Bottom" MarginBottom="@GoodAt" Sprite="BlankWhiteSquare_9" Color="#FFD782FF"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="3" VerticalAlignment="Bottom" MarginBottom="@GoodTop" Sprite="BlankWhiteSquare_9" Color="#FFD782FF"/>
+         </Children>
+        </Widget>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="Crafting\progress_bar_frame"/>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="130" SuggestedHeight="540" HorizontalAlignment="Right" MarginRight="116" MarginTop="270">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="140" SuggestedHeight="17" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="@MarkAt" Sprite="Crafting\progress_bar_indicator"/>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="230" SuggestedHeight="540" HorizontalAlignment="Right" MarginRight="256" MarginTop="270">
+       <Children>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="36" VerticalAlignment="Bottom" MarginBottom="@PerfectTextAt" Brush="InventoryDefaultFontBrush" Brush.FontSize="28" Brush.FontColor="@PerfectColor" Brush.TextHorizontalAlignment="Right" Brush.TextVerticalAlignment="Center" Text="Perfect heat"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" VerticalAlignment="Bottom" MarginBottom="@GoodTextAt" Brush="InventoryDefaultFontBrush" Brush.FontSize="26" Brush.FontColor="@GoodColor" Brush.TextHorizontalAlignment="Right" Brush.TextVerticalAlignment="Center" Text="Good heat"/>
+       </Children>
+      </Widget>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="290" SuggestedHeight="40" HorizontalAlignment="Right" MarginRight="36" MarginTop="856" Brush="InventoryDefaultFontBrush" Brush.FontSize="28" Brush.FontColor="#FFD782FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@XpText"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="912" SuggestedHeight="80" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="24">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.72"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Top" PositionYOffset="-6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Bottom" PositionYOffset="6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+        <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="66" SuggestedHeight="66" VerticalAlignment="Center" MarginLeft="26" KeyID="LeftMouseButton"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="100" MarginRight="30" Brush="InventoryDefaultFontBrush" Brush.FontSize="32" Brush.FontColor="@HintColor" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@HintLine"/>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="270" SuggestedHeight="46" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginRight="42" MarginBottom="40">
+       <Children>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="270" SuggestedHeight="46" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteStop">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="Put out the fire"/>
+         </Children>
+        </ButtonWidget>
+       </Children>
+      </Widget>
+     </Children>
+    </Widget>
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsAnvil">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DataSource="{Dots}">
+         <ItemTemplate>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@Size" SuggestedHeight="@Size" PositionXOffset="@X" PositionYOffset="@Y" Sprite="CalradiaSoft\dot" Color="@Color"/>
+         </ItemTemplate>
+        </Widget>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DataSource="{Spots}">
+         <ItemTemplate>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@Size" SuggestedHeight="@Size" PositionXOffset="@X" PositionYOffset="@Y" Sprite="CalradiaSoft\forge_spot" Color="@Color"/>
+         </ItemTemplate>
+        </Widget>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@SpotSize" SuggestedHeight="@SpotSize" PositionXOffset="@SpotX" PositionYOffset="@SpotY" IsVisible="@HasRing" Sprite="CalradiaSoft\forge_spot" Color="@RingColor"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@RingSize" SuggestedHeight="@RingSize" PositionXOffset="@RingX" PositionYOffset="@RingY" IsVisible="@HasRing" Sprite="CalradiaSoft\forge_ring" Color="@RingColor"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@RoomSize" SuggestedHeight="@RoomSize" PositionXOffset="@RoomX" PositionYOffset="@RoomY" IsVisible="@HasRoom" Sprite="CalradiaSoft\forge_ring" Color="@RoomColor"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@LeadSize" SuggestedHeight="@LeadSize" PositionXOffset="@LeadX" PositionYOffset="@LeadY" IsVisible="@HasRoom" Sprite="CalradiaSoft\dot" Color="@RoomColor"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DataSource="{Words}">
+         <ItemTemplate>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="300" SuggestedHeight="60" PositionXOffset="@X" PositionYOffset="@Y" Brush="InventoryDefaultFontBrush" Brush.FontSize="38" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@Text"/>
+         </ItemTemplate>
+        </Widget>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="860" SuggestedHeight="126" HorizontalAlignment="Center" MarginTop="24">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.72"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Top" PositionYOffset="-6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Bottom" PositionYOffset="6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="48" MarginTop="10" Brush="InventoryHeaderFontBrush" Brush.FontSize="34" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@WorkName"/>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="44" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="12" StackLayout.LayoutMethod="HorizontalLeftToRight" DataSource="{Steps}">
+         <ItemTemplate>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" MarginLeft="12" MarginRight="12" Brush="InventoryDefaultFontBrush" Brush.FontSize="30" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@Text"/>
+         </ItemTemplate>
+        </ListPanel>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="800" SuggestedHeight="86" HorizontalAlignment="Center" MarginTop="196" IsVisible="@IsScale">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.72"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Top" PositionYOffset="-6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Bottom" PositionYOffset="6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="728" SuggestedHeight="40" HorizontalAlignment="Center" VerticalAlignment="Center">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsStopping" Sprite="BlankWhiteSquare_9" Color="#152A3EFF"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsTempering">
+           <Children>
+            <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="HorizontalLeftToRight" DataSource="{Glow}">
+             <ItemTemplate>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="26" SuggestedHeight="40" Sprite="BlankWhiteSquare_9" Color="@Color"/>
+             </ItemTemplate>
+            </ListPanel>
+           </Children>
+          </Widget>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="@FieldWidth" MarginLeft="@FieldAt" IsVisible="@IsStopping" Sprite="BlankWhiteSquare_9" Color="#FFD782FF" AlphaFactor="0.9"/>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsTempering">
+           <Children>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@FieldWidth" SuggestedHeight="4" MarginLeft="@FieldAt" MarginTop="-6" Sprite="BlankWhiteSquare_9" Color="#FFD782FF"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="@FieldWidth" SuggestedHeight="4" MarginLeft="@FieldAt" VerticalAlignment="Bottom" MarginBottom="-6" Sprite="BlankWhiteSquare_9" Color="#FFD782FF"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="4" SuggestedHeight="52" MarginLeft="@FieldAt" MarginTop="-6" Sprite="BlankWhiteSquare_9" Color="#FFD782FF"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="4" SuggestedHeight="52" MarginLeft="@FieldEnd" MarginTop="-6" Sprite="BlankWhiteSquare_9" Color="#FFD782FF"/>
+           </Children>
+          </Widget>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" SuggestedHeight="62" MarginLeft="@MarkerAt" VerticalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="#FFFFFFFF"/>
+         </Children>
+        </Widget>
+       </Children>
+      </Widget>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="250" SuggestedHeight="40" HorizontalAlignment="Right" MarginRight="-4" MarginTop="52" Brush="InventoryDefaultFontBrush" Brush.FontSize="30" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="Your work"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="250" SuggestedHeight="48" HorizontalAlignment="Right" MarginRight="-4" MarginTop="90" Brush="InventoryDefaultFontBrush" Brush.FontSize="42" Brush.FontColor="@WorthColor" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@WorthText"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="130" SuggestedHeight="608" HorizontalAlignment="Right" MarginRight="56" MarginTop="144">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="Crafting\progress_bar_bed"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="540" HorizontalAlignment="Center" VerticalAlignment="Center">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="@FillHeight" VerticalAlignment="Bottom" MarginBottom="0" Sprite="BlankWhiteSquare_9" Color="@FillColor"/>
+         </Children>
+        </Widget>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="Crafting\progress_bar_frame"/>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="330" SuggestedHeight="540" HorizontalAlignment="Right" MarginRight="98" MarginTop="178">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DataSource="{Marks}">
+         <ItemTemplate>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" VerticalAlignment="Bottom" MarginBottom="@At">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginRight="92" Brush="InventoryDefaultFontBrush" Brush.FontSize="25" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Right" Brush.TextVerticalAlignment="Center" Text="@Text"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="76" SuggestedHeight="3" HorizontalAlignment="Right" VerticalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="@Color"/>
+           </Children>
+          </Widget>
+         </ItemTemplate>
+        </Widget>
+       </Children>
+      </Widget>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="290" SuggestedHeight="40" HorizontalAlignment="Right" MarginRight="-24" MarginTop="762" Brush="InventoryDefaultFontBrush" Brush.FontSize="28" Brush.FontColor="#FFD782FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@XpText"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="912" SuggestedHeight="80" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="24">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.72"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Top" PositionYOffset="-6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Bottom" PositionYOffset="6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+        <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="66" SuggestedHeight="66" VerticalAlignment="Center" MarginLeft="26" KeyID="LeftMouseButton"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="100" MarginRight="30" Brush="InventoryDefaultFontBrush" Brush.FontSize="32" Brush.FontColor="@HintColor" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@HintLine"/>
+       </Children>
+      </Widget>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="270" SuggestedHeight="46" HorizontalAlignment="Right" VerticalAlignment="Bottom" MarginRight="42" MarginBottom="40">
+       <Children>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="270" SuggestedHeight="46" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteStop">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="Leave it on the anvil"/>
+         </Children>
+        </ButtonWidget>
+       </Children>
+      </Widget>
+     </Children>
+    </Widget>
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsDone">
+     <Children>
+      <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.55"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="648" SuggestedHeight="1010" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="Crafting\crafted_popup">
+       <Children>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="520" SuggestedHeight="64" MarginLeft="64" MarginTop="86" Brush="InventoryHeaderFontBrush" Brush.FontSize="46" Brush.FontColor="@DoneColor" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@DoneTitle"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="428" SuggestedHeight="250" MarginLeft="110" MarginTop="160">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="400" SuggestedHeight="250" HorizontalAlignment="Center">
+           <Children>
+            <CraftingMaterialVisualBrushWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="400" SuggestedHeight="243" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Crafting.Material.Brush" IsBig="true" MaterialType="@Material" IsVisible="@HasMaterial"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@NoMaterial">
+             <Children>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+               <Children>
+                <ImageIdentifierWidget DataSource="{Picture}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+               </Children>
+              </Widget>
+             </Children>
+            </Widget>
+           </Children>
+          </Widget>
+          <SoftGradeWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="170" SuggestedHeight="44" MarginLeft="0" MarginTop="0" Pip="30" Grade="@Grade"/>
+         </Children>
+        </Widget>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="520" SuggestedHeight="84" MarginLeft="64" MarginTop="424" Brush="InventoryHeaderFontBrush" Brush.FontSize="36" Brush.FontColor="#F4E1C4FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@DoneName"/>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="540" SuggestedHeight="250" HorizontalAlignment="Center" MarginTop="520" StackLayout.LayoutMethod="VerticalTopToBottom" DataSource="{Lines}">
+         <ItemTemplate>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="42" Brush="InventoryDefaultFontBrush" Brush.FontSize="28" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@Text"/>
+         </ItemTemplate>
+        </ListPanel>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="500" SuggestedHeight="70" MarginLeft="74" MarginTop="774" Brush="InventoryDefaultFontBrush" Brush.FontSize="25" Brush.FontColor="#FFD782FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@DoneNote"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="270" SuggestedHeight="46" HorizontalAlignment="Center" MarginTop="858" IsVisible="@CanBackToWindow">
+         <Children>
+          <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="270" SuggestedHeight="46" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="ButtonBrush2" Command.Click="ExecuteBack">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Kingdom.GeneralButtons.Text" Text="Done"/>
+           </Children>
+          </ButtonWidget>
+         </Children>
+        </Widget>
+       </Children>
+      </Widget>
+     </Children>
+    </Widget>
+   </Children>
+  </Widget>
+ </Window>
+</Prefab>
