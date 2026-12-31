@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.33",
-  "released": "2026-12-31T05:16:05Z",
-  "notes": "A home of your own: buy one in a city or village, choose the room, furnish it, and decide who may come in. Caravans can bring your goods to a home in a city. Everybody needs this version.",
+  "version": "0.9.34",
+  "released": "2026-12-31T06:58:48Z",
+  "notes": "Training grounds: six circles of flags on the map. Inside, everybody can attack everybody, on a random battlefield, and nobody loses anything. Groups fight together. Everybody needs this version.",
   "server": "https://scheme-wagon-ballet-nerve.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -416,18 +416,18 @@
     {
       "path": "SubModule.xml",
       "size": 2591,
-      "sha256": "8dd59047960962fe0825ae11cf8f8f32053ba53e1b7e80160163b0f4243d0152"
+      "sha256": "54bd30110def1eb8b007bb124b67f774ec8616cf4b6bc6d97ee84a527f1d9e69"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 2244096,
-      "sha256": "6c7b583a1b9e968df4a61b168737a46124a9355c4f3ca709eb6955c74ec4f665"
+      "size": 2250752,
+      "sha256": "5b485a906d10e67463192662c3de0a136ee2287808f05fbe947506fd855e05f7"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 582144,
-    "sha256": "4d2c1e1fdcd355166fad99383fd34e1c36f90892bba932b4a1a1d321d1d7047c"
+    "sha256": "9da29c438fbe97b0ffc045d46737faf358b646e15a15ecd63a0c6bebc258cd02"
   }
 }
