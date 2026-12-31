@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.39",
-  "released": "2026-12-31T18:40:56Z",
-  "notes": "A day in the game now lasts one real hour, and wages are taken once an hour, also once after you leave. Soldiers eat 1 food an hour, riders 2. Healing takes about an hour on the map. Small, peaceful bands of looters and bandits near the main cities, bigger ones far away. Trade grows only by caravans. No prices beside items in the bag and storages.",
+  "version": "0.9.40",
+  "released": "2026-12-31T20:18:01Z",
+  "notes": "Five times as many looters and bandits on the map, and new ones come by day too. Near the main cities they stay small, farther away looters have 40 to 45 men and bandits 53 to 60. Your character sees four times as far on the map.",
   "server": "https://oasis-customized-started-terrorist.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -831,18 +831,18 @@
     {
       "path": "SubModule.xml",
       "size": 3102,
-      "sha256": "4c67cad30b89c0b60ecf204b5c112e431a655a5ed8d4959df3129ade62609a76"
+      "sha256": "6a344d32a86e517ea2d3d514d8951d7103fe77f85aa5efe95fa35cc0aff7360a"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 3015680,
-      "sha256": "cb05fde059715a21283dcea701cd7abf07e4f92e1c6c9a505cc66cbb32a2e373"
+      "size": 3021824,
+      "sha256": "75bd431cb653ceb264641d9449fb411f0bd560626528f2f6ff786473451935b8"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 591360,
-    "sha256": "648b64549298244c9a99132384e7d69bcc7db75659b953c05c3fd4905538c7d5"
+    "sha256": "1bbb081d64d22cefe0911ad1a62f29cc3963803fb1f0335401967b259f17ef48"
   }
 }
