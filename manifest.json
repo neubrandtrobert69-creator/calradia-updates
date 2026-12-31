@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.30",
-  "released": "2026-12-30T23:20:16Z",
-  "notes": "Storage Keepers in every city: rent a storage for 50,000 gold a week, 1,000 things fit in, one for each city. The windows and menus look like the original game now, and the launcher too. Long talks on the map no longer crash the game. Everybody needs this version.",
+  "version": "0.9.31",
+  "released": "2026-12-31T00:26:27Z",
+  "notes": "Fair fights by hand: whoever hits first stops the other one's blow, as in the original game. A hit is shown only when it really counts. Everybody needs this version.",
   "server": "https://scheme-wagon-ballet-nerve.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -411,18 +411,18 @@
     {
       "path": "SubModule.xml",
       "size": 2591,
-      "sha256": "9c882bc2c2c6dba24938e6e40539cf3d4eaba0d3d3012133c62aff7d4aefd45f"
+      "sha256": "6a3690f4eadac867c5fccedb85f6383948a99f0b43b4c31cfd552da1e787f6e1"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 2202624,
-      "sha256": "831a53499a3435e507ce8b3088bc4f1148c9d9f7bc27611cb666e4e0b1cdb542"
+      "size": 2217984,
+      "sha256": "769a5766308c388c27a9454166684080efa056c331c574d952c2df005f8856d6"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 582144,
-    "sha256": "6a51c10cd6f925221364e3d30005157bb2816c710f032e6f1624573e6a9344e5"
+    "sha256": "74fe9a0c693e80dfe04a7d1acc0b2473360ab473bcc17bca23349183db96605b"
   }
 }
