@@ -1,0 +1,12 @@
+sheet 1104 104
+perk_wages 4 4 96 96
+perk_food 104 4 96 96
+perk_peddler 204 4 96 96
+perk_heroxp 304 4 96 96
+perk_troopxp 404 4 96 96
+perk_upgrades 504 4 96 96
+perk_healing 604 4 96 96
+perk_doctor 704 4 96 96
+perk_health 804 4 96 96
+perk_arrows 904 4 96 96
+perk_quivers 1004 4 96 96
