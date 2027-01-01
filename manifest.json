@@ -5,7 +5,7 @@
   "version": "0.9.46",
   "released": "2027-01-01T18:32:16Z",
   "notes": "A new battle system: battles between players now run on our own program. It is much lighter for the servers, and the soldiers fight, ride and obey like in the original game. The same program runs fights against bandits when a friend comes to help. Everybody in a battle needs this version.",
-  "server": "https://extremely-plus-quotations-distinct.trycloudflare.com",
+  "server": "https://mustang-mountains-victor-restaurant.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
     "max": "v1.5.8"
