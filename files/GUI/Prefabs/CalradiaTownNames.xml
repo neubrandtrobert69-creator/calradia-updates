@@ -1,16 +1,17 @@
 <Prefab>
   <Window>
-    <!-- Name and clan above the other players in a town (TownNames.cs). -->
+    <!-- Clan, title and name above the other players in a town (TownNames.cs). -->
     <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
       <Children>
         <Widget DataSource="{All}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
           <ItemTemplate>
-            <SoftFloatWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="320" SuggestedHeight="92" HorizontalAlignment="Left" VerticalAlignment="Top" At="@Position" Light="@Alpha">
+            <SoftFloatWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="320" SuggestedHeight="118" HorizontalAlignment="Left" VerticalAlignment="Top" At="@Position" Light="@Alpha">
               <Children>
                 <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Bottom" StackLayout.LayoutMethod="VerticalBottomToTop">
                   <Children>
                     <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="24" Brush="Calradia.Town.Name" Brush.FontColor="@NameColor" Text="@NameText" />
-                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="18" Brush="Calradia.Town.Clan" Text="@ClanText" IsVisible="@HasClan" />
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="20" Brush="Calradia.Town.Clan" Brush.FontSize="17" Brush.FontColor="#F0CF7AFF" Text="@TitleText" IsVisible="@HasTitle" />
+                    <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="21" Brush="Calradia.Town.Clan" Brush.FontSize="18" Brush.FontColor="@ClanColor" Text="@ClanText" IsVisible="@HasClan" />
                     <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="28" SuggestedHeight="28" HorizontalAlignment="Center" MarginBottom="4" IsVisible="@IsMate"><Children>
                       <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\dot" Color="#06080BEB" />
                       <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="CalradiaSoft\mark_ring" Color="#A98D5CFF" />

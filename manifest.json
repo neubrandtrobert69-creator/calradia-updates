@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.46",
-  "released": "2027-01-01T18:32:16Z",
-  "notes": "A new battle system: battles between players now run on our own program. It is much lighter for the servers, and the soldiers fight, ride and obey like in the original game. The same program runs fights against bandits when a friend comes to help. Everybody in a battle needs this version.",
+  "version": "0.9.47",
+  "released": "2027-01-01T21:05:17Z",
+  "notes": "Titles: press Esc on the map and open Titles to see all titles, how to earn them and which one you use. The first two are Developer and Acer. Names on the map and in towns now show the clan, the title and the player in lines. Everybody in a battle needs this version.",
   "server": "https://mustang-mountains-victor-restaurant.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -20,8 +20,8 @@
     },
     {
       "path": "Battle/calradia-battle.exe",
-      "size": 4751872,
-      "sha256": "3bef05c7cdc55667e6d0cb150c761665351f22fb6da3927c7a570fec3b65155d"
+      "size": 16585611,
+      "sha256": "1896fb825da6da09a88c5012d9cabfb9354dd7c4c632f2426997613e12326dde"
     },
     {
       "path": "GUI/Backgrounds/character_screen_v2.png",
@@ -214,9 +214,14 @@
       "sha256": "1e14cd4ea49b69a73b596a4f4df76138af73f53dc9610225884cc1b062c7e252"
     },
     {
+      "path": "GUI/Prefabs/CalradiaTitles.xml",
+      "size": 10047,
+      "sha256": "110783d7ec01354c389697185160ca54d2545276b8044011bfbea982772ae1f8"
+    },
+    {
       "path": "GUI/Prefabs/CalradiaTownNames.xml",
-      "size": 2252,
-      "sha256": "838b8a9037a649cb66786bce84201d3b32c2e269304c5e1a7feba569433b0957"
+      "size": 2564,
+      "sha256": "e54999cfae2f42405e15bf48826a10027564f5195a1133cdbd488d9f8f631c88"
     },
     {
       "path": "GUI/Prefabs/CalradiaTrade.xml",
@@ -846,18 +851,18 @@
     {
       "path": "SubModule.xml",
       "size": 3102,
-      "sha256": "63763bfa4bf06077e3d2a4c676bfe092b78924c8a119e926d91152f8488da167"
+      "sha256": "e1ca603bb8b44558621f4b85630fceba00c977a8fcc1450c5c1d3a1db8294b07"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 3215360,
-      "sha256": "6d74a38e0da2649742685b3568548ac2ccd5d1aa1fa617ce176d18d26579ba99"
+      "size": 3232768,
+      "sha256": "5d63a3e4f0f87e97c9bd2872ac43b1faac0d6dcdd2a49df14b91fa9d1c78803e"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 591360,
-    "sha256": "76e3cd4bdfb7611b34d6296db4e9ae94f604cf32b96f073646208fce43a5a272"
+    "sha256": "c5408a3f07347add240bf5c6c27c91875c91103d4fb5412fc5707f2c6a394160"
   }
 }
