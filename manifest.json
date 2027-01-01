@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.41",
-  "released": "2027-01-01T00:38:42Z",
-  "notes": "Battles between players: your shield stops blows again, also with a javelin in your hand. Other players on horses are drawn where they really are, so far fewer hits seem to come from far away. The long bow is in the rider's hand when he shoots. Soldiers hold their lances as in the newer game, players keep the old way. Everybody needs this version.",
+  "version": "0.9.42",
+  "released": "2027-01-01T01:37:01Z",
+  "notes": "Shift + click puts a link into the chat: things in your bag and worn gear, soldiers, players, clans, cities and kingdoms. Hold the mouse on a linked item to see its numbers, click on the others to open their page. Fixed: the game froze when the encyclopedia or the Esc menu stayed open on the map.",
   "server": "https://oasis-customized-started-terrorist.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -25,8 +25,8 @@
     },
     {
       "path": "GUI/Brushes/CalradiaOnline.xml",
-      "size": 9150,
-      "sha256": "3d85d1eee9f0da39121b02d54f4203ca5b83139b9ace60454b0f4905d368781e"
+      "size": 15431,
+      "sha256": "7f9c259d95dfc9d162e47676b29b16310cb8dff293434b9573986e5209fa304e"
     },
     {
       "path": "GUI/Prefabs/CalradiaAreaNames.xml",
@@ -100,8 +100,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaChat.xml",
-      "size": 17345,
-      "sha256": "71c9a5e33c4884ee741519cdf162a0ca85020ca74cae4b0967961fc963affa1f"
+      "size": 22084,
+      "sha256": "7a67b59e54acbfd306701a0cf1addec6a8fe100bf90512172d57b644d37ebb6b"
     },
     {
       "path": "GUI/Prefabs/CalradiaClan.xml",
@@ -831,18 +831,18 @@
     {
       "path": "SubModule.xml",
       "size": 3102,
-      "sha256": "d654e9555bb78b8a2e258d07ad91388cb8d6d5b2464e1ac55158de2467ea6e69"
+      "sha256": "a9a809eb5ed87237f2ba828fb7f2dc640f948900d6b92fb42edd5f983d1d12ab"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 3023872,
-      "sha256": "3078db2df19135910347e0bc37dc7ab8074ca0a00b05a7b87a4f5ed5007d8d98"
+      "size": 3038208,
+      "sha256": "77be81da74831d0b91e33bdaa49d1e1fa5f5aef47b3f676a9aa3c9fe5bf80f1b"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 591360,
-    "sha256": "d6add57b8ea9d99f6abfeb09d17eda2a531e67ab271209225fc05c22ca648133"
+    "sha256": "24a6c680ece422c7483b3a7746e6d0c25e646800618dd17937c313adbaa9e2ed"
   }
 }

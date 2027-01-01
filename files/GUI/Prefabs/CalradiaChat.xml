@@ -107,6 +107,7 @@
           <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren">
            <Children>
             <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="2" Brush.GlobalAlphaFactor="@Alpha" IsVisible="@IsPlain" Brush="Calradia.Chat.Line" Brush.FontSize="21" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Left" Text="@Text"/>
+            <RichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="2" IsVisible="@IsLinked" Brush="Calradia.Chat.Linked" Brush.FontColor="@Color" Brush.GlobalAlphaFactor="@Alpha" Command.LinkClick="ExecuteLink" Text="@Text"/>
             <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" IsVisible="@IsDonation" StackLayout.LayoutMethod="HorizontalLeftToRight">
              <Children>
               <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" MarginTop="2" Brush.GlobalAlphaFactor="@Alpha" Brush="Calradia.Chat.Line" Brush.FontSize="21" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Left" Text="@Text"/>
@@ -156,6 +157,45 @@
      </Children>
     </Widget>
     <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsHeld" HoveredCursorState="@HeldCursor"/>
+    <Widget DoNotAcceptEvents="true" DataSource="{ItemBox}" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="380" SuggestedHeight="@High" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="@Left" MarginBottom="@Bottom" IsVisible="@IsOpen">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.88"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Top" PositionYOffset="-6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="12" VerticalAlignment="Bottom" PositionYOffset="6" Sprite="General\TooltipHint\tooltip_frame" ExtendLeft="4" ExtendRight="4"/>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom">
+       <Children>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="142">
+         <Children>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="150" SuggestedHeight="92" MarginLeft="12" VerticalAlignment="Center">
+           <Children>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#3A2E20FF" AlphaFactor="0.7"/>
+            <ImageIdentifierWidget DataSource="{Picture}" DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="150" SuggestedHeight="70" VerticalAlignment="Center" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName"/>
+           </Children>
+          </Widget>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="176" MarginRight="10" StackLayout.LayoutMethod="VerticalTopToBottom">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Brush="Calradia.Chat.Line" Brush.FontSize="24" Brush.FontColor="@NameColor" Brush.TextHorizontalAlignment="Left" Text="@NameText"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="4" Brush="Calradia.Chat.Line" Brush.FontSize="19" Brush.FontColor="#B3A892FF" Brush.TextHorizontalAlignment="Left" Text="@KindText"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="2" Brush="Calradia.Chat.Line" Brush.FontSize="19" Brush.FontColor="#B3A892FF" Brush.TextHorizontalAlignment="Left" Text="@QualityText"/>
+           </Children>
+          </ListPanel>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" MarginLeft="10" MarginRight="10" Sprite="CalradiaSoft\line" Color="#A98D5CFF" AlphaFactor="1"/>
+         </Children>
+        </Widget>
+        <ListPanel DataSource="{Rows}" DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="8" MarginBottom="14" StackLayout.LayoutMethod="VerticalTopToBottom">
+         <ItemTemplate>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="25">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="16" Brush.TextVerticalAlignment="Center" Brush="Calradia.Chat.Line" Brush.FontSize="20" Brush.FontColor="#B3A892FF" Brush.TextHorizontalAlignment="Left" Text="@WordText"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginRight="16" Brush.TextVerticalAlignment="Center" Brush="Calradia.Chat.Line" Brush.FontSize="20" Brush.FontColor="#F1E9DAFF" Brush.TextHorizontalAlignment="Right" Text="@NumberText"/>
+           </Children>
+          </Widget>
+         </ItemTemplate>
+        </ListPanel>
+       </Children>
+      </ListPanel>
+     </Children>
+    </Widget>
     <CalradiaPlayerMenu DataSource="{Menu}"/>
    </Children>
   </Widget>
