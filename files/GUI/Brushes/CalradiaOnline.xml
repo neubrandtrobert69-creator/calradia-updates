@@ -97,6 +97,15 @@
       <Style Name="Link.Q6" FontColor="#FFAB26FF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
       <Style Name="Link.Q6.MouseOver" FontColor="#FFFFFFFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
       <Style Name="Link.Q6.MouseDown" FontColor="#FFFFFFFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Link.M0" FontColor="#D2D2D2FF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Link.M0.MouseOver" FontColor="#FFFFFFFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Link.M0.MouseDown" FontColor="#FFFFFFFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Link.M1" FontColor="#BE7CF0FF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Link.M1.MouseOver" FontColor="#FFFFFFFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Link.M1.MouseDown" FontColor="#FFFFFFFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Link.M2" FontColor="#F2BE48FF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Link.M2.MouseOver" FontColor="#FFFFFFFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
+      <Style Name="Link.M2.MouseDown" FontColor="#FFFFFFFF" TextGlowColor="#000000FF" TextGlowRadius="0" TextBlur="0" TextOutlineColor="#000000FF" TextOutlineAmount="0.32" TextShadowOffset="1.5" TextShadowAngle="45" TextShadowColor="#000000FF" />
     </Styles>
   </Brush>
   <Brush Name="Calradia.Chat.Loot" Font="FiraSansExtraCondensed-Regular" FontSize="21" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">

@@ -57,10 +57,10 @@
       <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="46" HorizontalAlignment="Center" IsVisible="@IsNear" StackLayout.LayoutMethod="HorizontalLeftToRight">
        <Children>
         <InputKeyVisualWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="46" SuggestedHeight="46" VerticalAlignment="Center" MarginLeft="-10" MarginRight="-2" KeyID="@KeyId"/>
-        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush.TextVerticalAlignment="Center" Brush="Calradia.Town.Name" Brush.FontSize="25" Brush.FontColor="#F6EEDDFF" Brush.TextHorizontalAlignment="Center" Text="Open the chest"/>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="StretchToParent" Brush.TextVerticalAlignment="Center" Brush="Calradia.Town.Name" Brush.FontSize="25" Brush.FontColor="#F6EEDDFF" Brush.TextHorizontalAlignment="Center" Text="@ChestText"/>
        </Children>
       </ListPanel>
-      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" IsHidden="@IsNear" Brush="Calradia.Town.Name" Brush.FontSize="27" Brush.FontColor="#F6EEDDFF" Brush.TextHorizontalAlignment="Center" Text="Chest"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" IsHidden="@IsNear" Brush="Calradia.Town.Name" Brush.FontSize="27" Brush.FontColor="#F6EEDDFF" Brush.TextHorizontalAlignment="Center" Text="@ChestName"/>
       <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="24" MarginTop="30" Brush="Calradia.Town.Name" Brush.FontSize="21" Brush.FontColor="#E4C893FF" Brush.TextHorizontalAlignment="Center" Text="@FarText"/>
      </Children>
     </SoftFloatWidget>

@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.44",
-  "released": "2027-01-01T04:43:46Z",
-  "notes": "Companions have perks now: each one can have one, for example lower wages, less food, faster healing or more arrows. The icon beside his health in the party window shows it: in colour = active, gray = not active yet. Put the mouse on him to read what it does. For now only the admins switch perks on. Also new: bandits no longer attack anybody who waits for a battle or stands in a training ground.",
+  "version": "0.9.45",
+  "released": "2027-01-01T18:06:34Z",
+  "notes": "Companions: a Storyteller in the taverns of the main cities tells of people who need help. Four missions, quests for their perks, trading, storing and chat links.",
   "server": "https://extremely-plus-quotations-distinct.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -25,8 +25,8 @@
     },
     {
       "path": "GUI/Brushes/CalradiaOnline.xml",
-      "size": 15431,
-      "sha256": "7f9c259d95dfc9d162e47676b29b16310cb8dff293434b9573986e5209fa304e"
+      "size": 17624,
+      "sha256": "8b59743e4691e2797db3b359d1ae9658cf77f7c7a3af427133f935e1a34bfdab"
     },
     {
       "path": "GUI/Prefabs/CalradiaAreaNames.xml",
@@ -75,8 +75,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaCamp.xml",
-      "size": 13263,
-      "sha256": "ae48f95a2efbc78cabc5249e69d464c3b009e12427de702367071719222a2361"
+      "size": 13264,
+      "sha256": "d3593bbc4aa301758a229e6c587a83a6d082653896db8f4067a563031f4c38e7"
     },
     {
       "path": "GUI/Prefabs/CalradiaCaptain.xml",
@@ -841,18 +841,18 @@
     {
       "path": "SubModule.xml",
       "size": 3102,
-      "sha256": "b6842cd433435d6e94d21f242b24b44d9f30495f4265d687b8891cc3f6fe87bd"
+      "sha256": "ad4f4ea8474bb7f947239dc1243a16aa8c8e2fe3e67a9d362e67e2b104d9f4b5"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 3077120,
-      "sha256": "6dfab0f5437f83201b0a02faeffb6df00464f09fe1a1398f3de5fd3e90eba4c8"
+      "size": 3176448,
+      "sha256": "075ab2a7489889491edf173db1d52c72448315fa5ccd1438f4075178fe0935e2"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 591360,
-    "sha256": "163ccae74be705ec03335d8f29543a4ccd31bc0b25c17eaf0379c191565049d1"
+    "sha256": "cd06763c3e3b348503bf581456a70d50f871272ad57faa4aae70217aacfee59c"
   }
 }
