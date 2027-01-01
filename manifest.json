@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.42",
-  "released": "2027-01-01T01:37:01Z",
-  "notes": "Shift + click puts a link into the chat: things in your bag and worn gear, soldiers, players, clans, cities and kingdoms. Hold the mouse on a linked item to see its numbers, click on the others to open their page. Fixed: the game froze when the encyclopedia or the Esc menu stayed open on the map.",
+  "version": "0.9.43",
+  "released": "2027-01-01T02:42:48Z",
+  "notes": "Companions, first step: up to 5 ride with you and fight beside you. They are Common, Epic or Mythic, and you give them armour and weapons in your bag. Who falls is only hurt and heals again. For now only the admins hand them out.",
   "server": "https://oasis-customized-started-terrorist.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -831,18 +831,18 @@
     {
       "path": "SubModule.xml",
       "size": 3102,
-      "sha256": "a9a809eb5ed87237f2ba828fb7f2dc640f948900d6b92fb42edd5f983d1d12ab"
+      "sha256": "43130b46ea587bc8df5f927adceabd7333431dc352a973f1171b8512b0c35822"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 3038208,
-      "sha256": "77be81da74831d0b91e33bdaa49d1e1fa5f5aef47b3f676a9aa3c9fe5bf80f1b"
+      "size": 3059200,
+      "sha256": "27f03da8b860b6ba9d41c6bd28363c5394c762a899cc2f933ec984061887f5a9"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 591360,
-    "sha256": "24a6c680ece422c7483b3a7746e6d0c25e646800618dd17937c313adbaa9e2ed"
+    "sha256": "be9167ceda621abb6dfdc8ae53fabcab049b468be75221ef3e4c6767d0dabdcf"
   }
 }
