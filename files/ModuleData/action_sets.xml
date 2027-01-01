@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- How fighters hold a couched lance: exactly as in the game's version 1.2.12, which had one couch for everybody, on horses and camels (docs/OLD-COUCH.md). The movements: AssetPackages/calradia_couch.tpac. Module/Online/OldCouchLook.cs gives these sets to the fighters. -->
+<!-- How players' heroes hold a couched lance: exactly as in the game's version 1.2.12, which had one couch for everybody, on horses and camels (docs/OLD-COUCH.md). The movements: AssetPackages/calradia_couch.tpac. Module/Online/OldCouchLook.cs gives these sets to them; soldiers keep the game's own. -->
 <action_sets>
 	<action_set id="as_co_warrior" base_set="as_human_warrior">
 		<action type="act_lancer_ride_4" animation="co_couch" />

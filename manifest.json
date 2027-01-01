@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.40",
-  "released": "2026-12-31T20:18:01Z",
-  "notes": "Five times as many looters and bandits on the map, and new ones come by day too. Near the main cities they stay small, farther away looters have 40 to 45 men and bandits 53 to 60. Your character sees four times as far on the map.",
+  "version": "0.9.41",
+  "released": "2027-01-01T00:38:42Z",
+  "notes": "Battles between players: your shield stops blows again, also with a javelin in your hand. Other players on horses are drawn where they really are, so far fewer hits seem to come from far away. The long bow is in the rider's hand when he shoots. Soldiers hold their lances as in the newer game, players keep the old way. Everybody needs this version.",
   "server": "https://oasis-customized-started-terrorist.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -250,8 +250,8 @@
     },
     {
       "path": "ModuleData/action_sets.xml",
-      "size": 2490,
-      "sha256": "625ed6011c49723a15c24142944a707e13bceb4a0c64d798472e58dc8c51a289"
+      "size": 2519,
+      "sha256": "9075ef81f00e64d525aa9e8f55ccb280c0739dc61a813140f2a55d502cd09521"
     },
     {
       "path": "ModuleData/banner_parts.xml",
@@ -831,18 +831,18 @@
     {
       "path": "SubModule.xml",
       "size": 3102,
-      "sha256": "6a344d32a86e517ea2d3d514d8951d7103fe77f85aa5efe95fa35cc0aff7360a"
+      "sha256": "d654e9555bb78b8a2e258d07ad91388cb8d6d5b2464e1ac55158de2467ea6e69"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 3021824,
-      "sha256": "75bd431cb653ceb264641d9449fb411f0bd560626528f2f6ff786473451935b8"
+      "size": 3023872,
+      "sha256": "3078db2df19135910347e0bc37dc7ab8074ca0a00b05a7b87a4f5ed5007d8d98"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 591360,
-    "sha256": "1bbb081d64d22cefe0911ad1a62f29cc3963803fb1f0335401967b259f17ef48"
+    "sha256": "d6add57b8ea9d99f6abfeb09d17eda2a531e67ab271209225fc05c22ca648133"
   }
 }
