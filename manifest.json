@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.45",
-  "released": "2027-01-01T18:06:34Z",
-  "notes": "Companions: a Storyteller in the taverns of the main cities tells of people who need help. Four missions, quests for their perks, trading, storing and chat links.",
+  "version": "0.9.46",
+  "released": "2027-01-01T18:32:16Z",
+  "notes": "A new battle system: battles between players now run on our own program. It is much lighter for the servers, and the soldiers fight, ride and obey like in the original game. The same program runs fights against bandits when a friend comes to help. Everybody in a battle needs this version.",
   "server": "https://extremely-plus-quotations-distinct.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -17,6 +17,11 @@
       "path": "AssetPackages/calradia_couch.tpac",
       "size": 5603,
       "sha256": "615a5aac3ba5fb74d6f12052a80350a6cfc0c1c8e918924edde012c28e0b0af9"
+    },
+    {
+      "path": "Battle/calradia-battle.exe",
+      "size": 4751872,
+      "sha256": "3bef05c7cdc55667e6d0cb150c761665351f22fb6da3927c7a570fec3b65155d"
     },
     {
       "path": "GUI/Backgrounds/character_screen_v2.png",
@@ -841,18 +846,18 @@
     {
       "path": "SubModule.xml",
       "size": 3102,
-      "sha256": "ad4f4ea8474bb7f947239dc1243a16aa8c8e2fe3e67a9d362e67e2b104d9f4b5"
+      "sha256": "63763bfa4bf06077e3d2a4c676bfe092b78924c8a119e926d91152f8488da167"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 3176448,
-      "sha256": "075ab2a7489889491edf173db1d52c72448315fa5ccd1438f4075178fe0935e2"
+      "size": 3215360,
+      "sha256": "6d74a38e0da2649742685b3568548ac2ccd5d1aa1fa617ce176d18d26579ba99"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 591360,
-    "sha256": "cd06763c3e3b348503bf581456a70d50f871272ad57faa4aae70217aacfee59c"
+    "sha256": "76e3cd4bdfb7611b34d6296db4e9ae94f604cf32b96f073646208fce43a5a272"
   }
 }
