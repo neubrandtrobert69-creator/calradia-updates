@@ -1,4 +1,4 @@
 {
-  "signed": "{\"servers\":[]}",
-  "signature": "q5ldE+cAnvbNscaXLSKhmFDf/onYht5yhaW8a7BEg3kDJkak3yj5DRXdW6mzubnt7Bh5oxWgefqRjxi3k4mUCGiU174V3hrn2WyIC02HsIV4nhQY4Kyt9PlotmMEgHYZ0WYq8V/KUf6CGKVDHM4GeJeBakEsTYxpZgaQvSyqHqYcWvDrGK4Cn96Z8WtUiiaewn4R5YJABmAMB41lxNoSle3uqYQdhg2PnUxiAQxuE32uCzD/HMl6xipbbrMtsFPrZsqpUAoYT6SdHw7rltBkXhtQhOuUD1Rmw6pgXSKpGJCARhD8dS+J6CtklLV/1G8P5dYTzTX5cD4DlUXcDf70nBhmtFqTB3B+z9WNt6S4KL6fZpDRblYSuW76Iqfy7eCMTpfEXeVPbtpbnqD3limU3bqsD4S8K3aDWZEnj5y6P23x7BfQNuI43Z7kuXLGdX8WFNK1CH78iUsIAwLU4y2ditImacvQyRRw78PI9eLa9xEC92SVVXhX3NmljvBk0z0n"
+  "signed": "{\"servers\":[{\"id\":\"ali\",\"name\":\"Ali's test server\",\"url\":\"https://correlation-pittsburgh-homeless-holland.trycloudflare.com\",\"local\":\"http://127.0.0.1:5090\",\"needs\":\"0.9.51\"}]}",
+  "signature": "dprTVJSMNxHdNfQA9vo73bYYL+rhPnKMZGqY+KdSCZlihnsR6lSdvqCqQWzsZaQxwuYrq+/Cv1PgHTi9XI8g8cQHutzb3QUPklUOWNPk9cP/e/TVfxy/oRnnvfdNQ7U3EEvUAHPZpFGJK/9hJQgjm846I4tb58gTkHZedfhnxDPsHraAI2tQ1Yjnp1f4lr1WU5pTLhcf7kvDRX4iJyq/Mb5WV0iBrNr0raqh3+TTj+rgII36K0lrdU+PYpei5nZjqlG5kl29/VVeF6HNCmYGBdZ6+IUuG1MHVEhSyZ65nydx4MiTKL1UqCdc43mHcps4Qrvg371UcfkwxvZZ5oHWcafNVVCUmxvTUttcis2Ggwq2jqKPgCnWLjPPyXyryfwNocg3JJqhoC8+O8FEGTtvPwSGskQGat1GAmIxhwg0XusRrT7o/wMvvVWht5Jyq3YBYAEy0zUulitQaswixiXCvLFm0ocTg5CIE9o3eP7JCJeIin3yDIJHgySwmyyv//RU"
 }
