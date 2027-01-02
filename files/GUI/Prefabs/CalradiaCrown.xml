@@ -1,0 +1,77 @@
+<Prefab>
+ <!-- Made by Design/style/crown.py: founding a kingdom at the barman. -->
+ <Window>
+  <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+   <Children>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsShown" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.6"/>
+    <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="820" SuggestedHeight="804" HorizontalAlignment="Center" VerticalAlignment="Center" IsVisible="@IsShown">
+     <Children>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="StdAssets\Popup\order_popup_canvas"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="StdAssets\Popup\canvas_gradient"/>
+      <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="48" MarginTop="12" MarginLeft="30" MarginRight="30" Brush="Popup.Title.Text" Brush.TextVerticalAlignment="Center" Text="Found a kingdom"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="700" SuggestedHeight="23" HorizontalAlignment="Center" MarginTop="58" Sprite="StdAssets\Popup\divider"/>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="36" MarginRight="36" MarginTop="88" MarginBottom="92">
+       <Children>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="240" StackLayout.LayoutMethod="VerticalTopToBottom" DataSource="{Needs}">
+         <ItemTemplate>
+          <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="470" HorizontalAlignment="Left" MarginLeft="6" Brush="Popup.Description.Text" Brush.FontSize="21" Brush.FontColor="#F1E9DAFF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@Text"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="260" HorizontalAlignment="Right" MarginRight="6" Brush="Popup.Description.Text" Brush.FontSize="21" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Right" Brush.TextVerticalAlignment="Center" Text="@Now"/>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="SPGeneral\SPOptions\options_divider_flat"/>
+           </Children>
+          </Widget>
+         </ItemTemplate>
+        </ListPanel>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" MarginTop="250" Brush="Popup.Title.Text" Brush.FontSize="24" Brush.FontColor="#E4C59BFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="Your allies"/>
+        <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="70" MarginTop="282">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@HasNoAllies" Brush="Popup.Description.Text" Brush.FontSize="21" Brush.FontColor="#B3A892FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="Your clan has no allies."/>
+          <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" StackLayout.LayoutMethod="VerticalTopToBottom" DataSource="{Allies}">
+           <ItemTemplate>
+            <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34">
+             <Children>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="290" HorizontalAlignment="Left" MarginLeft="6" Brush="Popup.Description.Text" Brush.FontSize="21" Brush.FontColor="#F1E9DAFF" Brush.TextHorizontalAlignment="Left" Brush.TextVerticalAlignment="Center" Text="@Text"/>
+              <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="440" HorizontalAlignment="Right" MarginRight="6" Brush="Popup.Description.Text" Brush.FontSize="21" Brush.FontColor="@Color" Brush.TextHorizontalAlignment="Right" Brush.TextVerticalAlignment="Center" Text="@Now"/>
+              <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Bottom" Sprite="SPGeneral\SPOptions\options_divider_flat"/>
+             </Children>
+            </Widget>
+           </ItemTemplate>
+          </ListPanel>
+         </Children>
+        </Widget>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="30" MarginTop="362" Brush="Popup.Title.Text" Brush.FontSize="24" Brush.FontColor="#E4C59BFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="What kind of kingdom?"/>
+        <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="140" StackLayout.LayoutMethod="VerticalTopToBottom" MarginTop="396" DataSource="{Kinds}">
+         <ItemTemplate>
+          <ButtonWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="64" MarginBottom="4" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Popup.SelectionElement.Tuple" Command.Click="ExecuteSelect" IsSelected="@IsSelected">
+           <Children>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="34" MarginTop="2" Brush="Popup.Tuple.Text" Brush.FontSize="23" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@Name"/>
+            <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="24" MarginTop="35" Brush="Popup.Description.Text" Brush.FontSize="18" Brush.FontColor="#B3A892FF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@Text"/>
+           </Children>
+          </ButtonWidget>
+         </ItemTemplate>
+        </ListPanel>
+        <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="56" MarginTop="546" Brush="Popup.Description.Text" Brush.FontSize="21" Brush.FontColor="#E4C59BFF" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Center" Text="@UnderText"/>
+       </Children>
+      </Widget>
+      <ListPanel DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="Fixed" SuggestedHeight="64" HorizontalAlignment="Center" VerticalAlignment="Bottom" MarginBottom="14" StackLayout.LayoutMethod="HorizontalLeftToRight">
+       <Children>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="251" SuggestedHeight="64" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Popup.Cancel.Button" Command.Click="ExecuteClose">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="22" MarginRight="22" Brush="Popup.Button.Text" Brush.FontSize="24" Text="Close"/>
+         </Children>
+        </ButtonWidget>
+        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="251" SuggestedHeight="64" MarginLeft="6" DoNotPassEventsToChildren="true" UpdateChildrenStates="true" Brush="Popup.Done.Button" Command.Click="ExecuteAsk" IsEnabled="@CanAsk">
+         <Children>
+          <TextWidget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="22" MarginRight="22" Brush="Popup.Button.Text" Brush.FontSize="24" Text="Ask the allies"/>
+         </Children>
+        </ButtonWidget>
+       </Children>
+      </ListPanel>
+      <Widget DoNotAcceptEvents="true" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="frame_9" ExtendLeft="18" ExtendTop="18" ExtendRight="18" ExtendBottom="18" IsEnabled="false"/>
+     </Children>
+    </Widget>
+   </Children>
+  </Widget>
+ </Window>
+</Prefab>

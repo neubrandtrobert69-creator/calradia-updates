@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.47",
-  "released": "2027-01-01T21:05:17Z",
-  "notes": "Titles: press Esc on the map and open Titles to see all titles, how to earn them and which one you use. The first two are Developer and Acer. Names on the map and in towns now show the clan, the title and the player in lines. Everybody in a battle needs this version.",
+  "version": "0.9.48",
+  "released": "2027-01-02T02:48:48Z",
+  "notes": "Found a kingdom: allied clans speak with the barman in the tavern of any city. He shows what you need and lets you choose a Monarchy or a Republic, where the clans vote. Each tavern now has one group of 1 to 3 tier 3 soldiers for hire. Everybody needs this version.",
   "server": "https://mustang-mountains-victor-restaurant.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -21,7 +21,7 @@
     {
       "path": "Battle/calradia-battle.exe",
       "size": 16585611,
-      "sha256": "1896fb825da6da09a88c5012d9cabfb9354dd7c4c632f2426997613e12326dde"
+      "sha256": "567d2e233384da4d2cbbb40bf0537f85751e66dbbaf300069a412c7ca2f62b52"
     },
     {
       "path": "GUI/Backgrounds/character_screen_v2.png",
@@ -119,6 +119,11 @@
       "sha256": "edc5539c1bf4b0c4cbca1f5c2379cb2531d715deab7bb6146d5333ba21d600f2"
     },
     {
+      "path": "GUI/Prefabs/CalradiaCrown.xml",
+      "size": 8619,
+      "sha256": "bdc084f37fdb7c885e97c3c42938a4d709cde8b8c3bd1bbb798fcdba16cc9d99"
+    },
+    {
       "path": "GUI/Prefabs/CalradiaFirstKill.xml",
       "size": 5688,
       "sha256": "08a88918632a7ec05487f209114a292668fa56121b20410da61c8ddd14dc4fc6"
@@ -150,8 +155,13 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaKingdom.xml",
-      "size": 27568,
-      "sha256": "cc9e3665ff3d46af42f605eccbe880051a56e36d3c30d2faff23384c30b96f0d"
+      "size": 47005,
+      "sha256": "450eaad3e3735efee398ca21dc675e3ea0d7da09ffea8cabe8c73c4db786ebb1"
+    },
+    {
+      "path": "GUI/Prefabs/CalradiaLand.xml",
+      "size": 20221,
+      "sha256": "35a1e95b43f514f2901d94719065deb8a1fbe11ee3a5200710bc84e31765161f"
     },
     {
       "path": "GUI/Prefabs/CalradiaOath.xml",
@@ -851,18 +861,18 @@
     {
       "path": "SubModule.xml",
       "size": 3102,
-      "sha256": "e1ca603bb8b44558621f4b85630fceba00c977a8fcc1450c5c1d3a1db8294b07"
+      "sha256": "b5e7f0a3ba7f95f4a77084bd7542c25d70099ec89dadbcb949d1a6b7880630e7"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 3232768,
-      "sha256": "5d63a3e4f0f87e97c9bd2872ac43b1faac0d6dcdd2a49df14b91fa9d1c78803e"
+      "size": 3291648,
+      "sha256": "5668f42908beeca30975db96c58ff35d3731f60e7b9a7f6466fa174b1c85b5c9"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 591360,
-    "sha256": "c5408a3f07347add240bf5c6c27c91875c91103d4fb5412fc5707f2c6a394160"
+    "sha256": "303f31eeb5ad2e211e544f042c1d8e2e9baed1cec49f4464d5464f44a97c294d"
   }
 }
