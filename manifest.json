@@ -5,7 +5,7 @@
   "version": "0.9.50",
   "released": "2027-01-02T04:10:43Z",
   "notes": "Tab in battles: open and close each party, and surrender at the bottom. Dismiss companions one by one in the party window. No more patrols of the cities on the map. Your party stops when it has reached a player who has just fought a battle. While we are testing, new characters start at level 62 with 200 in all skills and 100 million gold. Everybody needs this version.",
-  "server": "https://mustang-mountains-victor-restaurant.trycloudflare.com",
+  "server": "https://trailer-enhance-week-navigate.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
     "max": "v1.5.8"
