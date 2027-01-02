@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.48",
-  "released": "2027-01-02T02:48:48Z",
-  "notes": "Found a kingdom: allied clans speak with the barman in the tavern of any city. He shows what you need and lets you choose a Monarchy or a Republic, where the clans vote. Each tavern now has one group of 1 to 3 tier 3 soldiers for hire. Everybody needs this version.",
+  "version": "0.9.49",
+  "released": "2027-01-02T03:23:01Z",
+  "notes": "Battles play like the original game since Bannerlord 1.5.8: riders charge together, break through, come again from all sides at a gallop and go where you send them. Foot soldiers charge shoulder to shoulder, archers and horse archers fight like in the original too. A javelin or an arrow is never seen without its throw any more. Everybody in a battle needs this version.",
   "server": "https://mustang-mountains-victor-restaurant.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -20,8 +20,8 @@
     },
     {
       "path": "Battle/calradia-battle.exe",
-      "size": 16585611,
-      "sha256": "567d2e233384da4d2cbbb40bf0537f85751e66dbbaf300069a412c7ca2f62b52"
+      "size": 4757504,
+      "sha256": "816aff8b27caa7c523aa4478737d31ef33fe0d7cd1eb0a4886eaf6570189e8cf"
     },
     {
       "path": "GUI/Backgrounds/character_screen_v2.png",
@@ -861,18 +861,18 @@
     {
       "path": "SubModule.xml",
       "size": 3102,
-      "sha256": "b5e7f0a3ba7f95f4a77084bd7542c25d70099ec89dadbcb949d1a6b7880630e7"
+      "sha256": "7b8ffdd39ea2427dc5a988d2bec32a550e717fa3d29697aa38b2e5a419eef797"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 3291648,
-      "sha256": "5668f42908beeca30975db96c58ff35d3731f60e7b9a7f6466fa174b1c85b5c9"
+      "size": 3294720,
+      "sha256": "c367c8958318cc40ef744061919e825aae0f62133ca1eea9def8dec8b531c155"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 591360,
-    "sha256": "303f31eeb5ad2e211e544f042c1d8e2e9baed1cec49f4464d5464f44a97c294d"
+    "sha256": "c34e33b30bff160e37209a9d15ff598ab8e3feee5388899ce452be27a338d064"
   }
 }
