@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.50",
-  "released": "2027-01-02T04:10:43Z",
-  "notes": "Tab in battles: open and close each party, and surrender at the bottom. Dismiss companions one by one in the party window. No more patrols of the cities on the map. Your party stops when it has reached a player who has just fought a battle. While we are testing, new characters start at level 62 with 200 in all skills and 100 million gold. Everybody needs this version.",
+  "version": "0.9.51",
+  "released": "2027-01-02T11:55:57Z",
+  "notes": "Battles: your hits count in full now - strong blows, couched lances and the last arrows of a quiver are no longer lost, and damage follows the original game's own rules. Soldiers go where you send them: round hills and rocks, in any formation, and out of a fight. Hold fire and charge work for Khan's Guards and horse archers. Everybody in a battle needs this version.",
   "server": "https://trailer-enhance-week-navigate.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -20,8 +20,8 @@
     },
     {
       "path": "Battle/calradia-battle.exe",
-      "size": 16560773,
-      "sha256": "35b01aeb1fd21cd070fa4f3a5dfe953f3e1d7069cae63a29e06f47ec7c47ea3a"
+      "size": 4805120,
+      "sha256": "9a10f408fd15d035ead754d35d5bf33e04fe11ff9458c4e89dd7ec064b908094"
     },
     {
       "path": "GUI/Backgrounds/character_screen_v2.png",
@@ -861,18 +861,18 @@
     {
       "path": "SubModule.xml",
       "size": 3102,
-      "sha256": "281ac763af82788f3a6df9d5e69fbc8a1a42c73c5b484806f1771f4279971b8d"
+      "sha256": "a8710145a181ce0595c62ecc65cf2709e7e5b62b288a84c3d47222d98e6eeccc"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 3305984,
-      "sha256": "3df14c31edc2cbe2d2654090f323e2adfc86f0cbe9cb27b8c3f02aa543a41a40"
+      "size": 3307008,
+      "sha256": "8c794aecfef7e1bbc573331ba6c08d952128ff7dd2a2827b0e37136096448c69"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 591360,
-    "sha256": "d4fe1c4b33a5866a2d2e8dcc11536138a62f34675692cd1ab43826d96f7f7cb4"
+    "sha256": "6346d056afcdf4dc7a4342fdb9b677d6047e885a0e052da64fdb8ab548fa1aea"
   }
 }
