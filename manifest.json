@@ -2,9 +2,9 @@
   "schema": 1,
   "product": "Calradia Online",
   "channel": "stable",
-  "version": "0.9.49",
-  "released": "2027-01-02T03:23:01Z",
-  "notes": "Battles play like the original game since Bannerlord 1.5.8: riders charge together, break through, come again from all sides at a gallop and go where you send them. Foot soldiers charge shoulder to shoulder, archers and horse archers fight like in the original too. A javelin or an arrow is never seen without its throw any more. Everybody in a battle needs this version.",
+  "version": "0.9.50",
+  "released": "2027-01-02T04:10:43Z",
+  "notes": "Tab in battles: open and close each party, and surrender at the bottom. Dismiss companions one by one in the party window. No more patrols of the cities on the map. Your party stops when it has reached a player who has just fought a battle. While we are testing, new characters start at level 62 with 200 in all skills and 100 million gold. Everybody needs this version.",
   "server": "https://mustang-mountains-victor-restaurant.trycloudflare.com",
   "game": {
     "min": "v1.5.7",
@@ -20,8 +20,8 @@
     },
     {
       "path": "Battle/calradia-battle.exe",
-      "size": 4757504,
-      "sha256": "816aff8b27caa7c523aa4478737d31ef33fe0d7cd1eb0a4886eaf6570189e8cf"
+      "size": 16560773,
+      "sha256": "35b01aeb1fd21cd070fa4f3a5dfe953f3e1d7069cae63a29e06f47ec7c47ea3a"
     },
     {
       "path": "GUI/Backgrounds/character_screen_v2.png",
@@ -50,8 +50,8 @@
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleBoard.xml",
-      "size": 42859,
-      "sha256": "4b7b3d81001f3aa56b24105023ef20e5aa0a923f8520e1ea40c10291207c8a94"
+      "size": 47118,
+      "sha256": "d14d68eb1baff1d829e4ff4b0bc72ce08cc1dcff54817fc6d43392357fe68935"
     },
     {
       "path": "GUI/Prefabs/CalradiaBattleCorners.xml",
@@ -861,18 +861,18 @@
     {
       "path": "SubModule.xml",
       "size": 3102,
-      "sha256": "7b8ffdd39ea2427dc5a988d2bec32a550e717fa3d29697aa38b2e5a419eef797"
+      "sha256": "281ac763af82788f3a6df9d5e69fbc8a1a42c73c5b484806f1771f4279971b8d"
     },
     {
       "path": "bin/Win64_Shipping_Client/CalradiaOnline.dll",
-      "size": 3294720,
-      "sha256": "c367c8958318cc40ef744061919e825aae0f62133ca1eea9def8dec8b531c155"
+      "size": 3305984,
+      "sha256": "3df14c31edc2cbe2d2654090f323e2adfc86f0cbe9cb27b8c3f02aa543a41a40"
     }
   ],
   "launcher": {
     "version": "1.5.0",
     "path": "launcher/CalradiaOnlineLauncher.exe",
     "size": 591360,
-    "sha256": "c34e33b30bff160e37209a9d15ff598ab8e3feee5388899ce452be27a338d064"
+    "sha256": "d4fe1c4b33a5866a2d2e8dcc11536138a62f34675692cd1ab43826d96f7f7cb4"
   }
 }
